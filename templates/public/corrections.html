@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}{% tr 'Rettifiche · AI News' %}{% endblock %}
+{% block og_title %}{% tr 'Rettifiche · AI News' %}{% endblock %}
+{% block description %}{% tr 'Tutte le rettifiche pubblicate da AI News: che cosa era errato, come cambia la conclusione e quando l\'abbiamo corretto.' %}{% endblock %}
+{% block og_description %}{% tr 'Tutte le rettifiche pubblicate da AI News: che cosa era errato, come cambia la conclusione e quando l\'abbiamo corretto.' %}{% endblock %}
+{% block content %}
+<h1>{% tr 'Rettifiche' %}</h1>
+<p class="dek reading">{% tr 'Quando sbagliamo lo diciamo qui: che cosa era errato e come cambia la conclusione. La versione precedente resta consultabile nella cronologia di ogni storia.' %}</p>
+{% if revisions %}
+<ul class="cards">{% for r in revisions %}
+  <li class="card"><h3><a href="{{ r.story.get_absolute_url }}">{{ r.title|local }}</a></h3>
+  <div class="meta"><span class="badge correction">{% tr 'Rettifica' %}</span><time datetime="{{ r.published_at|date:'c' }}">{{ r.published_at|date:"j F Y, H:i"|local_date }}</time>{% if r.story.collection == "sintetico" %}<span class="badge synthetic">{% tr 'Esempio sintetico' %}</span>{% endif %}</div>
+  <p><strong>{% tr 'Che cosa era errato:' %}</strong> {{ r.correction_note|local }}</p>
+  <p><strong>{% tr 'Che cosa cambia:' %}</strong> {{ r.change_summary|local }}</p>
+  {% if r.previous %}<p><a href="{% url 'public:story_compare' r.story.slug %}?da={{ r.previous.number }}&amp;a={{ r.number }}">{% tr 'Confronta le due versioni' %}</a></p>{% endif %}</li>
+{% endfor %}</ul>
+{% else %}<p class="empty">{% tr 'Nessuna rettifica pubblicata sulle notizie di attualità.' %}</p>{% endif %}
+{% if demo %}
+<section class="section demo-section" aria-labelledby="demo-title">
+  <div class="section-head"><h2 id="demo-title">{% tr 'Archivio dimostrativo' %}</h2></div>
+  <p class="notice synthetic">{% tr 'Rettifiche di esempi sintetici o dell\'archivio storico, usate per collaudare il sito. Non riguardano notizie di attualità.' %}</p>
+  <ul class="cards">{% for r in demo %}<li class="card"><h3><a href="{{ r.story.get_absolute_url }}">{{ r.title|local }}</a></h3><div class="meta"><span class="badge correction">{% tr 'Rettifica' %}</span>{% if r.story.collection == "sintetico" %}<span class="badge synthetic">{% tr 'Esempio sintetico' %}</span>{% else %}<span class="badge archive">{% tr 'Archivio storico' %}</span>{% endif %}</div><p><strong>{% tr 'Che cosa era errato:' %}</strong> {{ r.correction_note|local }}</p></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

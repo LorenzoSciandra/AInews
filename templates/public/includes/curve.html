@@ -1,0 +1,21 @@
+<figure class="cover-figure" data-figure data-p="{{ fig.p }}" data-q="{{ fig.q }}" hidden>
+  <canvas role="img" aria-label="{% tr 'Illustrazione geometrica della sezione.' %} {{ fig.name|local }}{% tr '. La curva compie' %} {{ fig.p }} {% tr 'giri attorno all’asse e' %} {{ fig.q }} {% tr 'attorno al tubo. Il punto giallo indica la posizione lungo il percorso.' %}"></canvas>
+  <figcaption>
+    <div class="curve-title"><button type="button" class="curve-help" data-explain aria-expanded="false" aria-controls="curve-notes">{{ fig.name|local }} <span aria-hidden="true">?</span></button><span class="curve-turns"><b>{{ fig.p }}</b> {% tr 'giri intorno a' %} <i>z</i> <span aria-hidden="true">·</span> <b>{{ fig.q }}</b> {% tr 'sul tubo' %}</span></div>
+    <div class="curve-controls">
+      <button type="button" class="trace" data-trace aria-label="{% tr 'Traccia la curva' %}">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="play-symbol" d="M7 4 20 12 7 20Z"/><path class="pause-symbol" d="M8 5V19M16 5V19"/>
+        </svg><span data-trace-label>{% tr 'Traccia' %}</span>
+      </button>
+      <input type="range" min="0" max="1000" value="1000" data-arc aria-label="{% tr 'Posizione del punto lungo la curva' %}">
+      <button type="button" class="rotate" data-rotate aria-label="{% tr 'Ruota la figura di 45 gradi' %}">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-3 7M20 4v7h-7"/></svg>{% tr 'Ruota' %}
+      </button>
+    </div>
+    <div id="curve-notes" class="curve-notes" hidden>
+      <p>{% tr 'Immagina una ciambella. Il' %} <b>{% tr 'punto azzurro' %}</b> {% tr 'percorre' %} {{ fig.p }} {% tr 'volte il cerchio al centro del tubo. Intanto il' %} <b>{% tr 'punto giallo' %}</b> {% tr 'gli gira intorno' %} {{ fig.q }} {% tr 'volte, sulla superficie. Sposta il cursore per seguire i due movimenti.' %}</p>
+      <p>{% tr 'Il simbolo' %} <i>γ(t)</i> {% tr 'indica la posizione del punto giallo. La curva illustra un concetto matematico ed è indipendente dai risultati della notizia.' %}</p>
+    </div>
+  </figcaption>
+</figure>

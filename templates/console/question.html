@@ -1,0 +1,22 @@
+{% extends "console/base.html" %}
+{% block title %}{{ question.question }} · Redazione{% endblock %}
+{% block content %}
+<p><a href="{% url 'console:questions' %}">← Domande</a>{% if question.published_version %} · <a href="{{ question.get_absolute_url }}">Pagina pubblica</a>{% endif %} · <a href="{% url 'admin:newsroom_question_change' question.pk %}">Modifica la domanda</a></p>
+<h1>{{ question.question }}</h1>
+{% if reviews %}<section class="panel" aria-labelledby="rv-title"><h2 id="rv-title">Revisioni da fare</h2>
+  <ul>{% for r in reviews %}<li>{% if r.resolved_at %}<s>{{ r.reason }}</s> · chiusa il {{ r.resolved_at|date:"j E H:i" }}{% if r.resolved_by %} da {{ r.resolved_by }}{% endif %}: {{ r.resolution }}{% else %}<strong>{{ r.reason }}</strong> · <a href="{% url 'console:story' r.story.pk %}">storia</a> · {{ r.created_at|date:"j E H:i" }}{% endif %}</li>{% endfor %}</ul>
+  {% if question.needs_review %}<form method="post" class="form-grid">{% csrf_token %}<label for="esito">Riletta, la risposta non cambia perché…</label><input id="esito" name="esito" type="text" required><button class="btn small" name="azione" value="riletta" type="submit">Chiudi le revisioni</button></form>{% endif %}
+</section>{% endif %}
+<section class="panel" aria-labelledby="dr-title"><h2 id="dr-title">Bozza</h2>
+{% if draft %}{% with v=draft.version %}
+  <p>Versione {{ v.number }} · <a href="{% url 'admin:newsroom_questionversion_change' v.pk %}">modifica nell'amministrazione</a></p>
+  <dl class="ready-facts"><dt>Risposta</dt><dd>{{ v.answer }}</dd><dt>Dubbio principale</dt><dd>{{ v.main_doubt }}</dd><dt>Prima pensavamo</dt><dd>{{ v.before|default:"(prima versione)" }}</dd><dt>Ora sappiamo</dt><dd>{{ v.now_known }}</dd><dt>Che cosa l'ha cambiata</dt><dd>{{ v.change_note|default:"—" }}{% if v.trigger_revision %} · {{ v.trigger_revision }}{% endif %}</dd><dt>Ultima verifica</dt><dd>{{ v.verified_on }}</dd><dt>Prossimo controllo</dt><dd>{{ v.next_check }} {{ v.next_check_on|default:"" }}</dd></dl>
+  <h3>Prove</h3><ul>{% for row in draft.proofs %}<li>{{ row.claim.get_kind_display }}: {{ row.claim.text }} <small>({{ row.claim.revision }})</small></li>{% endfor %}{% for row in draft.limits %}<li>Limite: {{ row.claim.text }}</li>{% endfor %}{% for row in draft.contests %}<li>Contesta: {{ row.claim.text }}</li>{% endfor %}</ul>
+  {% if draft.errors %}<div class="notice"><strong>Non ancora pubblicabile</strong><ul>{% for e in draft.errors %}<li>{{ e }}</li>{% endfor %}</ul></div>
+  {% else %}<form method="post">{% csrf_token %}<button class="btn primary" name="azione" value="pubblica" type="submit">Approva e pubblica la versione {{ v.number }}</button></form>{% endif %}
+{% endwith %}{% else %}<p>Nessuna bozza aperta.</p><form method="post">{% csrf_token %}<button class="btn small" name="azione" value="bozza" type="submit">Prepara una nuova versione</button></form>{% endif %}
+</section>
+<section class="panel" aria-labelledby="hi-title"><h2 id="hi-title">Versioni pubbliche</h2>
+<ol reversed>{% for h in history %}<li>v{{ h.version.number }} · {{ h.version.get_state_display }} · {{ h.version.published_at|date:"j E Y H:i" }} · {{ h.version.answer|truncatechars:160 }}</li>{% empty %}<li>Nessuna.</li>{% endfor %}</ol>
+</section>
+{% endblock %}

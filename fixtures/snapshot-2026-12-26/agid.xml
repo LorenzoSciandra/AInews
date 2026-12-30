@@ -1,0 +1,928 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://www.agid.gov.it/it">
+  <channel>
+    <title>Agid</title>
+    <link>https://www.agid.gov.it/it</link>
+    <description/>
+    <language>it</language>
+    
+    <item>
+  <title>SPID: TeamSystem cessa l’attività di gestore dell’identità digitale</title>
+  <link>https://www.agid.gov.it/it/notizie/spid-teamsystem-cessa-lattivita-di-gestore-dellidentita-digitale</link>
+  <description>
+&lt;span&gt;SPID: TeamSystem cessa l’attività di gestore dell’identità digitale&lt;/span&gt;
+
+            &lt;div class="field field--name-field-highlight field--type-boolean field--label-hidden field__item"&gt;false&lt;/div&gt;
+      
+&lt;span&gt;&lt;span&gt;brocceri@agid.gov.it&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-12-23T11:40:50+01:00" title="Mercoledì, Dicembre 23, 2026 - 11:40"&gt;Mer, 12/23/2026 - 11:40&lt;/time&gt;
+&lt;/span&gt;
+
+    &lt;div&gt;
+  
+  
+&lt;div class="field field--name-field-media-image field--type-image field--label-visually_hidden"&gt;
+        &lt;div class="field__item"&gt;  &lt;img loading="lazy" src="https://www.agid.gov.it/sites/agid/files/2025-10/spid_copertina.png" width="1920" height="1080" alt="Immagine generica di una persona che digita su un computer. In primo piano c'è il logo SPID."&gt;
+
+&lt;/div&gt;
+        &lt;/div&gt;
+
+&lt;/div&gt;
+
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Dal 18 dicembre 2026, TeamSystem S.p.A. ha cessato la propria attività di gestore dell’identità digitale nell’ambito del Sistema Pubblico di Identità Digitale ed è stata conseguentemente cancellata dal registro SPID tenuto da AgID.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;In base a quanto previsto dall’art. 12, comma 2, del D.P.C.M. 24 ottobre 2014, Register S.p.A. subentra nella gestione delle identità digitali SPID rilasciate da TeamSystem S.p.A. limitatamente ai titolari che abbiano espresso il proprio consenso al passaggio.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Chi ha dato il consenso dovrà completare la procedura di identificazione e rilascio presso Register S.p.A. entro e non oltre il 18 gennaio 2027. Chi invece non ha dato il consenso o non intende passare a Register S.p.A. può eventualmente richiedere una nuova identità a un altro dei gestori accreditati.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;A seguito della cessazione dell’attività, i metadata relativi a TeamSystem S.p.A. sono stati rimossi dal circuito di federazione SPID e il registro pubblico è stato conseguentemente aggiornato per tutti i fornitori di servizi e gli altri soggetti aderenti.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Le PA e i fornitori di servizi che scaricano automaticamente il registro non devono compiere alcuna azione. Chi, invece, utilizza configurazioni manuali o statiche è invitato ad aggiornare i propri metadata locali e a rimuovere TeamSystem dall’elenco dei gestori selezionabili nel pulsante “Entra con SPID”, verificando anche l’aggiornamento presso eventuali aggregatori.&lt;/p&gt;&lt;/div&gt;
+      
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/89" hreflang="it"&gt;SPID&lt;/a&gt;
+
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/42" hreflang="it"&gt;News&lt;/a&gt;
+</description>
+  <pubDate>Wed, 23 Dec 2026 10:40:50 +0000</pubDate>
+    <dc:creator>brocceri@agid.gov.it</dc:creator>
+    <guid isPermaLink="false">481 at https://www.agid.gov.it</guid>
+    </item>
+<item>
+  <title>Open Data Maturity Report 2026: l’Italia sale al quarto posto tra i Paesi dell’Unione Europea </title>
+  <link>https://www.agid.gov.it/it/notizie/open-data-maturity-report-2026-litalia-sale-al-quarto-posto-tra-i-paesi-dellunione-europea</link>
+  <description>
+&lt;span&gt;Open Data Maturity Report 2026: l’Italia sale al quarto posto tra i Paesi dell’Unione Europea &lt;/span&gt;
+
+            &lt;div class="field field--name-field-highlight field--type-boolean field--label-hidden field__item"&gt;false&lt;/div&gt;
+      
+&lt;span&gt;&lt;span&gt;j.stenta&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-12-22T13:27:24+01:00" title="Martedì, Dicembre 22, 2026 - 13:27"&gt;Mar, 12/22/2026 - 13:27&lt;/time&gt;
+&lt;/span&gt;
+
+    &lt;div&gt;
+  
+  
+&lt;div class="field field--name-field-media-image field--type-image field--label-visually_hidden"&gt;
+        &lt;div class="field__item"&gt;  &lt;img loading="lazy" src="https://www.agid.gov.it/sites/agid/files/2026-12/data_maturity_0.png" width="1920" height="1080" alt="immagine decorativa stock"&gt;
+
+&lt;/div&gt;
+        &lt;/div&gt;
+
+&lt;/div&gt;
+
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Giunto alla dodicesima edizione, l’&lt;em&gt;Open Data Maturity Report&lt;/em&gt; si basa su di una valutazione condotta attraverso un questionario rivolto ai rappresentanti nazionali (per l’Italia l’Agenzia per l’Italia Digitale) e prende in esame quattro dimensioni: politiche (&lt;em&gt;policy&lt;/em&gt;), portale (&lt;em&gt;portal&lt;/em&gt;), qualità (&lt;em&gt;quality&lt;/em&gt;) e impatto (&lt;em&gt;impact&lt;/em&gt;).&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;In tutte e quattro le dimensioni, l’Italia registra risultati superiori alla media degli Stati membri dell’Unione europea.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;L’indice nazionale di maturità raggiunge il &lt;strong&gt;97,8%, con un incremento di 2,2 punti percentuali rispetto all’anno precedente&lt;/strong&gt;, superando ampiamente la media degli Stati membri dell’UE (84,3%).&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Il risultato conferma la presenza dell’Italia nel gruppo dei cosiddetti &lt;em&gt;trendsetters&lt;/em&gt;, i Paesi che si distinguono per il livello di maturità raggiunto e per la capacità di orientare l’evoluzione delle politiche e delle pratiche europee in materia di dati aperti.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Particolarmente significativo è il miglioramento nella dimensione &lt;strong&gt;qualità, che cresce di 11,1 punti percentuali rispetto al 2025&lt;/strong&gt;, raggiungendo il punteggio massimo negli ambiti relativi al monitoraggio e alle misure adottate (&lt;em&gt;monitoring and measures&lt;/em&gt;) e alla qualità dei dati e dei dati collegati (&lt;em&gt;deployment quality and linked data&lt;/em&gt;).&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Nelle dimensioni politiche, l’Italia consegue inoltre il 100% negli ambiti relativi alla governance e all’attuazione delle politiche sui dati aperti (&lt;em&gt;Governance of open data&lt;/em&gt; e &lt;em&gt;open data implementation&lt;/em&gt;).&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;"Dal 2023 a oggi l’Italia è passata dal settimo al quarto posto nell’Unione europea per maturità dei dati aperti, con un incremento complessivo dal 92,4% al 97,8%, ben 13,5 punti sopra la media europea. Un risultato che premia il lavoro di questo Governo, che fin dal suo insediamento ha fatto della valorizzazione del patrimonio informativo pubblico una priorità della propria strategia di digitalizzazione” - dichiara il Sottosegretario di Stato con delega all’innovazione tecnologica e la transizione digitale, Alessio Butti.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Il risultato premia l’impegno profuso dall’intero ecosistema nazionale ed è di stimolo per le iniziative già previste nel prossimo triennio per un ulteriore consolidamento delle politiche e degli strumenti. AgID, in particolare, sarà chiamata a svolgere un ruolo di maggior valenza strategica come soggetto aggregatore anche nell’ambito del perimetro del Data Governance Act e a potenziare ulteriormente lo strumento di Cruscotto Italia, un unicum nel panorama europeo, divenuto un punto di riferimento nazionale per cittadini, decision maker e aziende software.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Per maggiori dettagli, è possibile consultare la scheda tecnica con i risultati dell’Italia a &lt;a href="https://data.europa.eu/en/open-data-maturity/2026#country-profiles/country_IT" target="_blank"&gt;questo link&lt;/a&gt;.&lt;/p&gt;&lt;/div&gt;
+      
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/147" hreflang="it"&gt;Open Data AgID&lt;/a&gt;
+
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/140" hreflang="it"&gt;Comunicato stampa&lt;/a&gt;
+</description>
+  <pubDate>Tue, 22 Dec 2026 12:27:24 +0000</pubDate>
+    <dc:creator>j.stenta</dc:creator>
+    <guid isPermaLink="false">480 at https://www.agid.gov.it</guid>
+    </item>
+<item>
+  <title>AgID partecipa all’Internet Governance Forum 2026 di Nairobi </title>
+  <link>https://www.agid.gov.it/it/notizie/agid-partecipa-allinternet-governance-forum-2026-di-nairobi</link>
+  <description>
+&lt;span&gt;AgID partecipa all’Internet Governance Forum 2026 di Nairobi &lt;/span&gt;
+
+            &lt;div class="field field--name-field-highlight field--type-boolean field--label-hidden field__item"&gt;false&lt;/div&gt;
+      
+&lt;span&gt;&lt;span&gt;ederoclite@agi…&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-12-10T08:55:25+01:00" title="Giovedì, Dicembre 10, 2026 - 08:55"&gt;Gio, 12/10/2026 - 08:55&lt;/time&gt;
+&lt;/span&gt;
+
+    &lt;div&gt;
+  
+  
+&lt;div class="field field--name-field-media-image field--type-image field--label-visually_hidden"&gt;
+        &lt;div class="field__item"&gt;  &lt;img loading="lazy" src="https://www.agid.gov.it/sites/agid/files/2026-12/poster_igf_2026_kenya_al_tramonto.png" width="1254" height="1254" alt="Def IGF Kenya "&gt;
+
+&lt;/div&gt;
+        &lt;/div&gt;
+
+&lt;/div&gt;
+
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;L’Agenzia per l’Italia Digitale parteciperà alla 21ª edizione dell’&lt;/span&gt;&lt;em&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;Internet Governance Forum&lt;/span&gt;&lt;/em&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt; (IGF), l'evento promosso dalle Nazioni Unite, che si terrà dal 14 al 18 dicembre 2026 a Nairobi, in Kenya.&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;L’edizione di quest’anno, dal titolo &lt;/span&gt;&lt;em&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;“&lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun SpellingErrorV2Themed" lang="IT-IT"&gt;Governing&lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt; the Internet in the Age of Intelligence: &lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun SpellingErrorV2Themed" lang="IT-IT"&gt;Our&lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt; &lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun SpellingErrorV2Themed" lang="IT-IT"&gt;Shared&lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt; &lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun SpellingErrorV2Themed" lang="IT-IT"&gt;Responsibility&lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;”&lt;/span&gt;&lt;/em&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt; (Governare Internet nell’era dell’intelligenza: una responsabilità condivisa), rappresenta un passaggio particolarmente significativo nel percorso della governance globale di Internet. Si tratta, infatti, del primo appuntamento annuale successivo alla decisione dell’Assemblea generale delle Nazioni Unite di rendere l’IGF un forum permanente, nell’ambito del processo di revisione WSIS+20.&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;Il Forum riunirà rappresentanti dei governi, delle organizzazioni internazionali, del settore privato, della società civile, della comunità tecnica e del mondo accademico, secondo il consolidato modello &lt;/span&gt;&lt;em&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;multistakeholder&lt;/span&gt;&lt;/em&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;, che costituisce uno degli elementi distintivi dell’IGF.&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;Al centro del dibattito internazionale figurano la governance dell’intelligenza artificiale, la cybersicurezza, la sovranità digitale, l’inclusione digitale, la protezione dei minori online e il rafforzamento della cooperazione internazionale, con particolare attenzione alla tutela dei diritti fondamentali e alla costruzione di un ecosistema digitale aperto, sicuro, accessibile e inclusivo.&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;Particolare rilievo sarà inoltre riservato al ruolo delle iniziative nazionali e regionali sulla governance di Internet (&lt;/span&gt;&lt;em&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;National and Regional IGF &lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun SpellingErrorV2Themed" lang="IT-IT"&gt;Initiatives&lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt; – &lt;/span&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun SpellingErrorV2Themed" lang="IT-IT"&gt;NRIs&lt;/span&gt;&lt;/em&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;), chiamate a contribuire all’attuazione degli esiti del WSIS+20 e a favorire il raccordo tra il dibattito globale e le specificità dei diversi contesti territoriali.&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;La partecipazione di AgID si inserisce nel quadro delle attività dell’Agenzia in materia di governance di Internet e cooperazione internazionale, anche attraverso la promozione del dialogo multistakeholder nell’ambito di IGF Italia.&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;L’appuntamento di Nairobi costituisce un’importante occasione di confronto e condivisione di esperienze, conoscenze e buone pratiche, nonché di consolidamento delle relazioni con le istituzioni e le comunità internazionali impegnate nella definizione delle politiche per il futuro di Internet.&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;Sarà possibile seguire i lavori del Forum anche da remoto, previa registrazione.&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW240520035 BCX8"&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;Il programma e le modalità di partecipazione sono disponibili sul &lt;/span&gt;&lt;a class="Hyperlink SCXW240520035 BCX8" href="https://intgovforum.org/en/dashboard/igf-2026" target="_blank"&gt;&lt;span class="TextRun Underlined SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;&lt;u&gt;sito ufficiale dell’Internet Governance Forum 2026&lt;/u&gt;&lt;/span&gt;&lt;/a&gt;&lt;span class="TextRun SCXW240520035 BCX8 NormalTextRun" lang="IT-IT"&gt;.&lt;/span&gt;&lt;span class="EOP Selected SCXW240520035 BCX8"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+      
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/76" hreflang="it"&gt;Internet governance forum&lt;/a&gt;
+
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/42" hreflang="it"&gt;News&lt;/a&gt;
+</description>
+  <pubDate>Thu, 10 Dec 2026 07:55:25 +0000</pubDate>
+    <dc:creator>ederoclite@agid.gov.it</dc:creator>
+    <guid isPermaLink="false">479 at https://www.agid.gov.it</guid>
+    </item>
+<item>
+  <title>Intelligenza Artificiale e Accessibilità Digitale: il nuovo webinar AgID il 9 dicembre </title>
+  <link>https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-accessibilita-digitale-il-nuovo-webinar-agid-il-9-dicembre</link>
+  <description>
+&lt;span&gt;Intelligenza Artificiale e Accessibilità Digitale: il nuovo webinar AgID il 9 dicembre &lt;/span&gt;
+
+            &lt;div class="field field--name-field-highlight field--type-boolean field--label-hidden field__item"&gt;false&lt;/div&gt;
+      
+&lt;span&gt;&lt;span&gt;j.stenta&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-12-02T12:43:39+01:00" title="Mercoledì, Dicembre 2, 2026 - 12:43"&gt;Mer, 12/02/2026 - 12:43&lt;/time&gt;
+&lt;/span&gt;
+
+    &lt;div&gt;
+  
+  
+&lt;div class="field field--name-field-media-image field--type-image field--label-visually_hidden"&gt;
+        &lt;div class="field__item"&gt;  &lt;img loading="lazy" src="https://www.agid.gov.it/sites/agid/files/2026-12/immagine%20sito%20webinar%2091226.png" width="1920" height="1080" alt="immagine decorativa"&gt;
+
+&lt;/div&gt;
+        &lt;/div&gt;
+
+&lt;/div&gt;
+
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Il 9 dicembre 2026, dalle 10:30 alle 12:30, si terrà il webinar divulgativo organizzato da AgID dal titolo &lt;a href="https://www.agid.gov.it/sites/agid/files/2026-12/locandina%20webinar%209dic26.pdf" target="_blank" aria-label="si apre in una nuova finestra"&gt;&lt;em&gt;“Intelligenza Artificiale e Accessibilità Digitale: opportunità, limiti e conformità anche alla luce della recente pubblicazione del nuovo standard europeo di accessibilità per prodotti e servizi IT”&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Partendo da una domanda chiave - l’Intelligenza Artificiale può davvero aiutare organizzazioni pubbliche e imprese a realizzare servizi digitali accessibili? - l’incontro offrirà una panoramica sull’impatto delle tecnologie intelligenti nel campo dell’inclusione digitale. Nel corso dell'incontro verranno analizzati gli ambiti in cui l’automazione rappresenta un valido supporto e quelli in cui l’intervento umano resta insostituibile, con l’obiettivo di promuovere l’approccio Accessibility by Design fin dalle prime fasi di progettazione e sviluppo.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;L’appuntamento è rivolto in particolare a Responsabili per la Transizione Digitale (RTD), decision maker, CIO aziendali e software house, ai quali fornirà strumenti utili per orientarsi tra le novità introdotte dalla norma tecnica EN 301 549 versione 4.1.1, conoscere gli usi concreti dell’IA e trarre spunto da esperienze reali già avviate nella Pubblica Amministrazione.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;Il programma e i relatori&lt;/h3&gt;&lt;p&gt;L’incontro sarà articolato nei seguenti interventi:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;“Le novità della nuova norma tecnica EN 301 549 versione 4.1.1” – Roberto Scano, rappresentante Accessible EU per il settore ICT;&lt;/li&gt;&lt;li&gt;“L’Intelligenza Artificiale e la valutazione dell’accessibilità: opportunità e limiti” – Stefano Castelli, Web Accessibility Expert;&lt;/li&gt;&lt;li&gt;“L’Intelligenza Artificiale nelle tecnologie assistive: opportunità e limiti” – Cristian Bernareggi, Web Accessibility Expert;&lt;/li&gt;&lt;li&gt;“L'Intelligenza Artificiale vista dalle persone sorde: opportunità, aspettative e criticità” – Sanzio Antonioni, Referente nazionale ENS per l’Intelligenza Artificiale;&lt;/li&gt;&lt;li&gt;“L'Intelligenza Artificiale a supporto dei progetti di accessibilità post PNRR: il caso del Comune di Messina” – Maurizio Mondello, RTD del Comune di Messina, e Dennis Angemi, Consulente esterno del Comune di Messina.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Per AgID parteciperanno Antonio Romano, Dirigente Area Interoperabilità, dati e accessibilità, e Claudio Celeghin, Funzionario Area Interoperabilità, dati e accessibilità.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;Come partecipare&lt;/h3&gt;&lt;p&gt;Per registrare la propria partecipazione occorre iscriversi tramite il seguente link: &lt;a href="https://events.teams.microsoft.com/event/f294d997-acf3-4833-b226-426c4dad0ef6@cf41f62d-8e36-400e-a835-88ea3aff5ef0" target="_blank" aria-label="si apre in una nuova finestra"&gt;https://events.teams.microsoft.com/event/f294d997-acf3-4833-b226-426c4dad0ef6@cf41f62d-8e36-400e-a835-88ea3aff5ef0&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;L’iscrizione è limitata a 1000 partecipanti e l’incontro ha carattere divulgativo: la partecipazione, infatti, è libera, non prevede il rilascio di attestati e non concorre al computo delle ore di formazione obbligatoria per il personale della Pubblica Amministrazione.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;La &lt;a href="https://youtu.be/Igh2HVbnIu0"&gt;registrazione del webinar&lt;/a&gt; è disponibile sul canale YouTube dell'Agenzia.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
+      
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/63" hreflang="it"&gt;Accessibilità&lt;/a&gt;
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/131" hreflang="it"&gt;Intelligenza Artificiale&lt;/a&gt;
+
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/48" hreflang="it"&gt;Eventi&lt;/a&gt;
+</description>
+  <pubDate>Wed, 02 Dec 2026 11:43:39 +0000</pubDate>
+    <dc:creator>j.stenta</dc:creator>
+    <guid isPermaLink="false">478 at https://www.agid.gov.it</guid>
+    </item>
+<item>
+  <title>Intelligenza artificiale e istruttoria amministrativa: nuovo webinar di AgID Academy il 14 dicembre</title>
+  <link>https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-istruttoria-amministrativa-nuovo-webinar-di-agid-academy-il-14</link>
+  <description>
+&lt;span&gt;Intelligenza artificiale e istruttoria amministrativa: nuovo webinar di AgID Academy il 14 dicembre&lt;/span&gt;
+
+            &lt;div class="field field--name-field-highlight field--type-boolean field--label-hidden field__item"&gt;false&lt;/div&gt;
+      
+&lt;span&gt;&lt;span&gt;j.stenta&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-11-30T11:53:14+01:00" title="Lunedì, Novembre 30, 2026 - 11:53"&gt;Lun, 11/30/2026 - 11:53&lt;/time&gt;
+&lt;/span&gt;
+
+    &lt;div&gt;
+  
+  
+&lt;div class="field field--name-field-media-image field--type-image field--label-visually_hidden"&gt;
+        &lt;div class="field__item"&gt;  &lt;img loading="lazy" src="https://www.agid.gov.it/sites/agid/files/2026-11/immagine%20sito%2014dic26.png" width="1920" height="1080" alt="immagine decorativa con logo agid academy"&gt;
+
+&lt;/div&gt;
+        &lt;/div&gt;
+
+&lt;/div&gt;
+
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Il 14 dicembre, dalle 15:30 alle 16:30, si svolgerà il webinar formativo organizzato dall’AgID Academy, “&lt;a href="https://www.agid.gov.it/sites/agid/files/2026-11/locandina%20webinar%2014dic26_.pdf" target="_blank" aria-label="Si apre in una nuova finestra"&gt;&lt;em&gt;Intelligenza artificiale e istruttoria amministrativa: sostituibilità umana, spiegabilità algoritmica e capacità di acquisizione della conoscenza&lt;/em&gt;&lt;/a&gt;”, un incontro dedicato ad analizzare l’impatto delle tecnologie intelligenti sull’esercizio della funzione amministrativa.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;L’introduzione di strumenti di intelligenza artificiale nella Pubblica Amministrazione apre nuove prospettive per la ricostruzione dei fatti e la gestione dei dati nella fase istruttoria, ma solleva al contempo interrogativi giuridici e organizzativi fondamentali. Nel corso dell’incontro verrà affrontato il delicato equilibrio tra automazione e controllo umano effettivo, esaminando quali attività possano essere delegate agli algoritmi e dove resti invece insostituibile la valutazione discrezionale della persona. Saranno inoltre approfonditi il requisito della spiegabilità delle decisioni algoritmiche, quale condizione essenziale di trasparenza, responsabilità e sindacabilità dell’atto, e le garanzie procedimentali necessarie per integrare in modo affidabile la conoscenza algoritmica nel lavoro del responsabile del procedimento.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;I relatori&lt;/h3&gt;&lt;p&gt;L’incontro sarà presentato dal Direttore Generale di AgID, Mario Nobile, e moderato dalla dott.ssa Paola Liberace, Dirigente dell’Area Risorse Umane e Academy dell’Agenzia&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Interverranno in qualità di relatori Roberto Cavallo Perin, Professore Ordinario di Diritto Amministrativo presso l'Università di Torino e Isabella Alberti, Ricercatrice di Diritto Amministrativo presso l’Università di Torino.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;Come partecipare&lt;/h3&gt;&lt;p&gt;Per registrare la propria partecipazione occorre iscriversi tramite il seguente link: &lt;a href="https://events.teams.microsoft.com/event/232f940f-a1d7-4af2-9d0c-c84a476a221c@cf41f62d-8e36-400e-a835-88ea3aff5ef0?" target="_blank" aria-label="Si apre in una nuova finestra"&gt;https://events.teams.microsoft.com/event/232f940f-a1d7-4af2-9d0c-c84a476a221c@cf41f62d-8e36-400e-a835-88ea3aff5ef0?&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Il rilascio dell’attestato di partecipazione, valido per la formazione individuale, è subordinato all’iscrizione e alla frequenza dell'intera durata del webinar, nonché al superamento del test di apprendimento con votazione non inferiore a 3 risposte esatte su 5.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;L’iscrizione è limitata a 1000 partecipanti. Il giorno dell’evento sarà pubblicato un link per la libera fruizione, che non permetterà di ottenere l’attestato.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;[AGGIORNAMENTO]&lt;/p&gt;&lt;p&gt;A causa dell'elevata richiesta, le iscrizioni sono chiuse. Sarà comunque possibile seguire l'evento utilizzando il seguente link: &lt;a href="https://events.teams.microsoft.com/event/232f940f-a1d7-4af2-9d0c-c84a476a221c@cf41f62d-8e36-400e-a835-88ea3aff5ef0"&gt;https://events.teams.microsoft.com/event/232f940f-a1d7-4af2-9d0c-c84a476a221c@cf41f62d-8e36-400e-a835-88ea3aff5ef0&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;La &lt;a href="https://youtu.be/ihSRLAuLcTA"&gt;registrazione del webinar&lt;/a&gt; è disponibile sul canale YouTube dell'Agenzia.&lt;/p&gt;&lt;/div&gt;
+      
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/146" hreflang="it"&gt;AgID Academy&lt;/a&gt;
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/131" hreflang="it"&gt;Intelligenza Artificiale&lt;/a&gt;
+
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/48" hreflang="it"&gt;Eventi&lt;/a&gt;
+</description>
+  <pubDate>Mon, 30 Nov 2026 10:53:14 +0000</pubDate>
+    <dc:creator>j.stenta</dc:creator>
+    <guid isPermaLink="false">477 at https://www.agid.gov.it</guid>
+    </item>
+<item>
+  <title>PDND, aggiornato l’allegato 7 delle Linee Guida</title>
+  <link>https://www.agid.gov.it/it/notizie/pdnd-aggiornato-lallegato-7-delle-linee-guida</link>
+  <description>
+&lt;span&gt;PDND, aggiornato l’allegato 7 delle Linee Guida&lt;/span&gt;
+
+            &lt;div class="field field--name-field-highlight field--type-boolean field--label-hidden field__item"&gt;false&lt;/div&gt;
+      
+&lt;span&gt;&lt;span&gt;brocceri@agid.gov.it&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-11-25T16:24:44+01:00" title="Mercoledì, Novembre 25, 2026 - 16:24"&gt;Mer, 11/25/2026 - 16:24&lt;/time&gt;
+&lt;/span&gt;
+
+    &lt;div&gt;
+  
+  
+&lt;div class="field field--name-field-media-image field--type-image field--label-visually_hidden"&gt;
+        &lt;div class="field__item"&gt;  &lt;img loading="lazy" src="https://www.agid.gov.it/sites/agid/files/2025-06/linee_guida_pdnd_interoperabilita.png" width="1920" height="1080" alt="Linee Guida PDND"&gt;
+
+&lt;/div&gt;
+        &lt;/div&gt;
+
+&lt;/div&gt;
+
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;È online l'&lt;a href="https://www.agid.gov.it/sites/agid/files/2026-11/Linee_guida_PDND_v2_allegato_7.pdf"&gt;allegato aggiornato&lt;/a&gt; delle Linee Guida sull'infrastruttura tecnologica della PDND per l'interoperabilità dei sistemi informativi e delle basi di dati dedicato alle regole di popolamento, approvato con la &lt;a href="https://trasparenza.agid.gov.it/page/103/details/5668/aggiornamento-dellallegato-7-alle-linee-guida-sullinfrastruttura-tecnologica-della-pdnd-per-linteroperabilita-dei-sistemi-informativi-e-delle-basi-di-dati.html"&gt;Determinazione n. 176 del 23 novembre 2026&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;La novità principale riguarda l'introduzione di due nuove regole di scambio dati che rendono obbligatorio l'uso dell'ID ANPR (il codice identificativo univoco di 9 caratteri associato a ciascun cittadino iscritto all'Anagrafe Nazionale della Popolazione Residente o all'AIRE) come chiave per lo scambio di informazioni sulle persone fisiche tramite PDND.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;L'aggiornamento si è reso necessario a seguito delle disposizioni previste dall'art. 11 del DL n. 19 del 19 febbraio 2026 (convertito, con modificazioni, dalla Legge n. 50 del 20 aprile 2026), che ha modificato gli articoli 50 e 62, commi 3 e 6, del CAD introducendo il Codice identificativo unico per garantire la circolarità dei dati anagrafici e il relativo uso per lo scambio di informazioni tra i soggetti di cui all’art. 2, comma 2 del CAD.&lt;/p&gt;&lt;/div&gt;
+      
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/150" hreflang="it"&gt;PDND&lt;/a&gt;
+
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/47" hreflang="it"&gt;Comunicazioni Tecniche&lt;/a&gt;
+</description>
+  <pubDate>Wed, 25 Nov 2026 15:24:44 +0000</pubDate>
+    <dc:creator>brocceri@agid.gov.it</dc:creator>
+    <guid isPermaLink="false">476 at https://www.agid.gov.it</guid>
+    </item>
+<item>
+  <title>E-Government Survey 2026: Italia in crescita, +7 posizioni nella classifica mondiale</title>
+  <link>https://www.agid.gov.it/it/notizie/e-government-survey-2026-italia-crescita-7-posizioni-nella-classifica-mondiale</link>
+  <description>
+&lt;span&gt;E-Government Survey 2026: Italia in crescita, +7 posizioni nella classifica mondiale&lt;/span&gt;
+
+            &lt;div class="field field--name-field-highlight field--type-boolean field--label-hidden field__item"&gt;false&lt;/div&gt;
+      
+&lt;span&gt;&lt;span&gt;glenda.gentili&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-11-25T15:49:38+01:00" title="Mercoledì, Novembre 25, 2026 - 15:49"&gt;Mer, 11/25/2026 - 15:49&lt;/time&gt;
+&lt;/span&gt;
+
+    &lt;div&gt;
+  
+  
+&lt;div class="field field--name-field-media-image field--type-image field--label-visually_hidden"&gt;
+        &lt;div class="field__item"&gt;  &lt;img loading="lazy" src="https://www.agid.gov.it/sites/agid/files/2026-11/17692.jpg" width="1500" height="1000" alt="Immagine del mondo su una tastiera del PC"&gt;
+
+&lt;/div&gt;
+        &lt;/div&gt;
+
+&lt;/div&gt;
+
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;&lt;span&gt;L'Italia migliora la propria posizione nel panorama globale della trasformazione digitale pubblica. È quanto emerge dalla 14ª edizione dell’E-Government Survey 2026, il rapporto biennale delle Nazioni Unite che monitora lo sviluppo dell’e-government nei Paesi membri attraverso l’E-Government Development Index (EGDI), l’indicatore che misura la maturità digitale delle amministrazioni pubbliche sulla base della qualità dei servizi online, delle infrastrutture digitali e del capitale umano.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Questa edizione assume un significato particolare: celebra infatti 25 anni di analisi globale confermandosi il principale punto di riferimento internazionale per valutare l’evoluzione dei governi digitali. Il rapporto, intitolato &lt;/span&gt;&lt;em&gt;&lt;span&gt;“From Digital Government to Agentic Government”&lt;/span&gt;&lt;/em&gt;&lt;span&gt;, analizza 194 Paesi e descrive una fase di profonda trasformazione, caratterizzata anche dall’integrazione crescente dell’intelligenza artificiale nelle amministrazioni pubbliche. Nel 2026 ben 151 dei 194 Paesi valutati rientrano nelle fasce "alta" o "molto alta" dell'E-Government Development Index (EGDI) e il numero di Paesi che migliorano la propria collocazione supera di quattro volte quello dei Paesi che registrano un peggioramento.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;&lt;span&gt;Nuovi leader globali e centralità dell'Europa&lt;/span&gt;&lt;/h3&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;span&gt;La graduatoria 2026 vede la Repubblica di Corea al primo posto mondiale, seguita da Danimarca e Singapore. Completano la top ten Arabia Saudita, Emirati Arabi Uniti, Islanda, Regno Unito, Estonia, Finlandia e Australia. La classe dei Paesi con il più alto livello di maturità digitale si amplia, passando da 18 a 21 nazioni, con l'ingresso di Irlanda, Polonia e Kazakistan e il ritorno degli Stati Uniti.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;L'Europa si conferma la regione più avanzata al mondo nell'e-government, con un valore medio EGDI pari a 0,8595, davanti ad Asia, Americhe, Oceania e Africa. Il continente non solo mantiene la leadership globale, ma continua a rafforzare la convergenza tra i Paesi membri, riducendo progressivamente i divari interni e ampliando il numero delle nazioni collocate nella fascia "Very High EGDI".&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;&lt;span&gt;Italia in crescita: 44ª nel mondo e 22ª in Europa&lt;/span&gt;&lt;/h3&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;span&gt;In questo contesto, l'Italia registra un risultato positivo, salendo dal 51° al 44° posto a livello mondiale, guadagnando sette posizioni rispetto all'edizione 2024. L'indice EGDI nazionale cresce da 0,8356 a 0,8687 con un incremento del 3,96%, consentendo al Paese di consolidarsi nel gruppo delle nazioni a sviluppo digitale molto elevato (&lt;/span&gt;&lt;em&gt;&lt;span&gt;Very High EGDI&lt;/span&gt;&lt;/em&gt;&lt;span&gt;).&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Anche nel contesto europeo il miglioramento è significativo: l'Italia passa dal 28° al 22° posto tra i 43 Paesi europei, attestandosi leggermente al di sopra della media continentale. Rimane tuttavia distante dai leader europei, come Spagna (11ª posizione mondiale), Germania (18ª) e Polonia (21ª), ed è preceduta anche dalla Grecia (36ª), pur collocandosi davanti alla Francia (45ª).&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Particolarmente rilevante è il miglioramento registrato nell'Online Services Index (OSI), l'indicatore che misura qualità, ampiezza e maturità dei servizi pubblici online. Il valore italiano cresce di circa l'8%, confermando il rafforzamento dell'offerta digitale rivolta a cittadini e imprese.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Un ulteriore elemento di interesse riguarda il livello locale: Roma si colloca al 27° posto nel ranking mondiale delle città, confermando il buon livello di sviluppo dei servizi digitali erogati dall'amministrazione comunale.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Le Nazioni Unite citano inoltre espressamente l'Italia tra i Paesi europei che hanno registrato i progressi più significativi nell'ultimo biennio, insieme a Spagna, Polonia, Serbia, Moldova e Ucraina.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;h3&gt;&lt;span&gt;Dall'e-government all'Agentic Government&lt;/span&gt;&lt;/h3&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Il tema caratterizzante dell'edizione 2026 è rappresentato dal concetto di Agentic Government, cui il rapporto dedica un intero capitolo. Le Nazioni Unite descrivono una nuova fase evolutiva della pubblica amministrazione digitale, nella quale l'intelligenza artificiale non si limita ad automatizzare attività specifiche, ma contribuisce a rendere l'azione pubblica più proattiva, predittiva e orientata ai risultati.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Secondo il rapporto, l'evoluzione verso l'Agentic Government potrà consentire alle amministrazioni di anticipare i bisogni dei cittadini, individuare automaticamente situazioni di diritto non ancora esercitate, migliorare il coordinamento tra enti e personalizzare l'erogazione dei servizi pubblici. Si tratta, però, non di una semplice innovazione tecnologica, ma di una trasformazione istituzionale che richiede solide garanzie in termini di governance, trasparenza, supervisione umana, qualità dei dati e tutela dei diritti.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Proprio per questo è allo studio lo sviluppo di un futuro Agentic Government Index, destinato a valutare non soltanto il livello di adozione dell'intelligenza artificiale nelle amministrazioni, ma anche la capacità di generare benefici concreti per cittadini e istituzioni, misurando al tempo stesso l'adeguatezza dei sistemi di governance, accountability e controllo.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Leggi l’intero&amp;nbsp;&lt;/span&gt;&lt;a href="https://desapublications.un.org/file/23141/download"&gt;&lt;span lang="IT"&gt;Rapporto&lt;/span&gt;&lt;/a&gt;&lt;span&gt;.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+      
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/122" hreflang="it"&gt;Relazioni internazionali&lt;/a&gt;
+
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/42" hreflang="it"&gt;News&lt;/a&gt;
+</description>
+  <pubDate>Wed, 25 Nov 2026 14:49:38 +0000</pubDate>
+    <dc:creator>glenda.gentili</dc:creator>
+    <guid isPermaLink="false">475 at https://www.agid.gov.it</guid>
+    </item>
+<item>
+  <title>Specifiche Tecniche SUAP: rimozione dei test sulla gestione delle richieste prive del token di sicurezza</title>
+  <link>https://www.agid.gov.it/it/notizie/specifiche-tecniche-suap-rimozione-dei-test-sulla-gestione-delle-richieste-prive-del-token</link>
+  <description>
+&lt;span&gt;Specifiche Tecniche SUAP: rimozione dei test sulla gestione delle richieste prive del token di sicurezza&lt;/span&gt;
+
+            &lt;div class="field field--name-field-highlight field--type-boolean field--label-hidden field__item"&gt;false&lt;/div&gt;
+      
+&lt;span&gt;&lt;span&gt;glenda.gentili&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-11-25T12:09:08+01:00" title="Mercoledì, Novembre 25, 2026 - 12:09"&gt;Mer, 11/25/2026 - 12:09&lt;/time&gt;
+&lt;/span&gt;
+
+    &lt;div&gt;
+  
+  
+&lt;div class="field field--name-field-media-image field--type-image field--label-visually_hidden"&gt;
+        &lt;div class="field__item"&gt;  &lt;img loading="lazy" src="https://www.agid.gov.it/sites/agid/files/2026-01/img_suap_sue.png" width="1920" height="1080" alt="immagine decorativa stock con riquadri azzurri e sfondo blu. A sinistra scritta in bianco &amp;quot;Suap/SUE - Digitalizzazione&amp;quot; "&gt;
+
+&lt;/div&gt;
+        &lt;/div&gt;
+
+&lt;/div&gt;
+
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p class="text-align-justify Paragraph SCXW112058802 BCX0"&gt;&lt;span class="TextRun SCXW112058802 BCX0 NormalTextRun" lang="IT-IT"&gt;Lo standard IETF RFC 6750 (&lt;/span&gt;&lt;span class="TextRun SCXW112058802 BCX0 NormalTextRun SpellingErrorV2Themed" lang="IT-IT"&gt;OAuth&lt;/span&gt;&lt;span class="TextRun SCXW112058802 BCX0 NormalTextRun" lang="IT-IT"&gt; 2.0 Bearer Token Usage, §3.1), su cui si basano i meccanismi di autorizzazione della Piattaforma Digitale Nazionale Dati (PDND), raccomanda che quando una richiesta non contiene alcuna informazione di autenticazione, la risposta non riporti né codici né dettagli relativi all’errore riscontrato.&amp;nbsp;&lt;/span&gt;&lt;span class="EOP Selected SCXW112058802 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW112058802 BCX0"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW112058802 BCX0"&gt;&lt;span class="TextRun SCXW112058802 BCX0 NormalTextRun" lang="IT-IT"&gt;Le Specifiche Tecniche SUAP, pertanto, recepiscono tale indicazione e le richieste prive del token di sicurezza non devono né ricevere risposte firmate né contenere dettagli circa l’errore.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW112058802 BCX0"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify Paragraph SCXW112058802 BCX0"&gt;&lt;span class="TextRun SCXW112058802 BCX0 NormalTextRun" lang="IT-IT"&gt;Per questo motivo, i relativi test sono stati rimossi e la relativa casistica non deve essere gestita a livello applicativo.&amp;nbsp;&lt;/span&gt;&lt;span class="EOP Selected SCXW112058802 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+      
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/129" hreflang="it"&gt;SUAP e SUE&lt;/a&gt;
+
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/47" hreflang="it"&gt;Comunicazioni Tecniche&lt;/a&gt;
+</description>
+  <pubDate>Wed, 25 Nov 2026 11:09:08 +0000</pubDate>
+    <dc:creator>glenda.gentili</dc:creator>
+    <guid isPermaLink="false">474 at https://www.agid.gov.it</guid>
+    </item>
+<item>
+  <title>IT-Wallet: al via il portafoglio pubblico con nuovi documenti digitali e maggiore sicurezza</title>
+  <link>https://www.agid.gov.it/it/notizie/it-wallet-al-il-portafoglio-pubblico-con-nuovi-documenti-digitali-e-maggiore-sicurezza</link>
+  <description>
+&lt;span&gt;IT-Wallet: al via il portafoglio pubblico con nuovi documenti digitali e maggiore sicurezza&lt;/span&gt;
+
+            &lt;div class="field field--name-field-highlight field--type-boolean field--label-hidden field__item"&gt;false&lt;/div&gt;
+      
+&lt;span&gt;&lt;span&gt;glenda.gentili&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-11-23T17:13:05+01:00" title="Lunedì, Novembre 23, 2026 - 17:13"&gt;Lun, 11/23/2026 - 17:13&lt;/time&gt;
+&lt;/span&gt;
+
+    &lt;div&gt;
+  
+  
+&lt;div class="field field--name-field-media-image field--type-image field--label-visually_hidden"&gt;
+        &lt;div class="field__item"&gt;  &lt;img loading="lazy" src="https://www.agid.gov.it/sites/agid/files/2026-11/2149168660.jpg" width="1500" height="1000" alt="Persona con cellulare in mano"&gt;
+
+&lt;/div&gt;
+        &lt;/div&gt;
+
+&lt;/div&gt;
+
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;Il sistema IT-Wallet compie un passo fondamentale verso la piena operatività con la graduale apertura del portafoglio digitale pubblico sull’app IO&amp;nbsp;a un numero sempre maggiore di utenti, selezionati con criterio randomico tra chi utilizza l’app, fino a renderlo disponibile a tutti i cittadini e residenti a partire da oggi 23 novembre. Maggiore sicurezza, nuovi documenti e attestati digitali in linea con gli standard europei sono gli elementi al centro di questa nuova fase.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;Per attivare volontariamente il portafoglio IT-Wallet pubblico su app IO è necessario essere in possesso di una Carta d’Identità Elettronica (CIE). Una volta attivato, è possibile aggiungere al proprio Portafoglio in app la versione digitale dei seguenti documenti, utilizzabili in sostituzione dei corrispondenti fisici:&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p class="text-align-justify"&gt;&lt;span&gt;la&amp;nbsp;Patente di guida che, oltre a dimostrare l’abilitazione alla guida in caso di controlli delle forze dell’ordine, ora può essere utilizzata come documento di riconoscimento;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="text-align-justify"&gt;&lt;span&gt;la&amp;nbsp;Tessera Sanitaria - Tessera Europea di Assicurazione Malattia;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="text-align-justify"&gt;&lt;span&gt;la Carta Europea della Disabilità;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="text-align-justify"&gt;&lt;span&gt;l’Attestato di residenza;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="text-align-justify"&gt;&lt;span&gt;i&amp;nbsp;Titoli di studio scolastici;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="text-align-justify"&gt;&lt;span&gt;la&amp;nbsp;Frequenza scolastica;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="text-align-justify"&gt;&lt;span&gt;i&amp;nbsp;Titoli accademici;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="text-align-justify"&gt;&lt;span&gt;l’Iscrizione&amp;nbsp;accademica.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify"&gt;&amp;nbsp;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;I documenti digitali vedranno un ampliamento progressivo e potranno essere utilizzati in Italia negli stessi contesti d’uso già previsti per i corrispettivi fisici.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;Il portafoglio digitale può essere presentato di persona ai soggetti erogatori di servizi, che ne verificano la validità in modo sicuro e istantaneo attraverso “Valida Documenti”, l’app pubblica di verifica dal vivo del sistema, scaricabile dall’App Store e Google Play. Il portafoglio potrà inoltre essere utilizzato per accedere ai servizi online tramite il pulsante “Entra con IT-Wallet”, che sarà progressivamente disponibile sulle piattaforme degli enti che aderiranno al sistema.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;“Con 13 milioni di attivazioni, Documenti su IO ha avvicinato milioni di cittadini a un nuovo modo di utilizzare i propri documenti. Oggi, con IT-Wallet, compiamo un salto in avanti: ampliamo le possibilità offerte dall’identità digitale e introduciamo maggiori garanzie di sicurezza, più documenti e nuove funzionalità, in linea con gli obiettivi europei. L'Italia è nel gruppo di testa dei Paesi europei che stanno rilasciando i propri portafogli di identità digitale e prosegue così il percorso di innovazione dei servizi nazionali, lasciando sempre ai cittadini la libertà di scegliere se attivare IT-Wallet”, ha dichiarato il&amp;nbsp;Sottosegretario alla Presidenza del Consiglio con delega all’innovazione tecnologica Alessio Butti.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;Il rilascio pubblico della funzionalità “Documenti su IO” nel 2024, che resterà disponibile nella versione attuale fino a luglio 2027, e l’apertura dell’ambiente di test ai privati, avvenuta a maggio 2026, sono stati passaggi strategici verso l’attivazione di un sistema in grado di ampliare gli ambiti di utilizzo dell’identità digitale e di semplificare l’accesso ai servizi pubblici e privati, generando benefici per persone, pubbliche amministrazioni e imprese.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&amp;nbsp;&lt;/p&gt;&lt;h3 class="text-align-justify"&gt;&lt;span&gt;&lt;strong&gt;Il sistema IT-Wallet&lt;/strong&gt;&lt;/span&gt;&lt;/h3&gt;&lt;p class="text-align-justify"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;Pensato per semplificare l’accesso ai servizi pubblici e privati, il sistema IT-Wallet consente di conservare e utilizzare in modo sicuro identità digitale, documenti e attestati elettronici, rendendo più semplici e immediate le interazioni sia online sia nel mondo fisico. L’ecosistema sarà composto, oltre che dal portafoglio digitale pubblico integrato nell’app IO e sviluppato da PagoPA S.p.A., anche da portafogli digitali privati messi a disposizione da operatori di mercato, tutti conformi a standard comuni di sicurezza, interoperabilità, protezione dei dati ed erogazione dei servizi minimi.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;A guidare l'iniziativa è il&amp;nbsp;Dipartimento per la trasformazione digitale della Presidenza del Consiglio dei ministri, che opera in collaborazione con l'Istituto Poligrafico e Zecca dello Stato, responsabile dell'infrastruttura centrale del sistema e dell'emissione digitale degli attestati elettronici pubblici e delle informazioni di identificazione personale,&amp;nbsp;PagoPA S.p.A., gestore dell'app IO e fornitore dell'IT-Wallet pubblico, l’Agenzia per l’Italia Digitale&amp;nbsp;per il quadro regolamentare e l’Agenzia per la cybersicurezza nazionale per gli aspetti di cybersicurezza.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;La messa a disposizione dei documenti digitali nell’IT-Wallet è stata infatti il risultato di una stretta collaborazione istituzionale che ha visto il coinvolgimento attivo delle amministrazioni titolari delle fonti autentiche: il Ministero delle Infrastrutture e dei Trasporti per la patente di guida; il Ministero dell’Economia e delle Finanze – Ragioneria generale dello Stato per la Tessera Sanitaria – Tessera Europea di Assicurazione Malattia; l’INPS per la Carta Europea della Disabilità; il Ministero dell’Interno per l’attestato di residenza; il Ministero dell’Istruzione e del Merito per i titoli di studio e la frequenza scolastica; il Ministero dell’Università e della Ricerca per i titoli e le iscrizioni accademiche.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;L'avvio delle nuove funzionalità del sistema IT-Wallet e l'apertura agli utenti avvengono in coerenza con il quadro normativo nazionale, previsto dall'articolo&amp;nbsp;64-quater del Codice dell'Amministrazione Digitale.&lt;/span&gt;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&amp;nbsp;&lt;/p&gt;&lt;p class="text-align-justify elementtoproof"&gt;&lt;span&gt;Per maggiori informazioni sul sistema è possibile consultare il sito ufficiale &lt;/span&gt;&lt;a href="https://www.wallet.gov.it/"&gt;&lt;span&gt;&lt;u&gt;wallet.gov.it&lt;/u&gt;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
+      
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/149" hreflang="it"&gt;IT-Wallet&lt;/a&gt;
+
+    &lt;a href="https://www.agid.gov.it/it/taxonomy/term/42" hreflang="it"&gt;News&lt;/a&gt;
+</description>
+  <pubDate>Mon, 23 Nov 2026 16:13:05 +0000</pubDate>
+    <dc:creator>glenda.gentili</dc:creator>
+    <guid isPermaLink="false">473 at https://www.agid.gov.it</guid>
+    </item>
+<item>
+  <title>Responsabile per la transizione digitale</title>
+  <link>https://www.agid.gov.it/it/ambiti-intervento/responsabile-transizione-digitale</link>
+  <description>
+&lt;span&gt;Responsabile per la transizione digitale&lt;/span&gt;
+
+    
+
+
+  &lt;div data-themer-uuid="themer-6de2feaf-dc43-4bf1-9eac-9083bd4811c8" class="paragraph paragraph--type--title paragraph--view-mode--default component title-description in-row" style&gt;
+          
+      
+
+      &lt;div class="content-wrapper"&gt;
+                  &lt;div class="title primary"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;&lt;span&gt;Responsabile per la Transizione Digitale&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+      &lt;/div&gt;
+        
+                  &lt;div class="description-container"&gt;
+                          &lt;div class="description"&gt;
+            &lt;div class="field field--name-field-description field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;&lt;span&gt;Il Responsabile per la Transizione Digitale (RTD) è la figura dirigenziale della PA che ha tra le sue principali funzioni quella di garantire operativamente la trasformazione digitale dell'amministrazione, coordinandola nello sviluppo dei servizi pubblici digitali e nell’adozione di nuovi modelli di relazione trasparenti e aperti con i cittadini.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+      &lt;/div&gt;
+            
+            
+                      &lt;/div&gt;
+              &lt;/div&gt;
+
+      &lt;/div&gt;
+
+        
+    
+  &lt;div class="paragraph paragraph--type--index paragraph--view-mode--default margin_bottom_10 margin_bottom_5_mob component index-banner" style&gt;
+          
+
+      &lt;div class="content-wrapper"&gt;
+        &lt;div class="title-banner mobile"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Indice&lt;/p&gt;&lt;/div&gt;
+      &lt;/div&gt;
+        &lt;div class="index-wrapper"&gt;
+          &lt;div class="title-banner"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Indice&lt;/p&gt;&lt;/div&gt;
+      &lt;/div&gt;
+          &lt;nav class="wrapper-options" aria-label="navigazione" secondaria della sidebar&gt;
+            &lt;ul class="options"&gt;
+                                                                                              
+                                  &lt;li class="option active"&gt;
+                    &lt;a href="#index-0" role="tab"&gt;
+                      Chi è e cosa fa il Responsabile per la Transizione al Digitale
+                    &lt;/a&gt;
+                  &lt;/li&gt;
+                                                                                                                  
+                                                                                                
+                                  &lt;li class="option "&gt;
+                    &lt;a href="#index-1" role="tab"&gt;
+                      Nomina del RTD in forma associata
+                    &lt;/a&gt;
+                  &lt;/li&gt;
+                                                                                                                  
+                                                                                                
+                                                                                                
+                                  &lt;li class="option "&gt;
+                    &lt;a href="#index-2" role="tab"&gt;
+                      ReTe Digitale, la community degli RTD
+                    &lt;/a&gt;
+                  &lt;/li&gt;
+                                                                                                                  
+                                                                                                
+                                  &lt;li class="option "&gt;
+                    &lt;a href="#index-3" role="tab"&gt;
+                      I laboratori RTD
+                    &lt;/a&gt;
+                  &lt;/li&gt;
+                                                                                                                  
+                                                                                                
+                                  &lt;li class="option "&gt;
+                    &lt;a href="#index-4" role="tab"&gt;
+                      Risorse utili
+                    &lt;/a&gt;
+                  &lt;/li&gt;
+                                                                                                                  
+                                                                                                
+                                          &lt;/ul&gt;
+          &lt;/nav&gt;
+
+          &lt;div data-select-up-search class="select-dropdown" aria-label="navigazione" secondaria&gt;
+            &lt;select data-select-search name="index-select" id="index-select" class="select"&gt;
+                                                                                                                                &lt;option value="index-0" title="Chi è e cosa fa il Responsabile per la Transizione al Digitale"&gt;Chi è e cosa fa il Responsabile per la Transizione al Digitale&lt;/option&gt;
+                                                                                                                                                                                                                                                    &lt;option value="index-1" title="Nomina del RTD in forma associata"&gt;Nomina del RTD in forma associata&lt;/option&gt;
+                                                                                                                                                                                                                                                                                                                                                    &lt;option value="index-2" title="ReTe Digitale, la community degli RTD"&gt;ReTe Digitale, la community degli RTD&lt;/option&gt;
+                                                                                                                                                                                                                                                    &lt;option value="index-3" title="I laboratori RTD"&gt;I laboratori RTD&lt;/option&gt;
+                                                                                                                                                                                                                                                    &lt;option value="index-4" title="Risorse utili"&gt;Risorse utili&lt;/option&gt;
+                                                                                                                                                                                                                                                            &lt;/select&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class="content"&gt;
+          
+        &lt;div class="paragraph paragraph--type--bookmark paragraph--view-mode--default component bookmark"&gt;
+                    
+
+          &lt;div class="d-none"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Chi è e cosa fa il Responsabile per la Transizione al Digitale&lt;/p&gt;
+&lt;/div&gt;
+      &lt;/div&gt;
+            &lt;/div&gt;
+
+    
+
+  &lt;div data-themer-uuid="themer-3392ea83-f5cf-48f6-aa65-d5b095922e90" class="paragraph paragraph--type--article-item-list paragraph--view-mode--default component article-item-list" style&gt;
+          
+      
+
+      &lt;div class="content-wrapper"&gt;
+                  &lt;div class="title primary"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;h3&gt;Chi è e cosa fa il Responsabile per la Transizione al Digitale&lt;/h3&gt;&lt;/div&gt;
+      &lt;/div&gt;
+                          &lt;div class="description"&gt;
+            &lt;div class="field field--name-field-description field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Il Responsabile per la Transizione Digitale (RTD) è una figura introdotta dal &lt;a href="https://web.archive.org/web/20261105020035/https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82" target="_blank" aria-label="Apre la pagina del sito di Normattiva in una nuova scheda"&gt;Codice dell'Amministrazione Digitale (CAD)&lt;/a&gt; per guidare e coordinare la trasformazione digitale delle pubbliche amministrazioni.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;La sua nomina è obbligatoria per tutte le PA, così come previsto dall' art. 17 del CAD e sollecitato dal Ministero per la Pubblica Amministrazione con la &lt;a href="https://web.archive.org/web/20261105020035/https://www.agid.gov.it/sites/agid/files/2024-08/Circolare_ministro_PA_n_3_del_2018.pdf" target="_blank" aria-label="Apre il PDF della circolare in una nuova scheda"&gt;Circolare n. 3 del 1 ottobre 2018&lt;/a&gt;: le amministrazioni, infatti, devono individuare un Ufficio per la Transizione Digitale (UTD) - il cui responsabile è il RTD - a cui competono le attività di riorganizzazione dei processi in modo da creare un’amministrazione digitale e trasparente, con servizi di qualità e facilmente accessibili, garantendo efficienza ed economicità.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Di seguito, i principali compiti dell’Ufficio per la Trasformazione Digitale:&lt;/p&gt;&lt;/div&gt;
+      &lt;/div&gt;
+        
+        &lt;div class="list"&gt;
+                                                            
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;span class="TextRun SCXW99658937 BCX0 NormalTextRun" lang="IT-IT"&gt;coordinamento strategico dello sviluppo dei sistemi informativi di telecomunicazione e fonia;&lt;/span&gt;&lt;span class="EOP SCXW99658937 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                                                                        
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;span class="TextRun SCXW13016934 BCX0 NormalTextRun" lang="IT-IT"&gt;indirizzo e coordinamento dello sviluppo dei servizi, sia interni sia esterni, forniti dai sistemi informativi di telecomunicazione e fonia dell'amministrazione;&lt;/span&gt;&lt;span class="EOP SCXW13016934 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                                                                        
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;span class="TextRun SCXW43858584 BCX0 NormalTextRun" lang="IT-IT"&gt;indirizzo, pianificazione, coordinamento e monitoraggio della sicurezza informatica relativamente ai dati, ai sistemi e alle infrastrutture anche in relazione al sistema pubblico di connettività;&lt;/span&gt;&lt;span class="EOP SCXW43858584 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                                                                        
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;span class="TextRun SCXW156403089 BCX0 NormalTextRun" lang="IT-IT"&gt;accesso dei soggetti disabili agli strumenti informatici e promozione dell'accessibilità;&lt;/span&gt;&lt;span class="EOP SCXW156403089 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                                                                        
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;br&gt;&lt;span class="TextRun SCXW165608991 BCX0 NormalTextRun" lang="IT-IT"&gt;analisi periodica della coerenza tra l'organizzazione dell'amministrazione e l'utilizzo delle tecnologie dell'informazione e della comunicazione, al fine di migliorare la soddisfazione dell'utenza e la qualità dei servizi nonché di ridurre i tempi e i costi dell'azione amministrativa;&lt;/span&gt;&lt;span class="EOP SCXW165608991 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                                                                        
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;span class="TextRun SCXW241157163 BCX0 NormalTextRun" lang="IT-IT"&gt;cooperazione alla revisione della riorganizzazione dell'amministrazione;&lt;/span&gt;&lt;span class="EOP SCXW241157163 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                                                                        
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;span class="TextRun SCXW116787528 BCX0 NormalTextRun" lang="IT-IT"&gt;indirizzo, coordinamento e monitoraggio della pianificazione prevista per lo sviluppo e la gestione dei sistemi informativi di telecomunicazione e fonia;&lt;/span&gt;&lt;span class="EOP SCXW116787528 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                                                                        
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;span&gt;progettazione e coordinamento delle iniziative rilevanti ai fini di una più efficace erogazione di servizi in rete a cittadini e imprese mediante gli strumenti della cooperazione applicativa tra pubbliche amministrazioni, inclusa la predisposizione e l'attuazione di accordi di servizio tra amministrazioni per la realizzazione e compartecipazione dei sistemi informativi cooperativi; promozione delle iniziative attinenti l’attuazione delle direttive impartite dal Presidente del Consiglio dei Ministri o dal Ministro delegato per l'innovazione e le tecnologie;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                                                                        
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;span class="TextRun SCXW183581463 BCX0 NormalTextRun" lang="IT-IT"&gt;pianificazione e coordinamento del processo di diffusione, all'interno dell'amministrazione, dei sistemi di identità e domicilio digitale, posta elettronica, protocollo informatico, firma digitale o firma elettronica qualificata e mandato informatico, e delle norme in materia di accessibilità e fruibilità nonché del processo di integrazione e interoperabilità tra i sistemi e servizi dell'amministrazione;&lt;/span&gt;&lt;span class="EOP SCXW183581463 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                                                                        
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;span class="TextRun SCXW65067412 BCX0 NormalTextRun" lang="IT-IT"&gt;pianificazione e coordinamento degli acquisti di soluzioni e sistemi informatici, telematici e di telecomunicazione, al fine di garantirne la compatibilità con gli obiettivi di attuazione dell'agenda digitale e, in particolare, con quelli stabiliti nel piano triennale.&lt;/span&gt;&lt;span class="EOP SCXW65067412 BCX0"&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                              &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;/div&gt;
+
+        &lt;div class="paragraph paragraph--type--bookmark paragraph--view-mode--default component bookmark"&gt;
+                    
+
+          &lt;div class="d-none"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Nomina del RTD in forma associata&lt;/p&gt;
+&lt;/div&gt;
+      &lt;/div&gt;
+            &lt;/div&gt;
+
+    
+
+  &lt;div data-themer-uuid="themer-1fe61264-3f0b-434c-8b68-7b3c2ee8a261" class="paragraph paragraph--type--simple-text paragraph--view-mode--default component simple-text" style&gt;
+          
+      
+
+      &lt;div class="content-wrapper"&gt;
+                  &lt;div class="title secondary"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;h3&gt;Nomina del RTD in forma associata&lt;/h3&gt;&lt;/div&gt;
+      &lt;/div&gt;
+        
+                  &lt;div class="description"&gt;&lt;p&gt;Le pubbliche amministrazioni diverse dalle amministrazioni dello Stato possono valutare l’opzione della nomina del RTD e della costituzione dell’UTD in forma associata. A tal proposito, AgID mette a disposizione un vademecum che fornisce indicazioni e strumenti funzionali alle amministrazioni che intendono procedere con l'individuazione associata di RTD e UTD, proponendo esempi e modelli che possono fornire spunti funzionali.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Il documento è stato redatto da un gruppo di lavoro coordinato da AgID e composto dalle amministrazioni e dagli enti partecipanti al laboratorio “Nomina del Responsabile per la Transizione Digitale in forma associata”, con il contributo dell’Associazione Nazionale Comuni Italiani (ANCI), del Dipartimento Affari Regionali e Autonomie (DARA) della Presidenza del Consiglio dei Ministri e dell’Unione Province d’Italia (UPI). &amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Il vademecum contiene anche un quadro descrittivo sullo stato dell’arte delle nomine dei RTD e della gestione associata della funzione ICT e dell’UTD nelle Unioni di Comuni. Inoltre, propone dei percorsi per addivenire alla costituzione dell’UTD in forma associata tramite convenzione o tramite Unione di Comuni e fornisce un format di convenzione tra enti per la nomina associata del RTD che ciascuna amministrazione potrà utilizzare e adattare al proprio contesto.&lt;/p&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+    
+
+
+  &lt;div data-themer-uuid="themer-96cc68f7-7974-412d-ad05-64191b110e58" class="paragraph paragraph--type--attachments-banner paragraph--view-mode--default component attachments-banner" style&gt;
+          
+      
+
+      &lt;div class="content-wrapper"&gt;
+        &lt;div class="wrapper"&gt;
+          
+            &lt;div class="file-grid field field--name-field-file field--type-entity-reference field--label-hidden field__items"&gt;
+                            &lt;div class="field__item file"&gt;
+        
+        
+        
+    
+    
+&lt;div class="attachment"&gt;
+  &lt;div class="icon" aria-hidden="true"&gt;&lt;/div&gt;
+  &lt;div class="textual-part"&gt;
+    &lt;div class="wrapper-tags-title"&gt;
+      &lt;a class="subtitle" href="https://www.agid.gov.it/sites/agid/files/2024-06/Vademecum%20nomina%20RTD%20e%20UTD%20%20in%20forma%20associata.pdf" target="_blank" aria-label="Vademecum per la nomina di RTD e UTD in forma associata apre in una nuova scheda File PDF, 5,3 megabyte, data di caricamento 25/06/2024"&gt;
+        Vademecum per la nomina di RTD e UTD in forma associata&lt;/a&gt;
+              &lt;div class="tags"&gt;
+          &lt;span class="sr-only"&gt;Categorie&lt;/span&gt;
+                                  &lt;div class="tag"&gt;
+              Responsabile per la Transizione Digitale
+            &lt;/div&gt;
+                    &lt;div class="number-hidden d-none" role="button" aria-label="Mostra altri [n] elementi"&gt;
+            &lt;div class="plus"&gt;
+              +
+            &lt;/div&gt;
+            &lt;div class="number"&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+          &lt;/div&gt;
+    &lt;div class="info" aria-label="File PDF, 5,3 megabyte, data di caricamento 25/06/2024"&gt;
+      PDF | 5,3 MB | 25/06/2024
+    &lt;/div&gt;
+          &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;
+                    &lt;/div&gt;
+    
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;/div&gt;
+
+        &lt;div class="paragraph paragraph--type--bookmark paragraph--view-mode--default component bookmark"&gt;
+                    
+
+          &lt;div class="d-none"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;ReTe Digitale, la community degli RTD&lt;/p&gt;
+&lt;/div&gt;
+      &lt;/div&gt;
+            &lt;/div&gt;
+
+    
+
+  &lt;div data-themer-uuid="themer-5289ce5e-ae40-4072-a5d3-3ec5ddb27201" class="paragraph paragraph--type--article-item-list paragraph--view-mode--default component article-item-list" style&gt;
+          
+      
+
+      &lt;div class="content-wrapper"&gt;
+                  &lt;div class="title primary"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;h3&gt;ReTe Digitale, la community degli RTD&lt;/h3&gt;&lt;/div&gt;
+      &lt;/div&gt;
+                          &lt;div class="description"&gt;
+            &lt;div class="field field--name-field-description field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;&lt;a href="https://web.archive.org/web/20261105020035/https://www.retedigitale.gov.it/" target="_blank" aria-label="Apre il sito Rete Digitale in una nuova scheda"&gt;ReTeDigitale&lt;/a&gt; è la piattaforma di community di AgID dedicata ai Responsabili per la Transizione Digitale (RTD) e al personale degli Uffici Transizione Digitale (UTD) delle Amministrazioni e degli Enti presenti nell'Indice dei domicili digitali della Pubblica Amministrazione e dei Gestori di Pubblici Servizi (&lt;a href="https://web.archive.org/web/20261105020035/https://indicepa.gov.it/" target="_blank" aria-label="Apre il sito IPA in una nuova scheda"&gt;IndicePA&lt;/a&gt;).&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Il suo scopo è quello di favorire la condivisione di informazioni, strumenti di lavoro, iniziative e aggiornamenti di interesse per facilitare le attività di semplificazione e digitalizzazione in capo al RTD; all’interno della piattaforma sono disponibili inoltre spazi di community.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;A sostegno del rafforzamento dei RTD e degli UTD si ritiene strategica la disponibilità di strumenti utili ed iniziative per favorire l’aggiornamento sulle materie di competenza e per condividere soluzioni e pratiche, nonché di occasioni di incontro e tavoli di confronto interistituzionali.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;È in quest’ottica che AGID mette a disposizione all’interno della piattaforma di community ReTeDigitale , le comunità digitali tematiche/ territoriali, che con i Laboratori, hanno l’obiettivo di supportare i processi di trasformazione digitale nelle Amministrazioni centrali, locali e negli Enti presenti nell’Indice dei domicili digitali della Pubblica Amministrazione e dei Gestori di pubblici servizi.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Per iscriversi alla piattaforma, il Responsabile per la Transizione Digitale o il dipendente che fa parte dell'Ufficio Transizione Digitale può inviare una richiesta cliccando sul bottone “Iscriviti” disponibile alla pagina ReTeDigitale - login, indicando codice IPA dell'ente di appartenenza e indirizzo di posta elettronica istituzionale.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Ogni richiesta inviata da personale dell’UTD, sarà trasmessa al Responsabile per la Transizione Digitale dell'ente di appartenenza per l'approvazione. Per informazioni, è possibile scrivere a retedigitale@agid.gov.it.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Le Amministrazioni e gli Enti presenti nell’Indice dei domicili digitali della Pubblica Amministrazione e dei Gestori di pubblici servizi possono, inoltre, proporre ad AgID l’attivazione di una comunità digitale tematica o territoriale, attraverso l'apposito modulo.&lt;/p&gt;&lt;/div&gt;
+      &lt;/div&gt;
+        
+        &lt;div class="list"&gt;
+                                                            
+                          &lt;div class="item"&gt;
+                &lt;div class="arrow"&gt;
+                  &lt;div class="icon"&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class="text"&gt;
+                                    &lt;div class="description"&gt;&lt;p&gt;&lt;a class="external" href="https://web.archive.org/web/20261105020035/https://www.retedigitale.gov.it/"&gt;&amp;gt; Vai al sito ReTe Digitale&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+                              &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;/div&gt;
+
+        &lt;div class="paragraph paragraph--type--bookmark paragraph--view-mode--default component bookmark"&gt;
+                    
+
+          &lt;div class="d-none"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;I laboratori RTD&lt;/p&gt;
+&lt;/div&gt;
+      &lt;/div&gt;
+            &lt;/div&gt;
+
+    
+
+  &lt;div data-themer-uuid="themer-08d850fb-ec18-4879-813c-c5532f29baf0" class="paragraph paragraph--type--simple-text paragraph--view-mode--default component simple-text" style&gt;
+          
+      
+
+      &lt;div class="content-wrapper"&gt;
+                  &lt;div class="title secondary"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;h3&gt;I laboratori RTD&lt;/h3&gt;&lt;/div&gt;
+      &lt;/div&gt;
+        
+                  &lt;div class="description"&gt;&lt;p&gt;L’edizione 2022-2024 del Piano triennale per l’informatica nella Pubblica Amministrazione ha previsto lo svolgimento, da parte di AgID, di attività di supporto dedicate alle PA per la nomina e il consolidamento del ruolo del Responsabile della Transizione Digitale (RTD) e per migliorare l’operatività dell’Ufficio Transizione Digitale.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;A partire da dicembre 2022, AgID ha dato vita ai laboratori con l’obiettivo di aprire dei canali di dialogo con le Amministrazioni che possano stimolare il confronto, valorizzare le esperienze, condividere conoscenze e progettualità, anche attraverso spazi di community su ReTeDigitale, e fornire loro supporto nell’attuazione degli adempimenti riguardanti la figura del RTD.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;In particolare, sono stati attivati tre laboratori:&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;ul&gt;&lt;li data-list-item-id="e12582fecbac8264b4e55465138b5c983"&gt;il Laboratorio “Nomina del RTD in forma associata”;&lt;/li&gt;&lt;li data-list-item-id="ec9f3acc5fc06c0c4ac47762dabf50e98"&gt;il Laboratorio "Aggiornamento del profilo di e-leadership";&lt;/li&gt;&lt;li data-list-item-id="e0725a691710bfc83a99e97f096069bc3"&gt;il Laboratorio "Modelli organizzativi/operativi dell'Ufficio per la transizione digitale”.&amp;nbsp;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;I laboratori, coordinati da AgID, sono realizzati da gruppi di lavoro composti da Amministrazioni ed Enti presenti nell'Indice dei domicili digitali della Pubblica Amministrazione e dei Gestori di Pubblici Servizi (IndicePA) di varia natura e livello istituzionale; sono finalizzati a mappare e condividere buone pratiche e a produrre con un approccio partecipativo modelli, schemi e format da sperimentare con enti pilota.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Il Laboratorio “Nomina del RTD in forma associata” ha prodotto e reso disponibile a giugno 2024 il “&lt;a href="https://web.archive.org/web/20261105020035/https://www.agid.gov.it/sites/agid/files/2024-06/Vademecum%20nomina%20RTD%20e%20UTD%20%20in%20forma%20associata.pdf"&gt;Vademecum sulla nomina del RTD e sulla costituzione dell'UTD in forma associata&lt;/a&gt;”, mentre nel gennaio 2026 è stato pubblicato &lt;span&gt;il report “&lt;/span&gt;&lt;a href="https://web.archive.org/web/20261105020035/https://www.agid.gov.it/sites/agid/files/2026-01/Report%20Laboratorio%20nomina%20RTD%20in%20forma%20associata_acc.pdf"&gt;&lt;span&gt;Analisi relativa alle PA pilota che hanno adottato il modello di nomina del RTD e organizzazione dell’UTD in forma associata&lt;/span&gt;&lt;/a&gt;&lt;span&gt;”.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Il Laboratorio "Aggiornamento del profilo di e-leadership" ha prodotto il report "&lt;a href="https://web.archive.org/web/20261105020035/https://www.agid.gov.it/sites/agid/files/2025-10/Rapporto_competenze_e-leadership.pdf"&gt;Competenze di e-leadership per gestire la transizione digitale della PA&lt;/a&gt;".&lt;/p&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+        &lt;div class="paragraph paragraph--type--bookmark paragraph--view-mode--default component bookmark"&gt;
+                    
+
+          &lt;div class="d-none"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;p&gt;Risorse utili&lt;/p&gt;
+&lt;/div&gt;
+      &lt;/div&gt;
+            &lt;/div&gt;
+
+    
+
+  &lt;div data-themer-uuid="themer-61dc05a9-43d1-4839-8dc4-e7be5467e585" class="paragraph paragraph--type--simple-text paragraph--view-mode--default component simple-text" style&gt;
+          
+      
+
+      &lt;div class="content-wrapper"&gt;
+                  &lt;div class="title secondary"&gt;
+            &lt;div class="field field--name-field-title field--type-text-long field--label-hidden field__item"&gt;&lt;h3&gt;Risorse utili&lt;/h3&gt;&lt;/div&gt;
+      &lt;/div&gt;
+        
+                  &lt;div class="description"&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+
+    
+
+  &lt;div data-themer-uuid="themer-48c69f2d-69f1-4dc4-897d-1e79ecebb09d" class="paragraph paragraph--type--accordion paragraph--view-mode--default component accordion"&gt;
+          
+      
+      &lt;div class="content-wrapper"&gt;
+                                                                                    &lt;div class="accordion-item" role="button" aria-expanded="false"&gt;
+              &lt;input class="accordion-trigger" id="accordion-1" type="checkbox" name="accordion" aria-controls="panel-1"&gt;
+              &lt;label for="accordion-1" tabindex="0"&gt;
+                    &lt;h3 class="accordion-title"&gt;&lt;p&gt;&lt;span&gt;Vademecum, report e guide&lt;/span&gt;&lt;/p&gt;&lt;/h3&gt;
+                &lt;div class="icn"&gt;&lt;/div&gt;
+              &lt;/label&gt;
+
+              &lt;div class="accordion-panel" id="panel-1" aria-labelledby="accordion-1" aria-hidden="true"&gt;
+                                &lt;div class="wrapper-panel"&gt;
+                  
+
+
+  &lt;div data-themer-uuid="themer-602591cc-1d27-4a28-9968-91ece9757ee2" class="paragraph paragraph--type--attachments-banner paragraph--view-mode--default component attachments-banner" style&gt;
+          
+      
+
+      &lt;div class="content-wrapper"&gt;
+        &lt;div class="wrapper"&gt;
+          
+            &lt;div class="file-grid field field--name-field-file field--type-entity-reference field--label-hidden field__items"&gt;
+                            &lt;div class="field__item file"&gt;
+        
+        
+        
+    
+    
+&lt;div class="attachment"&gt;
+  &lt;div class="icon" aria-hidden="true"&gt;&lt;/div&gt;
+  &lt;div class="textual-part"&gt;
+    &lt;div class="wrapper-tags-title"&gt;
+      &lt;a class="subtitle" href="https://www.agid.gov.it/sites/agid/files/2024-06/Vademecum%20nomina%20RTD%20e%20UTD%20%20in%20forma%20associata.pdf" target="_blank" aria-label="Vademecum per la nomina di RTD e UTD in forma associata apre in una nuova scheda File PDF, 5,3 megabyte, data di caricamento 25/06/2024"&gt;
+        Vademecum per la nomina di RTD e UTD in forma associata&lt;/a&gt;
+              &lt;div class="tags"&gt;
+          &lt;span class="sr-only"&gt;Categorie&lt;/span&gt;
+                                  &lt;div class="tag"&gt;
+              Responsabile per la Transizione Digitale
+            &lt;/div&gt;
+                    &lt;div class="number-hidden d-none" role="button" aria-label="Mostra altri [n] elementi"&gt;
+            &lt;div class="plus"&gt;
+              +
+            &lt;/div&gt;
+            &lt;div class="number"&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+          &lt;/div&gt;
+    &lt;div class="info" aria-label="File PDF, 5,3 megabyte, data di caricamento 25/06/2024"&gt;
+      PDF | 5,3 MB | 25/06/2024
+    &lt;/div&gt;
+          &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;
+                            &lt;div class="field__item file"&gt;
+        
+        
+        
+                    
+    
+&lt;div class="attachment"&gt;
+  &lt;div class="icon" aria-hidden="true"&gt;&lt;/div&gt;
+  &lt;div class="textual-part"&gt;
+    &lt;div class="wrapper-tags-title"&gt;
+      &lt;a class="subtitle" href="https://www.agid.gov.it/sites/agid/files/2025-10/Rapporto_competenze_e-leadership.pdf" target="_blank" aria-label="Rapporto sulle competenze di e-leadership apre in una nuova scheda File PDF, 954,2 kilobyte, data di caricamento 21/10/2025"&gt;
+        Rapporto sulle competenze di e-leadership&lt;/a&gt;
+              &lt;div class="tags"&gt;
+          &lt;span class="sr-only"&gt;Categorie&lt;/span&gt;
+                                  &lt;div class="tag"&gt;
+              Piano Triennale
+            &lt;/div&gt;
+                                  &lt;div class="tag"&gt;
+              Rapporto sulle competenze di e-leadership
+            &lt;/div&gt;
+                    &lt;div class="number-hidden d-none" role="button" aria-label="Mostra altri [n] elementi"&gt;
+            &lt;div class="plus"&gt;
+              +
+            &lt;/div&gt;
+            &lt;div class="number"&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+          &lt;/div&gt;
+    &lt;div class="info" aria-label="File PDF, 954,2 kilobyte, data di caricamento 21/10/2025"&gt;
+      PDF | 954,2 KB | 21/10/2025
+    &lt;/div&gt;
+          &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;
+                            &lt;div class="field__item file"&gt;
+        
+        
+        
+                    
+    
+&lt;div class="attachment"&gt;
+  &lt;div class="icon" aria-hidden="true"&gt;&lt;/div&gt;
+  &lt;div class="textual-part"&gt;
+    &lt;div class="wrapper-tags-title"&gt;
+      &lt;a class="subtitle" href="https://www.agid.gov.it/sites/agid/files/2026-01/Report%20Laboratorio%20nomina%20RTD%20in%20forma%20associata_acc.pdf" target="_blank" aria-label="Analisi PA pilota che hanno adottato il modello di nomina RTD in forma associata apre in una nuova scheda File PDF, 478,7 kilobyte, data di caricamento 27/01/2026"&gt;
+        Analisi PA pilota che hanno adottato il modello di nomina RTD in forma associata&lt;/a&gt;
+              &lt;div class="tags"&gt;
+          &lt;span class="sr-only"&gt;Categorie&lt;/span&gt;
+                                  &lt;div class="tag"&gt;
+              Responsabile per la Transizione Digitale
+            &lt;/div&gt;
+                    &lt;div class="number-hidden d-none" role="button" aria-label="Mostra altri [n] elementi"&gt;
+            &lt;div class="plus"&gt;
+              +
+            &lt;/div&gt;
+            &lt;div class="number"&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+          &lt;/div&gt;
+    &lt;div class="info" aria-label="File PDF, 478,7 kilobyte, data di caricamento 27/01/2026"&gt;
+      PDF | 478,7 KB | 27/01/2026
+    &lt;/div&gt;
+          &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;
+                    &lt;/div&gt;
+    
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;/div&gt;
+
+                &lt;/div&gt;
+                              &lt;/div&gt;
+            &lt;/div&gt;
+                                                                                    &lt;div class="accordion-item" role="button" aria-expanded="false"&gt;
+              &lt;input class="accordion-trigger" id="accordion-2" type="checkbox" name="accordion" aria-controls="panel-2"&gt;
+              &lt;label for="accordion-2" tabindex="0"&gt;
+                    &lt;h3 class="accordion-title"&gt;&lt;p&gt;&lt;span&gt;Circolare del Ministro per la PA&lt;/span&gt;&lt;/p&gt;&lt;/h3&gt;
+                &lt;div class="icn"&gt;&lt;/div&gt;
+              &lt;/label&gt;
+
+              &lt;div class="accordion-panel" id="panel-2" aria-labelledby="accordion-2" aria-hidden="true"&gt;
+                                &lt;div class="wrapper-panel"&gt;
+                  
+
+
+  &lt;div data-themer-uuid="themer-a82c02dd-e930-4f51-910b-a8e5b5b4db75" class="paragraph paragraph--type--attachments-banner paragraph--view-mode--default component attachments-banner" style&gt;
+          
+      
+
+      &lt;div class="content-wrapper"&gt;
+        &lt;div class="wrapper"&gt;
+          
+            &lt;div class="file-grid field field--name-field-file field--type-entity-reference field--label-hidden field__items"&gt;
+                            &lt;div class="field__item file"&gt;
+        
+        
+        
+                    
+    
+&lt;div class="attachment"&gt;
+  &lt;div class="icon" aria-hidden="true"&gt;&lt;/div&gt;
+  &lt;div class="textual-part"&gt;
+    &lt;div class="wrapper-tags-title"&gt;
+      &lt;a class="subtitle" href="https://www.agid.gov.it/sites/agid/files/2024-08/Circolare_ministro_PA_n_3_del_2018.pdf" target="_blank" aria-label="Circolare del ministro per la PA n. 3 del 2018 apre in una nuova scheda File PDF, 149,2 kilobyte, data di caricamento 02/08/2024"&gt;
+        Circolare del ministro per la PA n. 3 del 2018&lt;/a&gt;
+              &lt;div class="tags"&gt;
+          &lt;span class="sr-only"&gt;Categorie&lt;/span&gt;
+                                  &lt;div class="tag"&gt;
+              Responsabile per la Transizione Digitale
+            &lt;/div&gt;
+                    &lt;div class="number-hidden d-none" role="button" aria-label="Mostra altri [n] elementi"&gt;
+            &lt;div class="plus"&gt;
+              +
+            &lt;/div&gt;
+            &lt;div class="number"&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+          &lt;/div&gt;
+    &lt;div class="info" aria-label="File PDF, 149,2 kilobyte, data di caricamento 02/08/2024"&gt;
+      PDF | 149,2 KB | 02/08/2024
+    &lt;/div&gt;
+          &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;
+                    &lt;/div&gt;
+    
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;/div&gt;
+
+                &lt;/div&gt;
+                              &lt;/div&gt;
+            &lt;/div&gt;
+                &lt;/div&gt;
+      &lt;/div&gt;
+
+
+        &lt;/div&gt;
+
+      &lt;/div&gt;
+
+      &lt;/div&gt;
+
+
+&lt;span&gt;&lt;span&gt;brocceri@agid.gov.it&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-11-11T15:45:04+01:00" title="Mercoledì, Novembre 11, 2026 - 15:45"&gt;Mer, 11/11/2026 - 15:45&lt;/time&gt;
+&lt;/span&gt;
+            
+  
+  &lt;a target="_self" class="link-arrow " href="https://www.agid.gov.it/it/ambiti-intervento/responsabile-transizione-digitale"&gt;
+    https://www.agid.gov.it/it/ambiti-intervento/responsabile-transizione-digitale
+      &lt;/a&gt;
+
+</description>
+  <pubDate>Wed, 11 Nov 2026 14:45:04 +0000</pubDate>
+    <dc:creator>brocceri@agid.gov.it</dc:creator>
+    <guid isPermaLink="false">472 at https://www.agid.gov.it</guid>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,52 @@
+# Avvio con Docker Compose (alternativa a scripts/local.sh). Richiede un file .env (vedi .env.example).
+# Non provato in questo ambiente: Docker non era installato. Comandi nel README.
+name: ainews
+
+x-app: &app
+  build: .
+  env_file: .env
+  volumes:
+    - social:/app/.runtime/social
+  environment:
+    POSTGRES_HOST: db
+    POSTGRES_PORT: "5432"
+  depends_on:
+    db:
+      condition: service_healthy
+  restart: unless-stopped
+
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-ainews}
+      POSTGRES_USER: ${POSTGRES_USER:-ainews}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?imposta POSTGRES_PASSWORD in .env}
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  web:
+    <<: *app
+    command: ["web"]
+    ports:
+      - "127.0.0.1:8000:8000"   # solo locale: per esporlo su Internet serve un proxy HTTPS davanti
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/stato.json')"]
+      interval: 30s
+
+  worker:
+    <<: *app
+    command: ["worker"]
+
+  scheduler:
+    <<: *app
+    command: ["scheduler"]
+
+volumes:
+  social:
+  dbdata:

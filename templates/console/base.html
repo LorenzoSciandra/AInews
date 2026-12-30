@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block body_class %}console{% endblock %}
+{% block head %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block topbar %}
+<div class="console-bar"><div class="wrap">
+  <strong>Redazione</strong>
+  <a href="{% url 'console:queue' %}">Coda</a>
+  <a href="{% url 'console:questions' %}">Domande</a>
+  <a href="{% url 'console:selection' %}">Campione</a>
+  <a href="{% url 'console:blind' %}">Valutazione alla cieca</a>
+  <a href="{% url 'console:metrics' %}">Misure</a>
+  <a href="{% url 'console:manual' %}">Inserimento manuale</a>
+  <a href="{% url 'console:sources' %}">Fonti e salute</a>
+  <a href="/admin/">Amministrazione</a>
+  {% if user.is_authenticated %}<span>· {{ user.get_username }}</span>
+  <form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="btn small" type="submit">Esci</button></form>{% endif %}
+</div></div>
+{% endblock %}

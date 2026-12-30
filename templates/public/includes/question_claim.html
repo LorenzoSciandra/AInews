@@ -1,0 +1,4 @@
+{% load ainews %}{% with c=row.claim rv=row.claim.revision %}<li class="q-claim">
+  <span class="badge claim-{{ c.kind }}">{{ c.get_kind_display|local }}</span> {{ c.text|local }}
+  <span class="q-claim-src">· {% if rv.state == "pubblicata" %}<a href="{{ rv.story.get_absolute_url }}#claims-title">{{ rv.title|local|truncatechars:80 }}</a>{% else %}<a href="{% url 'public:story_history' rv.story.slug %}">{{ rv.title|local|truncatechars:80 }}</a>{% endif %}, {% tr 'revisione' %} {{ rv.number }} {% tr 'del' %} {{ rv.published_at|date:"j E Y"|local_date }}</span>
+</li>{% endwith %}

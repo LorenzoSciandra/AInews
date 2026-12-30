@@ -1,0 +1,13 @@
+{% if updates %}
+<h3>{% tr 'Aggiornamenti alle storie che hai letto' %}</h3>
+<ul class="cards">{% for u in updates %}
+  <li class="card"><h3><a href="{{ u.story.get_absolute_url }}">{{ u.revision.title|local }}</a></h3>
+  <div class="meta">{% if u.revision.kind == "rettifica" %}<span class="badge correction">{% tr 'Rettifica' %}</span>{% else %}<span class="badge update">{% tr 'Aggiornata' %}</span>{% endif %}<span>{{ u.revision.published_at|date:"j E, H:i"|local_date }}</span></div>
+  <p>{{ u.revision.change_summary|local }}</p>{% if u.revision.correction_note %}<p class="notice correction">{{ u.revision.correction_note|local }}</p>{% endif %}</li>
+{% endfor %}</ul>
+{% endif %}
+{% if items %}
+<ul class="cards">{% for s in items %}{% include "public/includes/story_card.html" with show_published=True %}{% endfor %}</ul>
+{% elif not updates %}
+<p class="empty">{% tr 'Nessuna novità dalla tua ultima visita. Puoi chiudere la pagina.' %}</p>
+{% endif %}

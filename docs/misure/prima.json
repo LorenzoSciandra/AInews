@@ -1,0 +1,439 @@
+{
+  "misurato_il": "2026-12-26T16:49:25.873035+00:00",
+  "flusso": {
+    "tutti": {
+      "totale": 1170,
+      "per_stato": {
+        "candidato": 44,
+        "archivio": 910,
+        "rinviato": 26,
+        "escluso": 190
+      },
+      "per_motivo": {
+        "archivio:vecchio_alla_prima_raccolta": 414,
+        "rinviato:quota": 26,
+        "archivio:arretrato_senza_data": 496,
+        "escluso:generalista_senza_ia": 53,
+        "escluso:filtro_tematico": 134,
+        "escluso:pertinenza_aggiornata": 3
+      }
+    },
+    "ultimi_7_giorni": {
+      "totale": 1170,
+      "per_stato": {
+        "candidato": 44,
+        "archivio": 910,
+        "rinviato": 26,
+        "escluso": 190
+      },
+      "per_motivo": {
+        "archivio:vecchio_alla_prima_raccolta": 414,
+        "rinviato:quota": 26,
+        "archivio:arretrato_senza_data": 496,
+        "escluso:generalista_senza_ia": 53,
+        "escluso:filtro_tematico": 134,
+        "escluso:pertinenza_aggiornata": 3
+      }
+    },
+    "storie_per_stato": {
+      "sospesa": 11,
+      "candidato": 23,
+      "scartata": 38,
+      "pubblicata": 1
+    },
+    "storie_per_evidenza": {
+      "dichiarazione": 20,
+      "verificabile": 1,
+      "preprint": 13,
+      "atto_ufficiale": 1
+    }
+  },
+  "copertura": {
+    "storie_recenti": 35,
+    "per_stato": {
+      "sospesa": {
+        "storie": 11,
+        "con_misura": 0,
+        "con_misura_di_rete": 0,
+        "con_risonanza": 0
+      },
+      "candidato": {
+        "storie": 23,
+        "con_misura": 23,
+        "con_misura_di_rete": 23,
+        "con_risonanza": 1
+      },
+      "pubblicata": {
+        "storie": 1,
+        "con_misura": 1,
+        "con_misura_di_rete": 1,
+        "con_risonanza": 0
+      }
+    },
+    "esiti_rete": {
+      "non registrato": 35
+    },
+    "con_risonanza": 1
+  },
+  "segnali": {
+    "giudizi": {
+      "hn:non verificabile": 3,
+      "github:repository del documento": 1,
+      "hn:release attribuita al progetto": 1
+    },
+    "segnali": [
+      {
+        "tipo": "hn",
+        "documento": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "chiave": "url:huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "valore": 2.0,
+        "giudizio": "non verificabile",
+        "url": "https://news.ycombinator.com/item?id=51025695"
+      },
+      {
+        "tipo": "hn",
+        "documento": "Bringing real-time security oversight to AI agents",
+        "chiave": "url:deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "valore": 3.0,
+        "giudizio": "non verificabile",
+        "url": "https://news.ycombinator.com/item?id=51006894"
+      },
+      {
+        "tipo": "github",
+        "documento": "vllm v0.36.0",
+        "chiave": "repo:vllm-project/vllm",
+        "valore": 99633.0,
+        "giudizio": "repository del documento",
+        "url": "https://github.com/vllm-project/vllm"
+      },
+      {
+        "tipo": "hn",
+        "documento": "vllm v0.36.0",
+        "chiave": "repo:vllm-project/vllm",
+        "valore": 108.0,
+        "giudizio": "release attribuita al progetto",
+        "url": "https://news.ycombinator.com/item?id=49492067"
+      },
+      {
+        "tipo": "hn",
+        "documento": "Mathematical proof discovery with Gemini",
+        "chiave": "url:research.google/blog/mathematical-proof-discovery-with-gemini",
+        "valore": 6.0,
+        "giudizio": "non verificabile",
+        "url": "https://news.ycombinator.com/item?id=50958613"
+      }
+    ]
+  },
+  "eco": {
+    "giudizi": {},
+    "abbinamenti": []
+  },
+  "selezione": {
+    "con_risonanza": [
+      {
+        "posto": 1,
+        "storia": 77,
+        "titolo": "vllm v0.36.0",
+        "valore": 76.3,
+        "risonanza": 1,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 2,
+        "storia": 22,
+        "titolo": "Concorso internazionale ISLP per poster statistici – 2026-2027",
+        "valore": 71.3,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 3,
+        "storia": 70,
+        "titolo": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Rel",
+        "valore": 63.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 4,
+        "storia": 69,
+        "titolo": "Adversarial Hiring",
+        "valore": 63.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 5,
+        "storia": 74,
+        "titolo": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+        "valore": 60.0,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 6,
+        "storia": 26,
+        "titolo": "Feeling sick at 3am? What AI can and can’t tell you",
+        "valore": 60.0,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 7,
+        "storia": 9,
+        "titolo": "Bringing real-time security oversight to AI agents",
+        "valore": 53.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 8,
+        "storia": 16,
+        "titolo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin",
+        "valore": 47.5,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      }
+    ],
+    "senza_risonanza": [
+      {
+        "posto": 1,
+        "storia": 77,
+        "titolo": "vllm v0.36.0",
+        "valore": 76.3,
+        "risonanza": 1,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 2,
+        "storia": 22,
+        "titolo": "Concorso internazionale ISLP per poster statistici – 2026-2027",
+        "valore": 71.3,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 3,
+        "storia": 70,
+        "titolo": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Rel",
+        "valore": 63.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 4,
+        "storia": 69,
+        "titolo": "Adversarial Hiring",
+        "valore": 63.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 5,
+        "storia": 74,
+        "titolo": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+        "valore": 60.0,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 6,
+        "storia": 26,
+        "titolo": "Feeling sick at 3am? What AI can and can’t tell you",
+        "valore": 60.0,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 7,
+        "storia": 9,
+        "titolo": "Bringing real-time security oversight to AI agents",
+        "valore": 53.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      },
+      {
+        "posto": 8,
+        "storia": 16,
+        "titolo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin",
+        "valore": 47.5,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": ""
+      }
+    ],
+    "entrate_per_risonanza": [],
+    "uscite_per_risonanza": [],
+    "spostate": {}
+  },
+  "rischi": {
+    "rinviati_migliori": [
+      {
+        "fonte": "istat",
+        "titolo": "Forze di Lavoro - dati longitudinali a 3 mesi",
+        "punteggio": 65.0
+      },
+      {
+        "fonte": "agid",
+        "titolo": "SPID: TeamSystem cessa l’attività di gestore dell’identità digitale",
+        "punteggio": 65.0
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "Counting antichains in $[t]^n$ by flux, for large $t$",
+        "punteggio": 57.5
+      },
+      {
+        "fonte": "theconversation-ai",
+        "titolo": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
+        "punteggio": 52.5
+      },
+      {
+        "fonte": "theconversation-ai",
+        "titolo": "The UK can lead the world in protecting children from online abuse. But there’s still a hu",
+        "punteggio": 52.5
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "Exact Bit-Level Trace-Repair Bandwidth on a Baer Subline, with Applications to Maximally R",
+        "punteggio": 51.3
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "Zelinsky's Conjecture for Numbers with at Most Eight Distinct Prime Factors",
+        "punteggio": 51.3
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "A Linear Upper Bound in Paz's Length Conjecture",
+        "punteggio": 51.3
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "Kleshchev--Martin conjecture for cyclotomic KLR algebras of affine type A",
+        "punteggio": 51.3
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles",
+        "punteggio": 51.3
+      }
+    ],
+    "esclusi_fonti_ricerca": {
+      "hacker-news": 33,
+      "jmlr": 131,
+      "ai-optimist": 1,
+      "latent-space": 3,
+      "lex-fridman": 8,
+      "jair": 3
+    },
+    "candidate_forti": [
+      {
+        "storia": 85,
+        "titolo": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 1,
+        "risonanza": 0,
+        "in_selezione": false
+      },
+      {
+        "storia": 74,
+        "titolo": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": true
+      },
+      {
+        "storia": 73,
+        "titolo": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 1,
+        "risonanza": 0,
+        "in_selezione": false
+      },
+      {
+        "storia": 70,
+        "titolo": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Rel",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": true
+      },
+      {
+        "storia": 69,
+        "titolo": "Adversarial Hiring",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": true
+      },
+      {
+        "storia": 68,
+        "titolo": "Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": false
+      },
+      {
+        "storia": 52,
+        "titolo": "Boundary-value clauses, integrability conventions, and the finite-mass condition",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": false
+      },
+      {
+        "storia": 27,
+        "titolo": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in ",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 1,
+        "risonanza": 0,
+        "in_selezione": false
+      },
+      {
+        "storia": 26,
+        "titolo": "Feeling sick at 3am? What AI can and can’t tell you",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": true
+      },
+      {
+        "storia": 22,
+        "titolo": "Concorso internazionale ISLP per poster statistici – 2026-2027",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 3,
+        "risonanza": 0,
+        "in_selezione": true
+      }
+    ]
+  },
+  "segnali_salvati": 0
+}

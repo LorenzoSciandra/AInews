@@ -1,0 +1,10 @@
+<details class="why">
+  <summary>{% tr 'Perché lo vedo?' %}</summary>
+  <dl data-why-list>
+    <dt>{% tr 'Novità' %}</dt><dd>{{ s.novelty_why|default:"—"|local }}</dd>
+    <dt>{% tr 'Fonte' %}</dt><dd>{% with d=s.primary_document %}{% if d %}{{ d.source.name|local }}{% else %}{% tr 'Redazione' %}{% endif %}{% endwith %} · {{ s.get_evidence_status_display|local }}</dd>
+    <dt>{% tr 'Selezione' %}</dt><dd>{% tr 'Novità' %} {{ s.novelty }}{% tr '/4, solidità' %} {{ s.solidity }}{% tr '/4, impatto' %} {{ s.impact }}{% tr '/4, utilità' %} {{ s.utility }}{% tr '/4: punteggio' %} {{ s.score_total }} {% tr 'su 100.' %} <a href="{% url 'public:sources' %}#selezione">{% tr 'Come scegliamo' %}</a></dd>
+    <dt>{% tr 'Interesse per chi legge' %}</dt><dd>{{ s.interest_label|local }} · {{ s.interest }}/4</dd>
+    <dt>{% tr 'Non conta' %}</dt><dd>{% tr 'Clic, visualizzazioni e popolarità.' %}</dd>
+  </dl>
+</details>

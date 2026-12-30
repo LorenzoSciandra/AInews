@@ -1,0 +1,29 @@
+<section class="panel" aria-labelledby="ready-title">
+  <h2 id="ready-title">Che cosa blocca questa storia</h2>
+  {% for g in ready_state.groups %}<div class="ready-group ready-{{ g.key }}"><p><strong>{{ g.label }}</strong></p><ul>{% for x in g.items %}<li>{% if x.fields %}Campi vuoti: {% for f in x.fields %}<a href="{{ f.href }}">{{ f.text }}</a>{% if not forloop.last %}, {% endif %}{% endfor %}{% else %}<a href="{{ x.href }}">{{ x.text }}</a>{% endif %}</li>{% endfor %}</ul></div>{% empty %}<p>Niente da segnalare.</p>{% endfor %}
+</section>
+<section class="panel" aria-labelledby="prep-title">
+  <h2 id="prep-title">Dossier di preparazione</h2>
+  <p class="help">Preparato senza servizi a pagamento, con i dati già raccolti. Abbiamo solo estratti dei documenti, mai il testo integrale: ciò che non è nell'estratto va letto sull'originale.</p>
+  {% for d in prep.docs %}
+    <h3>{{ d.n }}. {{ d.publisher }}{% if d.discovery %} · <span class="badge">segnalazione</span>{% endif %} · {{ d.role }}</h3>
+    <p>{% if d.url %}<a href="{{ d.url }}" rel="noopener">{{ d.title }}</a>{% else %}{{ d.title }}{% endif %} · {{ d.date|default:"data ignota" }} · {{ d.versions }} version{{ d.versions|pluralize:"e,i" }}</p>
+    {% if d.diff %}<div class="notice info"><strong>Dalla versione {{ d.diff.from }} alla {{ d.diff.to }}</strong> (rilevata il {{ d.diff.fetched_at|date:"j E H:i" }}){% if d.diff.title_changed %}<br>Titolo prima: «{{ d.diff.old_title }}»{% endif %}
+      {% if d.diff.added %}<br>Aggiunto:<ul>{% for x in d.diff.added %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+      {% if d.diff.removed %}Tolto:<ul>{% for x in d.diff.removed %}<li><s>{{ x }}</s></li>{% endfor %}</ul>{% endif %}
+      {% for m in d.diff.meta %}<br>{{ m.campo }}: {{ m.prima|default:"—" }} → {{ m.dopo|default:"—" }}{% endfor %}
+      {% if not d.diff.added and not d.diff.removed and not d.diff.meta and not d.diff.title_changed %}<br>Nessuna differenza nell'estratto.{% endif %}</div>{% endif %}
+    <details><summary>Estratto consentito ({{ d.excerpt.chars }} caratteri su un massimo di {{ d.excerpt.limit }}{% if d.excerpt.truncated %}, troncato{% endif %}) · {{ d.excerpt.terms }}</summary>
+      <p class="help">Solo estratto: non è il testo integrale.{% if d.excerpt.terms_notes %} Condizioni: {{ d.excerpt.terms_notes }}{% endif %}</p>
+      <blockquote>{{ d.excerpt.text|linebreaksbr }}</blockquote></details>
+  {% empty %}<p>Nessun documento.</p>{% endfor %}
+  <h3>Riferimenti all'originale</h3>
+  {% if prep.originals %}<ul>{% for o in prep.originals %}<li>{{ o.identifier }} · {{ o.status }}</li>{% endfor %}</ul>{% else %}<p class="help">Nessun DOI o arXiv nei documenti.</p>{% endif %}
+  <h3>Già detto ai lettori</h3>
+  {% if prep.covered %}<ul>{% for c in prep.covered %}<li>{{ c.kind }}: {{ c.text }} <small>({% if c.url %}<a href="{{ c.url }}">{{ c.where }}</a>{% else %}{{ c.where }}{% endif %})</small></li>{% endfor %}</ul>{% else %}<p class="help">Niente di pubblicato su questo evento o sulle stesse entità.</p>{% endif %}
+  <h3>Contraddizioni e punti da controllare</h3>
+  {% if prep.contradictions %}<ul>{% for c in prep.contradictions %}<li>{{ c.kind }} · {{ c.by }}: {{ c.text }}</li>{% endfor %}</ul>{% else %}<p class="help">Nessuna contestazione registrata. Non vuol dire che non esista: vedi i documenti simili qui sotto.</p>{% endif %}
+  {% if prep.related %}<h3>Documenti simili raccolti (da valutare: conferma, contestazione o ripresa?)</h3><ul>{% for r in prep.related %}<li>{{ r.publisher }}: {% if r.url %}<a href="{{ r.url }}" rel="noopener">{{ r.text|truncatechars:140 }}</a>{% else %}{{ r.text|truncatechars:140 }}{% endif %}</li>{% endfor %}</ul>{% endif %}
+  <h3>Domande aperte</h3>
+  <ul>{% for q in prep.open_questions %}<li>{{ q }}</li>{% endfor %}</ul>
+</section>

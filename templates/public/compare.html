@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}{% tr 'Confronto revisioni' %} {{ a.number }} {% tr 'e' %} {{ b.number }} · AI News{% endblock %}
+{% block content %}
+<p><a href="{{ story.get_absolute_url }}">{% tr '← Torna alla storia' %}</a> · <a href="{% url 'public:story_history' story.slug %}">{% tr 'Cronologia' %}</a></p>
+<h1>{% tr 'Che cosa è cambiato fra la revisione' %} {{ a.number }} {% tr 'e la' %} {{ b.number }}</h1>
+<p class="source-line">{% tr 'Revisione' %} {{ a.number }} {% tr 'del' %} {{ a.published_at|date:"j F Y"|local_date }} {% tr '→ revisione' %} {{ b.number }} {% tr 'del' %} {{ b.published_at|date:"j F Y"|local_date }} ({{ b.get_kind_display|local|lower_name }}).</p>
+{% if b.change_summary %}<p class="notice info"><strong>{% tr 'In sintesi:' %}</strong> {{ b.change_summary|local }}</p>{% endif %}
+{% if b.correction_note %}<p class="notice correction"><strong>{% tr 'Che cosa era errato:' %}</strong> {{ b.correction_note|local }}</p>{% endif %}
+<p class="depth-hint">{% tr 'Il testo aggiunto è' %} <ins>{% tr 'sottolineato in verde' %}</ins>{% tr ', quello tolto è' %} <del>{% tr 'barrato' %}</del>.</p>
+{% for row in rows %}
+<section class="diff-row{% if not row.changed %} unchanged{% endif %}">
+  <h3>{{ row.label|local }}{% if not row.changed %} {% tr '· invariato' %}{% endif %}</h3>
+  {% if row.changed %}<p class="reading">{{ row.html }}</p>{% endif %}
+</section>
+{% endfor %}
+{% endblock %}

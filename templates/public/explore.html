@@ -1,0 +1,81 @@
+{% extends "base.html" %}{% load ainews %}
+{% block title %}{% tr 'Esplora' %}{% if filters.q %}: {{ filters.q }}{% endif %} · AI News{% endblock %}
+{% block og_title %}{% tr 'Esplora' %} · AI News{% endblock %}
+{% block description %}{% tr 'Cerca fra le storie pubblicate da AI News per tema, formato, data e stato delle evidenze. In ogni storia le affermazioni sono collegate alla fonte.' %}{% endblock %}
+{% block og_description %}{% tr 'Cerca fra le storie pubblicate da AI News per tema, formato, data e stato delle evidenze. In ogni storia le affermazioni sono collegate alla fonte.' %}{% endblock %}
+{% block body_attrs %}data-restore-scroll{% endblock %}
+{% block canonical %}{{ request.get_full_path }}{% endblock %}
+{% block content %}
+<h1>{% tr 'Esplora' %}</h1>
+{% if questions %}<p class="explore-questions"><strong>{% tr 'Le grandi domande' %}:</strong> {% for q in questions %}<a href="{{ q.get_absolute_url }}">{{ q.question|local }}</a>{% if not forloop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+<form class="search-bar" method="get" action="{% url 'public:explore' %}" role="search">
+  <label class="visually-hidden" for="q">{% tr 'Cerca per testo, sigla, autore o identificativo' %}</label>
+  <input type="search" id="q" name="q" value="{{ filters.q }}" placeholder="{% tr 'Testo, sigla, autore, arXiv, DOI, versione…' %}">
+  {% for key, values in filters.multi.items %}{% for v in values %}<input type="hidden" name="{{ key }}" value="{{ v }}">{% endfor %}{% endfor %}
+  {% if filters.flags.codice %}<input type="hidden" name="codice" value="1">{% endif %}{% if filters.flags.pesi %}<input type="hidden" name="pesi" value="1">{% endif %}
+  {% if filters.livello %}<input type="hidden" name="livello" value="{{ filters.livello }}">{% endif %}
+  <button class="btn primary" type="submit">{% tr 'Cerca' %}</button>
+</form>
+
+<div class="explore-grid">
+  <form class="filters" method="get" action="{% url 'public:explore' %}" data-filters aria-label="{% tr 'Filtri' %}">
+    {% if filters.q %}<input type="hidden" name="q" value="{{ filters.q }}">{% endif %}
+    {% if filters.livello %}<input type="hidden" name="livello" value="{{ filters.livello }}">{% endif %}
+    <fieldset><legend>{% tr 'Tema' %}</legend>
+      {% for t in topics %}<label><input type="checkbox" name="tema" value="{{ t.slug }}" {% if t.slug in filters.multi.tema %}checked{% endif %}> {{ t.name|local }} <span class="count">{{ facet_counts|get_item:t.slug|default:0 }}</span></label>{% endfor %}
+    </fieldset>
+    <details {% if filters.multi.formato or filters.multi.evidenza %}open{% endif %}><summary>{% tr 'Formato ed evidenza' %}</summary>
+      <fieldset><legend>{% tr 'Formato' %}</legend>{% for k, l in formats %}<label><input type="checkbox" name="formato" value="{{ k }}" {% if k in filters.multi.formato %}checked{% endif %}> {{ l|local }}</label>{% endfor %}</fieldset>
+      <fieldset><legend>{% tr 'Stato delle evidenze' %}</legend>{% for k, l in evidence_states %}<label><input type="checkbox" name="evidenza" value="{{ k }}" {% if k in filters.multi.evidenza %}checked{% endif %}> {{ l|local }}</label>{% endfor %}</fieldset>
+    </details>
+    <details {% if filters.multi.settore or filters.multi.luogo %}open{% endif %}><summary>{% tr 'Settore e luogo' %}</summary>
+      <fieldset><legend>{% tr 'Settore' %}</legend>{% for k, l in sectors %}<label><input type="checkbox" name="settore" value="{{ k }}" {% if k in filters.multi.settore %}checked{% endif %}> {{ l|local }}</label>{% endfor %}</fieldset>
+      <fieldset><legend>{% tr 'Luogo' %}</legend>{% for k, l in geos %}<label><input type="checkbox" name="luogo" value="{{ k }}" {% if k in filters.multi.luogo %}checked{% endif %}> {{ l|local }}</label>{% endfor %}</fieldset>
+    </details>
+    <fieldset><legend>{% tr 'Disponibilità' %}</legend>
+      <label><input type="checkbox" name="codice" value="1" {% if filters.flags.codice %}checked{% endif %}> {% tr 'Codice disponibile' %}</label>
+      <label><input type="checkbox" name="pesi" value="1" {% if filters.flags.pesi %}checked{% endif %}> {% tr 'Pesi del modello disponibili' %}</label>
+    </fieldset>
+    <details {% if filters.dal or filters.al or filters.multi.raccolta %}open{% endif %}><summary>{% tr 'Data e raccolta' %}</summary>
+      <fieldset><legend>{% tr 'Data dell\'evento' %}</legend>
+        <label for="dal">{% tr 'Dal' %}</label><input type="date" id="dal" name="dal" value="{{ filters.dal|date:'Y-m-d' }}">
+        <label for="al">{% tr 'Al' %}</label><input type="date" id="al" name="al" value="{{ filters.al|date:'Y-m-d' }}">
+      </fieldset>
+      <fieldset><legend>{% tr 'Raccolta' %}</legend>{% for k, l in collections %}<label><input type="checkbox" name="raccolta" value="{{ k }}" {% if k in filters.multi.raccolta %}checked{% endif %}> {{ l|local }}</label>{% endfor %}</fieldset>
+    </details>
+    <fieldset><legend>{% tr 'Ordine' %}</legend>
+      <label for="ordine" class="visually-hidden">{% tr 'Ordine' %}</label>
+      <select id="ordine" name="ordine"><option value="recenti" {% if filters.ordine == "recenti" %}selected{% endif %}>{% tr 'Più recenti' %}</option><option value="rilevanza" {% if filters.ordine == "rilevanza" %}selected{% endif %}>{% tr 'Più pertinenti alla ricerca' %}</option></select>
+    </fieldset>
+    <button class="btn" type="submit">{% tr 'Applica i filtri' %}</button>
+  </form>
+
+  <section aria-labelledby="results-title">
+    <div class="results-head">
+      <h2 id="results-title" aria-live="polite">{{ total }} {% tr 'storie' %}{% if filters.active %} {% tr 'trovate' %}{% endif %}</h2>
+      {% if filters.active %}<a href="{% url 'public:explore' %}{% if filters.livello %}?livello={{ filters.livello }}{% endif %}">{% tr 'Azzera i filtri' %}</a>{% endif %}
+    </div>
+    {% with chips=filters.chips %}{% if chips %}
+    <ul class="chips" aria-label="{% tr 'Filtri attivi: seleziona per rimuovere' %}">{% for c in chips %}<li><a class="chip" href="{{ c.remove_url }}" aria-label="{% tr 'Rimuovi filtro' %} {{ c.label|local }}: {{ c.value_label|local }}"><b>{{ c.label|local }}:</b> {{ c.value_label|local }} <span aria-hidden="true">✕</span></a></li>{% endfor %}</ul>
+    {% endif %}{% endwith %}
+    {% include "public/includes/depth.html" with panels=False %}
+    {% if stories %}
+      <ul class="cards">{% for s in stories %}{% include "public/includes/story_card.html" with show_published=False %}{% endfor %}</ul>
+      {% if total > stories|length %}<p>{% tr 'Sono mostrate le prime' %} {{ stories|length }}{% tr ': aggiungi un filtro per restringere.' %}</p>{% endif %}
+    {% else %}
+      <div class="empty">
+        <p><strong>{% tr 'Nessuna storia corrisponde' %}{% if filters.active %} {% tr 'a questa combinazione di filtri' %}{% endif %}.</strong></p>
+        {% if suggestions %}<p>{% tr 'Prova a togliere un filtro:' %}</p><ul>{% for sg in suggestions %}<li><a href="{{ sg.chip.remove_url }}">{% tr 'senza «' %}{{ sg.chip.label|local }}: {{ sg.chip.value_label|local }}»</a> ({{ sg.count }} {% tr 'storie)' %}</li>{% endfor %}</ul>
+        {% elif filters.active %}<p>{% tr 'Prova parole più generali o un sinonimo, oppure' %} <a href="{% url 'public:explore' %}">{% tr 'azzera i filtri' %}</a>.</p>
+        {% else %}<p>{% tr 'L\'archivio è ancora vuoto: le storie compaiono qui dopo l\'approvazione della redazione.' %}</p>{% endif %}
+      </div>
+    {% endif %}
+    {% if resources %}
+    <section class="section" aria-labelledby="res-title">
+      <div class="section-head"><h2 id="res-title">{% tr 'Nella biblioteca' %}</h2><a class="aside" href="{% url 'public:learn' %}">{% tr 'Tutte le risorse' %}</a></div>
+      <ul class="cards">{% for r in resources %}<li class="card"><h3><a href="{{ r.url }}" rel="noopener">{{ r.title|local }}</a></h3><p>{{ r.outcome|local }}</p><div class="meta"><span>{{ r.get_kind_display|local }}</span><span>{{ r.language|lang_label|local }}</span><span>{{ r.get_cost_display|local }}</span><span>{{ r.get_level_display|local }}</span></div></li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}

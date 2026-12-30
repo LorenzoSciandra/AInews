@@ -1,0 +1,83 @@
+{% load static %}<!doctype html>
+<html lang="{{ request.LANGUAGE_CODE|default:'it' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{% tr 'AI News · segnale nel rumore' %}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{% tr 'Che cosa è cambiato nell\'intelligenza artificiale, perché conta, quanto fidarsi e dove verificarlo. Ogni storia a tre profondità.' %}{% endblock %}">
+  {% seo %}
+  <meta property="og:site_name" content="AI News">
+  <meta property="og:title" content="{% block og_title %}{% tr 'AI News · segnale nel rumore' %}{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}{% tr 'Ogni storia a tre profondità, con fonti e limiti visibili.' %}{% endblock %}">
+  <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+  <link rel="canonical" href="{{ SITE_URL }}{% block canonical %}{{ request.path }}{% endblock %}">
+  <link rel="alternate" type="application/rss+xml" title="{% tr 'AI News · storie pubblicate' %}" href="{% url 'public:feed' %}">
+  <link rel="preload" href="{% static 'fonts/inter-vf.woff2' %}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{% static 'fonts/fraunces-vf.woff2' %}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+  <link rel="icon" href="{% static 'img/favicon.svg' %}" type="image/svg+xml">
+  {{ client_i18n|json_script:"client-i18n" }}
+  <script src="{% static 'js/theme.js' %}"></script>
+  <script src="{% static 'js/app.js' %}" defer></script>
+  {% if public_page %}<link rel="stylesheet" href="{% static 'css/reading.css' %}">
+  <script src="{% static 'js/reading.js' %}" defer></script>{% endif %}
+  {% block head %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}" {% block body_attrs %}{% endblock %}>
+  <a class="skip-link" href="#contenuto">{% tr 'Vai al contenuto' %}</a>
+  {% block topbar %}{% endblock %}
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{% url 'public:today' %}" aria-label="{% tr 'AI News, vai a Oggi' %}">
+        <img class="brand-logo" src="{% static 'img/favicon.svg' %}" width="48" height="48" alt="">
+        <span class="brand-mark">AI News</span><span class="brand-tag">{% tr 'segnale nel rumore' %}</span>
+      </a>
+      <nav class="site-nav" aria-label="{% tr 'Sezioni principali' %}">
+        <ul class="nav">
+          <li><a href="{% url 'public:today' %}" {% if nav == 'oggi' %}aria-current="page"{% endif %}>{% tr 'Oggi' %}</a></li>
+          <li><a href="{% url 'public:explore' %}" {% if nav == 'esplora' %}aria-current="page"{% endif %}>{% tr 'Esplora' %}</a></li>
+          <li><a href="{% url 'public:learn' %}" {% if nav == 'impara' %}aria-current="page"{% endif %}>{% tr 'Impara' %}</a></li>
+          <li><a href="{% url 'public:dossier_list' %}" {% if nav == 'dossier' %}aria-current="page"{% endif %}>{% tr 'Dossier' %}</a></li>
+          <li><a href="{% url 'public:saved' %}" {% if nav == 'salvati' %}aria-current="page"{% endif %}>{% tr 'Salvati' %}</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        {% if public_page %}<details class="locale-picker">
+          <summary class="tool" aria-label="{% tr 'Lingua' %} · {{ request.LANGUAGE_CODE|upper }}">{{ request.LANGUAGE_CODE|upper }} <span aria-hidden="true">⌄</span></summary>
+          <form action="{% url 'choose_language' %}" method="post">{% csrf_token %}
+            <input type="hidden" name="next" value="{{ request.get_full_path }}">
+            {% for code, name in site_languages %}<button type="submit" name="language" value="{{ code }}" lang="{{ code }}" {% if code == request.LANGUAGE_CODE %}aria-current="true"{% endif %}>{{ name }}</button>{% endfor %}
+          </form>
+        </details>{% endif %}
+        <a class="tool" href="{% url 'public:explore' %}" aria-label="{% tr 'Cerca nell\'archivio' %}"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg></a>
+        <a class="tool" href="{% url 'public:preferences' %}" aria-label="{% tr 'Interessi e preferenze' %}"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg><span class="tool-text" aria-hidden="true">{% tr 'Interessi' %}</span></a>
+        <button type="button" class="theme-toggle tool" data-theme-toggle hidden><svg class="icon theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="icon theme-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><span class="tool-text" data-theme-label>{% tr 'Tema scuro' %}</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="contenuto" tabindex="-1">
+    {% if public_page and request.LANGUAGE_CODE != "it" %}<div class="translation-note"><div class="wrap">{% if missing_translation %}{% tr 'Alcuni passaggi sono ancora in italiano.' %}{% else %}{% tr 'Traduzione automatica' %}{% endif %} · <form action="{% url 'choose_language' %}" method="post">{% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}"><button name="language" value="it">{% tr 'Originale italiano' %}</button></form></div></div>{% endif %}
+    {% block cover %}{% endblock %}
+    <div class="wrap">
+      {% if messages %}<ul class="messages" role="status">{% for m in messages %}<li class="{{ m.tags }}">{{ m }}</li>{% endfor %}</ul>{% endif %}
+      {% block content %}{% endblock %}
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="{% tr 'Pagine di servizio' %}">
+        <ul>
+          <li><a href="{% url 'public:sources' %}">{% tr 'Fonti e metodo' %}</a></li>
+          <li><a href="{% url 'public:corrections' %}">{% tr 'Rettifiche' %}</a></li>
+          <li><a href="{% url 'public:feed' %}">{% tr 'Feed RSS' %}</a></li>
+          {% for network, profile in social_profiles.items %}<li><a href="{{ profile }}" rel="me noopener noreferrer">{{ network }} ↗</a></li>{% endfor %}
+          <li><a href="{% url 'public:preferences' %}">{% tr 'Preferenze e dati locali' %}</a></li>
+          <li><a href="{% url 'public:saved' %}">{% tr 'Salvati' %}</a></li>
+        </ul>
+      </nav>
+      <p>{% tr 'AI News seleziona poche storie e le racconta a tre profondità, con la fonte vicino a ogni affermazione. Nessun account, nessun tracciamento pubblicitario: interessi e salvati restano su questo dispositivo.' %}</p>
+      <p>{% tr 'Orari in ora italiana (Europe/Rome).' %}</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{% extends "console/base.html" %}
+{% block title %}Fonti e salute · Redazione{% endblock %}
+{% block content %}{% load ainews %}
+<h1>Fonti e salute del sistema</h1>
+{% if health.alerts %}<div class="notice"><strong>Allarmi</strong><ul>{% for a in health.alerts %}<li>{{ a }}</li>{% endfor %}</ul></div>{% else %}<p class="notice info">Nessun allarme tecnico.</p>{% endif %}
+<ul class="stat-row">
+  <li class="stat"><b>{{ health.ok_24h_count }}/{{ health.active_count }}</b>fonti attive con successo nelle 24 ore</li>
+  <li class="stat"><b>{{ health.queued }}</b>attività in coda</li>
+  <li class="stat"><b>{{ health.running }}</b>in esecuzione</li>
+  <li class="stat"><b>{% if health.scheduler_last %}{{ health.scheduler_last|date:"H:i" }}{% else %}—{% endif %}</b>ultimo giro dello scheduler</li>
+</ul>
+<div class="table-wrap"><table>
+  <thead><tr><th>Fonte</th><th>Stato</th><th>Salute</th><th>Ultimo tentativo</th><th>Ultimo successo</th><th>Prossimo</th><th>Errori</th><th></th></tr></thead>
+  <tbody>{% for s in sources %}<tr>
+    <th scope="row">{{ s.name }}<br><small>{{ s.slug }} · {{ s.get_terms_status_display }}</small></th>
+    <td>{{ s.get_status_display }}</td>
+    <td><span class="health {{ s.health|css_slug }}">{{ s.health }}</span>{% if s.zero_streak %}<br><small>{{ s.zero_streak }} raccolte vuote</small>{% endif %}</td>
+    <td>{{ s.last_attempt_at|date:"j E H:i"|lower|default:"—" }}</td>
+    <td>{{ s.last_success_at|date:"j E H:i"|lower|default:"—" }}</td>
+    <td>{{ s.next_due_at|date:"j E H:i"|lower|default:"—" }}</td>
+    <td>{% if s.consecutive_failures %}{{ s.consecutive_failures }} · {{ s.last_error|truncatechars:90 }}{% endif %}</td>
+    <td>{% if s.is_automatic %}<form method="post" action="{% url 'console:run_source' s.slug %}">{% csrf_token %}<button class="btn small" type="submit">Esegui ora</button></form>{% endif %}</td>
+  </tr>{% endfor %}</tbody>
+</table></div>
+
+<section class="section"><div class="section-head"><h2>Selezione negli ultimi 7 giorni</h2><a class="aside" href="{% url 'console:selection' %}">Campione da giudicare</a></div>
+  <ul class="stat-row">
+    <li class="stat"><b>{{ triage_week.candidato }}</b>candidati</li>
+    <li class="stat"><b>{{ triage_week.rinviato }}</b>rinviati per capacità</li>
+    <li class="stat"><b>{{ triage_week.escluso }}</b>esclusi come non pertinenti</li>
+    <li class="stat"><b>{{ triage_week.archivio }}</b>in archivio (contenuti vecchi)</li>
+  </ul>
+</section>
+
+<section class="section"><div class="section-head"><h2>Ultime raccolte</h2></div>
+<div class="table-wrap"><table><thead><tr><th>Quando</th><th>Fonte</th><th>Origine</th><th>Esito</th><th>HTTP</th><th>Trovati</th><th>Nuovi</th><th>Candidati</th><th>Errore</th></tr></thead>
+<tbody>{% for r in runs %}<tr><td>{{ r.started_at|date:"j E H:i:s"|lower }}</td><td>{{ r.source.slug }}</td><td>{{ r.trigger }}</td><td>{{ r.get_outcome_display }}</td><td>{{ r.http_status|default:"—" }}</td><td class="num">{{ r.items_found }}</td><td class="num">{{ r.items_new }}</td><td class="num">{{ r.candidates_created }}</td><td>{{ r.error|truncatechars:100 }}</td></tr>{% endfor %}</tbody></table></div>
+</section>
+
+<section class="section"><div class="section-head"><h2>Attività recenti</h2></div>
+<div class="table-wrap"><table><thead><tr><th>Tipo</th><th>Chiave</th><th>Stato</th><th>Tentativi</th><th>Aggiornata</th><th>Errore</th></tr></thead>
+<tbody>{% for j in jobs %}<tr><td>{{ j.kind }}</td><td><small>{{ j.idempotency_key }}</small></td><td>{{ j.get_state_display }}</td><td>{{ j.attempts }}/{{ j.max_attempts }}</td><td>{{ j.updated_at|date:"j E H:i:s"|lower }}</td><td>{{ j.last_error|truncatechars:80 }}</td></tr>{% endfor %}</tbody></table></div>
+</section>
+{% endblock %}

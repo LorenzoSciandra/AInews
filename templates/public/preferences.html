@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}{% tr 'Preferenze · AI News' %}{% endblock %}
+{% block content %}
+<h1>{% tr 'Preferenze' %}</h1>
+<p class="notice info reading">{% tr 'Preferenze e ripassi restano nel browser. Per mostrare salvati e aggiornamenti il browser richiede al sito le storie tramite identificativi, versioni lette e data della visita precedente. Puoi cancellare i dati locali in qualsiasi momento.' %}</p>
+<p class="notice" data-prefs-nostorage hidden>{% tr 'La memoria locale è disattivata: le preferenze non possono essere ricordate. Lettura, ricerca e filtri funzionano comunque.' %}</p>
+<noscript><p class="notice">{% tr 'Le preferenze richiedono JavaScript. Senza, il sito resta interamente leggibile.' %}</p></noscript>
+<form data-preferences class="form-grid reading">
+  <fieldset class="filters"><legend>{% tr 'Temi che segui' %}</legend>
+    {% for t in topics %}<label><input type="checkbox" name="interest" value="{{ t.slug }}"> {{ t.name|local }}</label>{% endfor %}
+  </fieldset>
+  {% if entities %}<fieldset class="filters"><legend>{% tr 'Dossier che segui' %}</legend>
+    {% for e in entities %}<label><input type="checkbox" name="entity" value="{{ e.slug }}"> {{ e.name }}</label>{% endfor %}
+  </fieldset>{% endif %}
+  <fieldset class="filters"><legend>{% tr 'Profondità predefinita' %}</legend>
+    {% for k, l in levels %}<label><input type="radio" name="level" value="{{ k }}"> {{ l|local }}</label>{% endfor %}
+    <p class="depth-hint">{% tr 'Un livello indicato nel link (per esempio' %} <code>?livello=tecnico</code>{% tr ') ha sempre la precedenza.' %}</p>
+  </fieldset>
+  <fieldset class="filters"><legend>{% tr 'Scopri' %}</legend>
+    <label><input type="checkbox" name="scopri" value="1"> {% tr 'Mostra un segnale importante fuori dai miei interessi' %}</label>
+  </fieldset>
+  <div class="actions"><button class="btn primary" type="submit">{% tr 'Salva le preferenze' %}</button><button class="btn danger" type="button" data-clear-local>{% tr 'Cancella tutti i dati locali' %}</button></div>
+  <p role="status" tabindex="-1" data-prefs-status></p>
+</form>
+{% endblock %}

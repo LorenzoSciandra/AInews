@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{% tr 'Edizione del' %} {{ day|date:"j F Y"|local_date }} · AI News{% endblock %}
+{% block content %}
+<div class="masthead">
+  <p class="masthead-date">{% tr 'Edizione del' %} {{ day|date:"l j F Y"|local_date }}</p>
+  <p class="status-line">{% tr 'Giornata di' %} {{ hours }} {% tr 'ore secondo l\'ora italiana' %}{% if hours != 24 %} {% tr '(cambio dell\'ora legale)' %}{% endif %}.</p>
+  <nav class="window-switch" aria-label="{% tr 'Altre edizioni' %}"><a class="btn small" href="{% url 'public:edition' prev_day|date:'Y-m-d' %}">← {{ prev_day|date:"j E"|local_date }}</a>{% if next_day %}<a class="btn small" href="{% url 'public:edition' next_day|date:'Y-m-d' %}">{{ next_day|date:"j E"|local_date }} →</a>{% endif %}</nav>
+</div>
+{% if main %}
+<ul class="cards">{% for s in main %}{% include "public/includes/story_card.html" with show_why=True show_published=True %}{% endfor %}{% for s in rest %}{% include "public/includes/story_card.html" with show_published=True %}{% endfor %}</ul>
+{% else %}
+<div class="empty"><p><strong>{% tr 'Nessuna storia pubblicata o aggiornata in questa giornata.' %}</strong> {% tr 'Non recuperiamo notizie vecchie per riempire lo spazio.' %}</p></div>
+{% endif %}
+{% if corrections %}<section class="section"><div class="section-head"><h2>{% tr 'Rettifiche della giornata' %}</h2></div><ul class="cards">{% for c in corrections %}<li class="card"><h3><a href="{{ c.story.get_absolute_url }}">{{ c.title|local }}</a></h3><p class="notice correction">{{ c.correction_note|local }}</p></li>{% endfor %}</ul></section>{% endif %}
+{% endblock %}

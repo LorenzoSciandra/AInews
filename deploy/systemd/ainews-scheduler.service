@@ -1,0 +1,15 @@
+# Unità systemd «utente» (facoltativa, NON attivata automaticamente).
+# Lo scheduler fa un giro ogni 5 minuti; il controllo giornaliero di ogni fonte parte da qui.
+[Unit]
+Description=AI News · scheduler della raccolta
+After=ainews-db.service
+Requires=ainews-db.service
+
+[Service]
+WorkingDirectory=%h/Scrivania/AI news
+ExecStart=/bin/sh -c 'exec "%h/Scrivania/AI news/.venv/bin/python" manage.py run_scheduler'
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target

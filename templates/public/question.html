@@ -1,0 +1,64 @@
+{% extends "base.html" %}{% load ainews %}
+{% block description %}{{ question.question|local }} · {{ shown.version.answer|local|truncatewords:28 }}{% endblock %}
+{% block title %}{{ question.question|local }} {% tr '· Dossier · AI News' %}{% endblock %}
+{% block og_title %}{{ question.question|local }}{% endblock %}
+{% block og_description %}{{ shown.version.answer|local|truncatewords:40 }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block content %}{% with v=shown.version %}
+<p><a href="{% url 'public:dossier_list' %}">{% tr '← Tutti i dossier' %}</a></p>
+<p class="kicker">{% tr 'Dossier · Una domanda' %}</p>
+<h1 class="question-title">{{ question.question|local }}</h1>
+{% if not is_current %}<p class="notice">{% tr 'Stai leggendo una risposta superata' %} ({% tr 'versione' %} {{ v.number }}, {{ v.published_at|date:"j E Y"|local_date }}). <a href="{{ question.get_absolute_url }}">{% tr 'Leggi la risposta di oggi' %}</a></p>{% endif %}
+{% if is_current and question.needs_review %}<p class="notice info">{% tr 'Una novità su una storia collegata è in verifica: la risposta potrebbe cambiare. Finché la redazione non la approva, resta questa.' %}</p>{% endif %}
+
+<section class="answer-box" aria-labelledby="answer-title">
+  <h2 id="answer-title">{% if is_current %}{% tr 'La risposta di oggi' %}{% else %}{% tr 'La risposta di allora' %}{% endif %}</h2>
+  <p class="answer">{{ v.answer|local }}</p>
+  <dl class="answer-facts">
+    <div class="ev ev-dubbio"><dt><span class="ev-mark" aria-hidden="true">?</span>{% tr 'Dubbio principale' %}</dt><dd>{{ v.main_doubt|local }}</dd></div>
+    <div><dt>{% tr 'Ultima verifica delle fonti' %}</dt><dd><time datetime="{{ v.verified_on|date:'Y-m-d' }}">{{ v.verified_on|date:"j E Y"|local_date }}</time></dd></div>
+    {% if v.trigger_revision %}<div><dt>{% tr 'La notizia che l\'ha cambiata' %}</dt><dd><a href="{{ v.trigger_revision.story.get_absolute_url }}">{{ v.trigger_revision.title|local }}</a> · {{ v.trigger_revision.published_at|date:"j E Y"|local_date }}</dd></div>{% endif %}
+    {% if v.next_check %}<div><dt>{% tr 'Prossimo controllo' %}</dt><dd>{{ v.next_check|local }}{% if v.next_check_on %} · <time datetime="{{ v.next_check_on|date:'Y-m-d' }}">{{ v.next_check_on|date:"j E Y"|local_date }}</time>{% endif %}</dd></div>{% endif %}
+  </dl>
+</section>
+
+<section class="section" aria-labelledby="proof-title">
+  <div class="section-head"><h2 id="proof-title">{% tr 'Su che cosa si basa' %}</h2><span class="aside">{% tr 'affermazioni di revisioni pubblicate, con la loro natura' %}</span></div>
+  <ul class="q-claims">{% for row in shown.proofs %}{% include "public/includes/question_claim.html" %}{% endfor %}</ul>
+  {% if shown.limits %}<h3>{% tr 'Limiti' %}</h3><ul class="q-claims">{% for row in shown.limits %}{% include "public/includes/question_claim.html" %}{% endfor %}</ul>{% endif %}
+  {% if shown.contests %}<h3>{% tr 'Che cosa contesta la risposta precedente' %}</h3><ul class="q-claims">{% for row in shown.contests %}{% include "public/includes/question_claim.html" %}{% endfor %}</ul>{% endif %}
+</section>
+
+<section class="section" aria-labelledby="change-title">
+  <div class="section-head"><h2 id="change-title">{% tr 'Come è cambiata la risposta' %}</h2><span class="aside">{{ versions|length }} {% if versions|length == 1 %}{% tr 'versione pubblicata' %}{% else %}{% tr 'versioni pubblicate' %}{% endif %}</span></div>
+  <ol class="answer-history" reversed>{% for h in versions %}{% with x=h.version %}
+    <li id="versione-{{ x.number }}"{% if x.pk == v.pk %} aria-current="true"{% endif %}>
+      <p class="kicker">{% tr 'Versione' %} {{ x.number }} · <time datetime="{{ x.published_at|date:'c' }}">{{ x.published_at|date:"j E Y"|local_date }}</time>{% if x.minor %} · {% tr 'modifica minore' %}{% endif %}{% if x.pk == question.published_version_id %} · <strong>{% tr 'in vigore' %}</strong>{% else %} · <a href="?versione={{ x.number }}">{% tr 'leggi questa versione' %}</a>{% endif %}</p>
+      <dl>
+        <dt>{% tr 'Prima pensavamo' %}</dt><dd>{% if x.before %}{{ x.before|local }}{% else %}{% tr 'Nessuna risposta pubblicata prima di questa.' %}{% endif %}</dd>
+        <dt>{% tr 'Ora sappiamo' %}</dt><dd>{{ x.now_known|local }}</dd>
+        <dt>{% tr 'Su che cosa si basa' %}</dt><dd><ul class="q-claims compact">{% for row in h.proofs %}{% include "public/includes/question_claim.html" %}{% endfor %}{% for row in h.contests %}{% include "public/includes/question_claim.html" %}{% endfor %}</ul></dd>
+        {% if x.change_note or x.trigger_revision %}<dt>{% tr 'Che cosa l\'ha cambiata' %}</dt><dd>{{ x.change_note|local }}{% if x.trigger_revision %} <a href="{{ x.trigger_revision.story.get_absolute_url }}">{{ x.trigger_revision.get_kind_display|local|lower_name }}, {{ x.trigger_revision.published_at|date:"j E"|local_date }}</a>{% endif %}</dd>{% endif %}
+      </dl>
+    </li>{% endwith %}{% endfor %}
+  </ol>
+</section>
+
+{% if milestones %}
+<section class="section" aria-labelledby="ms-title">
+  <div class="section-head"><h2 id="ms-title">{% tr 'Scadenze e tappe' %}</h2><span class="aside">{% tr '● realizzata · ○ attesa · ■ risultato' %}</span></div>
+  <ol class="timeline">{% for m in milestones %}
+    <li class="{% if m.kind == 'risultato' %}result{% elif m.status == 'realizzata' %}done{% elif m.status == 'mancata' or m.status == 'smentita' or m.status == 'rinviata' %}missed{% endif %}"><span class="tl-kind">{{ m.get_kind_display|local }} · {{ m.get_status_display|local }}</span><br><strong>{{ m.title|local }}</strong><br>
+      <small>{% if m.happened_on %}{% tr 'Avvenuta il' %} {{ m.happened_on|date:"j F Y"|local_date }}{% elif m.expected_date %}{% tr 'Prevista per il' %} {{ m.expected_date|date:"j F Y"|local_date }}{% endif %}{% if m.recheck_on and m.status == 'attesa' %} {% tr '· ricontrollo il' %} {{ m.recheck_on|date:"j E Y"|local_date }}{% endif %}</small></li>{% endfor %}
+  </ol>
+</section>
+{% endif %}
+
+<section class="section" aria-labelledby="learn-title">
+  <div class="section-head"><h2 id="learn-title">{% tr 'Per capire e approfondire' %}</h2></div>
+  <ul class="cards">
+    {% if question.learning_path %}<li class="card"><h3><a href="{% url 'public:path' question.learning_path.slug %}">{{ question.learn_label|default:question.learning_path.title|local }}</a></h3><p>{% tr 'Percorso' %}: {{ question.learning_path.title|local }} · {{ question.learning_path.goal|local|truncatewords:24 }}</p></li>{% endif %}
+    {% for s in stories %}<li class="card"><h3><a href="{{ s.get_absolute_url }}">{{ s.published_revision.title|local }}</a></h3><div class="meta"><span>{{ s.get_evidence_status_display|local }}</span>{% if s.event_date %}<span>{% tr 'Fatto del' %} {{ s.event_date|date:"j E Y"|local_date }}</span>{% endif %}</div></li>{% endfor %}
+  </ul>
+</section>
+{% endwith %}{% endblock %}

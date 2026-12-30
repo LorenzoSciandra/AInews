@@ -1,0 +1,45 @@
+{% extends "console/base.html" %}
+{% block title %}Campione della selezione · Redazione{% endblock %}
+{% block content %}
+<h1>Ciò che è rimasto fuori</h1>
+<p class="notice info">Ogni giorno dieci documenti a caso fra i <strong>rinviati per capacità</strong> e gli <strong>esclusi come non pertinenti</strong> degli ultimi 7 giorni. Il tuo giudizio misura gli errori della selezione automatica e suggerisce come regolare le soglie. I documenti vecchi finiti in archivio non entrano nel campione.</p>
+
+<section class="section" aria-labelledby="sample-title">
+  <div class="section-head"><h2 id="sample-title">Campione di oggi</h2><span class="aside">{{ sample|length }} da giudicare</span></div>
+  {% if sample %}<ul class="cards">{% for d in sample %}
+    <li class="card">
+      <p class="kicker"><span>{% if d.triage == "rinviato" %}Rinviato per capacità{% else %}Escluso: non pertinente{% endif %}</span><span class="sep" aria-hidden="true">·</span><span>{{ d.source.name }}</span>{% if d.prescore.total %}<span class="sep" aria-hidden="true">·</span><span>punteggio preliminare {{ d.prescore.total }}</span>{% endif %}</p>
+      <h3>{% if d.canonical_url and not d.url_flagged %}<a href="{{ d.canonical_url }}" rel="noopener noreferrer">{{ d.title|truncatechars:140 }}</a>{% else %}{{ d.title|truncatechars:140 }}{% endif %}</h3>
+      {% if d.current_version.summary %}<p>{{ d.current_version.summary|truncatewords:50 }}</p>{% endif %}
+      <p class="meta"><span>{{ d.triage_reason|truncatechars:200 }}</span></p>
+      <form method="post" action="{% url 'console:verdict' d.pk %}" class="verdict-form">{% csrf_token %}
+        <fieldset><legend>Giudizio</legend>
+          {% for value, label in verdicts %}<label><input type="radio" name="verdict" value="{{ value }}" required> {{ label }}</label>{% endfor %}
+        </fieldset>
+        <label>Nota (facoltativa) <input type="text" name="note" maxlength="400"></label>
+        <label><input type="checkbox" name="readmit" value="1"> Se meritava, riammettilo come candidato</label>
+        <button class="btn small" type="submit">Registra il giudizio</button>
+      </form>
+    </li>{% endfor %}</ul>
+  {% else %}<p class="empty">Nessun documento rinviato o escluso da giudicare negli ultimi 7 giorni.</p>{% endif %}
+</section>
+
+<section class="section" aria-labelledby="stats-title">
+  <div class="section-head"><h2 id="stats-title">Che cosa dicono i giudizi</h2><span class="aside">ultimi {{ stats.days }} giorni · {{ stats.total }} giudizi</span></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Gruppo</th><th scope="col">Giudicati</th><th scope="col">Meritava</th><th scope="col">Giusto escluderlo</th><th scope="col">Non so</th><th scope="col">Errore</th><th scope="col">Punteggio di chi meritava</th><th scope="col">Indicazione</th></tr></thead>
+    <tbody>{% for r in stats.rows %}<tr>
+      <th scope="row">{{ r.label }}</th><td class="num">{{ r.total }}</td><td class="num">{{ r.deserved }}</td><td class="num">{{ r.right }}</td><td class="num">{{ r.unsure }}</td>
+      <td class="num">{% if r.rate is not None %}{{ r.rate }}%{% else %}—{% endif %}</td>
+      <td class="num">{% if r.min_score is not None %}min {{ r.min_score }} · mediana {{ r.median_score }}{% else %}—{% endif %}</td>
+      <td>{{ r.advice }}{% if r.sources %}<br><small>Fonti: {% for name, n in r.sources %}{{ name }} ({{ n }}){% if not forloop.last %}, {% endif %}{% endfor %}</small>{% endif %}</td>
+    </tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+
+{% if recent %}<section class="section" aria-labelledby="recent-title">
+  <div class="section-head"><h2 id="recent-title">Ultimi giudizi</h2></div>
+  <div class="table-wrap"><table><thead><tr><th scope="col">Quando</th><th scope="col">Documento</th><th scope="col">Stato</th><th scope="col">Giudizio</th><th scope="col">Nota</th></tr></thead>
+  <tbody>{% for a in recent %}<tr><td>{{ a.created_at|date:"j E H:i"|lower }}</td><td>{{ a.document.title|truncatechars:80 }}</td><td>{{ a.triage }}</td><td>{{ a.get_verdict_display }}{% if a.readmitted %} · riammesso{% endif %}</td><td>{{ a.note }}</td></tr>{% endfor %}</tbody></table></div>
+</section>{% endif %}
+{% endblock %}

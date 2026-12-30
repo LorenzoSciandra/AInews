@@ -1,0 +1,9 @@
+<figure class="claim-map">
+  <figcaption>{% tr 'Che cosa sappiamo' %}</figcaption>
+  {% for label, amount in graphic.groups.items %}
+    <div class="claim-line"><span>{{ label|local }}</span><strong>{{ amount }}</strong>
+      <meter aria-label="{{ label|local }}" min="0" max="{{ graphic.total }}" value="{{ amount }}">{{ amount }} / {{ graphic.total }}</meter>
+    </div>
+  {% endfor %}
+  <p>{% tr 'Affermazioni per tipo. Il numero indica quante ne trovi nella storia, senza misurarne la solidità.' %}</p>
+</figure>

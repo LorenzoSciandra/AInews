@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}{% tr 'Pagina non trovata · AI News' %}{% endblock %}
+{% block content %}
+<h1>{% tr 'Questa pagina non c\'è' %}</h1>
+<p class="dek reading">{% tr 'L\'indirizzo può contenere un errore, oppure la storia non è pubblica.' %}</p>
+<p><a href="{% url 'public:explore' %}">{% tr 'Cerca nell\'archivio' %}</a> · <a href="{% url 'public:today' %}">{% tr 'Vai a Oggi' %}</a></p>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "console/base.html" %}
+{% block title %}Inserimento manuale · Redazione{% endblock %}
+{% block content %}
+<h1>Inserimento manuale</h1>
+<p class="reading">Per le fonti senza accesso automatico: registra il documento con link diretto e data di controllo. Passa dalla stessa deduplicazione dei documenti raccolti.</p>
+<form method="post" class="form-grid reading panel">{% csrf_token %}
+  {% for field in form %}<div>{{ field.label_tag }}{% if field.help_text %}<p class="help">{{ field.help_text }}</p>{% endif %}{{ field }}{{ field.errors }}</div>{% endfor %}
+  <button class="btn primary" type="submit">Registra il documento</button>
+</form>
+{% endblock %}

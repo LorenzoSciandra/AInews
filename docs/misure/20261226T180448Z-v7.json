@@ -1,0 +1,1233 @@
+{
+  "misurato_il": "2026-12-26T18:04:48+00:00",
+  "ingressi": {
+    "documenti": 1174,
+    "ultimo_documento": 1182,
+    "versioni": 1194,
+    "impronta_versioni": "f79408b7c5d6",
+    "segnali": 39,
+    "impronta_segnali": "4f5bcd9df2b5",
+    "arrivati_dopo_l_istante": 0
+  },
+  "storie": {
+    "1": {
+      "stato": "candidato",
+      "titolo": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "2": {
+      "stato": "candidato",
+      "titolo": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "3": {
+      "stato": "candidato",
+      "titolo": "How Transformers Learn the Semantic Structure of Language: Compositionality and ",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "4": {
+      "stato": "candidato",
+      "titolo": "An Unconditional All-$N$ Closed-Form Upper Bound for Finite Sidon Sets, Quantita",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "5": {
+      "stato": "candidato",
+      "titolo": "Reducing the Cost of Formally Verified Quantum Phase Estimation for FeMoco",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "9": {
+      "stato": "candidato",
+      "titolo": "Bringing real-time security oversight to AI agents",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Hacker News: 3 punti (1 commenti), sotto la soglia di 50",
+      "profilo": ""
+    },
+    "15": {
+      "stato": "candidato",
+      "titolo": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Hacker News: 2 punti (0 commenti), sotto la soglia di 50",
+      "profilo": ""
+    },
+    "16": {
+      "stato": "candidato",
+      "titolo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "22": {
+      "stato": "candidato",
+      "titolo": "Concorso internazionale ISLP per poster statistici – 2026-2027",
+      "solidita": 3,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "26": {
+      "stato": "candidato",
+      "titolo": "Feeling sick at 3am? What AI can and can’t tell you",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "27": {
+      "stato": "sospesa",
+      "titolo": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in ",
+      "solidita": 1,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "29": {
+      "stato": "candidato",
+      "titolo": "AI is already part of your health care, often without you knowing",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "43": {
+      "stato": "pubblicata",
+      "titolo": "Mathematical proof discovery with Gemini",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Hacker News: 6 punti (0 commenti), sotto la soglia di 50",
+      "profilo": ""
+    },
+    "52": {
+      "stato": "candidato",
+      "titolo": "Boundary-value clauses, integrability conventions, and the finite-mass condition",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "53": {
+      "stato": "candidato",
+      "titolo": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficien",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "54": {
+      "stato": "candidato",
+      "titolo": "Exponential growth of peak curvature for $C^2$ isometric immersions of hyperboli",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "55": {
+      "stato": "candidato",
+      "titolo": "Infinitely Many $C^1$ Cubic Spline Spaces Have Their Dimensions Exceed Schumaker",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "56": {
+      "stato": "candidato",
+      "titolo": "How Much Common Order Can a Hash Preserve? The LSH Distortion of Ulam Similarity",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "68": {
+      "stato": "candidato",
+      "titolo": "Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "69": {
+      "stato": "candidato",
+      "titolo": "Adversarial Hiring",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "70": {
+      "stato": "candidato",
+      "titolo": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Rel",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "73": {
+      "stato": "sospesa",
+      "titolo": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
+      "solidita": 1,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "74": {
+      "stato": "candidato",
+      "titolo": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "75": {
+      "stato": "candidato",
+      "titolo": "‘The tone of a robot’: what early childhood educators think about using AI",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "76": {
+      "stato": "candidato",
+      "titolo": "Streaming platforms like Tidal have implemented AI music bans, even as some list",
+      "solidita": 2,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "77": {
+      "stato": "candidato",
+      "titolo": "vllm v0.36.0",
+      "solidita": 4,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "78": {
+      "stato": "sospesa",
+      "titolo": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "solidita": 1,
+      "risonanza": 1,
+      "perche": "Hacker News: 131 punti (153 commenti)",
+      "profilo": ""
+    },
+    "79": {
+      "stato": "sospesa",
+      "titolo": "German voice actors who fear being dubbed out of existence by AI",
+      "solidita": 1,
+      "risonanza": 0,
+      "perche": "Hacker News: 29 punti (58 commenti), sotto la soglia di 50",
+      "profilo": ""
+    },
+    "80": {
+      "stato": "sospesa",
+      "titolo": "Open-source AI backers are organizing for a Washington fight",
+      "solidita": 1,
+      "risonanza": 2,
+      "perche": "Hacker News: 1987 punti (713 commenti)",
+      "profilo": "Picco su una sola piattaforma (Hacker News: 1987 punti): è attenzione, non eco tra fonti né conferma. Risalire all'originale prima di tutto."
+    },
+    "81": {
+      "stato": "sospesa",
+      "titolo": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "solidita": 1,
+      "risonanza": 0,
+      "perche": "Hacker News: 2 punti (0 commenti), sotto la soglia di 50",
+      "profilo": ""
+    },
+    "82": {
+      "stato": "sospesa",
+      "titolo": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "solidita": 1,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "83": {
+      "stato": "sospesa",
+      "titolo": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "solidita": 1,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "84": {
+      "stato": "sospesa",
+      "titolo": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost ",
+      "solidita": 1,
+      "risonanza": 0,
+      "perche": "Nessuna ripresa o discussione rilevata",
+      "profilo": ""
+    },
+    "85": {
+      "stato": "sospesa",
+      "titolo": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "solidita": 1,
+      "risonanza": 1,
+      "perche": "Hacker News: 112 punti (76 commenti)",
+      "profilo": ""
+    },
+    "86": {
+      "stato": "sospesa",
+      "titolo": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+      "solidita": 1,
+      "risonanza": 1,
+      "perche": "Hacker News: 157 punti (72 commenti)",
+      "profilo": ""
+    },
+    "87": {
+      "stato": "sospesa",
+      "titolo": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "solidita": 1,
+      "risonanza": 1,
+      "perche": "Hacker News: 122 punti (44 commenti)",
+      "profilo": ""
+    }
+  },
+  "flusso": {
+    "tutti": {
+      "totale": 1174,
+      "per_stato": {
+        "candidato": 45,
+        "archivio": 1044,
+        "rinviato": 26,
+        "escluso": 59
+      },
+      "per_motivo": {
+        "archivio:vecchio_alla_prima_raccolta": 414,
+        "rinviato:quota": 26,
+        "archivio:arretrato_senza_data": 496,
+        "archivio:altro": 134,
+        "escluso:generalista_senza_ia": 56,
+        "escluso:pertinenza_aggiornata": 3
+      }
+    },
+    "ultimi_7_giorni": {
+      "totale": 1174,
+      "per_stato": {
+        "candidato": 45,
+        "archivio": 1044,
+        "rinviato": 26,
+        "escluso": 59
+      },
+      "per_motivo": {
+        "archivio:vecchio_alla_prima_raccolta": 414,
+        "rinviato:quota": 26,
+        "archivio:arretrato_senza_data": 496,
+        "archivio:altro": 134,
+        "escluso:generalista_senza_ia": 56,
+        "escluso:pertinenza_aggiornata": 3
+      }
+    },
+    "storie_per_stato": {
+      "sospesa": 12,
+      "candidato": 23,
+      "scartata": 38,
+      "pubblicata": 1
+    },
+    "storie_per_evidenza": {
+      "dichiarazione": 21,
+      "verificabile": 1,
+      "preprint": 13,
+      "atto_ufficiale": 1
+    }
+  },
+  "copertura": {
+    "storie_recenti": 36,
+    "per_stato": {
+      "sospesa": {
+        "storie": 12,
+        "con_misura": 12,
+        "con_misura_di_rete": 12,
+        "con_risonanza": 5
+      },
+      "candidato": {
+        "storie": 23,
+        "con_misura": 23,
+        "con_misura_di_rete": 23,
+        "con_risonanza": 0
+      },
+      "pubblicata": {
+        "storie": 1,
+        "con_misura": 1,
+        "con_misura_di_rete": 1,
+        "con_risonanza": 0
+      }
+    },
+    "esiti_rete": {
+      "completa": 36
+    },
+    "con_risonanza": 5,
+    "coda": {
+      "mai_misurate": 0,
+      "da_rinnovare": 0,
+      "in_regola": 36,
+      "in_coda": 0,
+      "per_giro": 30,
+      "misura_piu_vecchia": "2026-12-26T17:07:05.545868+00:00"
+    }
+  },
+  "segnali": {
+    "giudizi": {
+      "hn:invalidato": 4,
+      "github:repository del documento": 12,
+      "hn:verificata": 23
+    },
+    "segnali": [
+      {
+        "segnale": 1,
+        "tipo": "hn",
+        "documento": 432,
+        "titolo": "vllm v0.36.0",
+        "chiave": "repo:vllm-project/vllm",
+        "url_trovato": "",
+        "valore": 108.0,
+        "osservato_il": "2026-12-26T15:17:51.168012+00:00",
+        "giudizio": "invalidato",
+        "motivo": "Abbinamento Hacker News per sottostringa, senza indirizzo verificabile: invalidato nella revisione del 26/12/2026 (per vLLM 0.36.0 i 108 punti erano della release 0.28.0)",
+        "url": "https://news.ycombinator.com/item?id=49492067"
+      },
+      {
+        "segnale": 2,
+        "tipo": "github",
+        "documento": 432,
+        "titolo": "vllm v0.36.0",
+        "chiave": "repo:vllm-project/vllm",
+        "url_trovato": "",
+        "valore": 99633.0,
+        "osservato_il": "2026-12-26T15:17:51.168012+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:vllm-project/vllm è il repository del documento o un repository collegato",
+        "url": "https://github.com/vllm-project/vllm"
+      },
+      {
+        "segnale": 3,
+        "tipo": "hn",
+        "documento": 83,
+        "titolo": "Mathematical proof discovery with Gemini",
+        "chiave": "url:research.google/blog/mathematical-proof-discovery-with-gemini",
+        "url_trovato": "",
+        "valore": 6.0,
+        "osservato_il": "2026-12-26T15:17:51.168012+00:00",
+        "giudizio": "invalidato",
+        "motivo": "Abbinamento Hacker News per sottostringa, senza indirizzo verificabile: invalidato nella revisione del 26/12/2026 (per vLLM 0.36.0 i 108 punti erano della release 0.28.0)",
+        "url": "https://news.ycombinator.com/item?id=50958613"
+      },
+      {
+        "segnale": 4,
+        "tipo": "hn",
+        "documento": 26,
+        "titolo": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "chiave": "url:huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "url_trovato": "",
+        "valore": 2.0,
+        "osservato_il": "2026-12-26T15:17:51.168012+00:00",
+        "giudizio": "invalidato",
+        "motivo": "Abbinamento Hacker News per sottostringa, senza indirizzo verificabile: invalidato nella revisione del 26/12/2026 (per vLLM 0.36.0 i 108 punti erano della release 0.28.0)",
+        "url": "https://news.ycombinator.com/item?id=51025695"
+      },
+      {
+        "segnale": 5,
+        "tipo": "hn",
+        "documento": 18,
+        "titolo": "Bringing real-time security oversight to AI agents",
+        "chiave": "url:deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "url_trovato": "",
+        "valore": 3.0,
+        "osservato_il": "2026-12-26T15:17:51.168012+00:00",
+        "giudizio": "invalidato",
+        "motivo": "Abbinamento Hacker News per sottostringa, senza indirizzo verificabile: invalidato nella revisione del 26/12/2026 (per vLLM 0.36.0 i 108 punti erano della release 0.28.0)",
+        "url": "https://news.ycombinator.com/item?id=51006894"
+      },
+      {
+        "segnale": 6,
+        "tipo": "hn",
+        "documento": 1173,
+        "titolo": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+        "chiave": "url:futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "url_trovato": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "valore": 155.0,
+        "osservato_il": "2026-12-26T17:05:06.736384+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51062008"
+      },
+      {
+        "segnale": 7,
+        "tipo": "hn",
+        "documento": 1171,
+        "titolo": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "chiave": "repo:cybertofue/superintelligence-1",
+        "url_trovato": "https://github.com/CyberTofue/Superintelligence-1",
+        "valore": 112.0,
+        "osservato_il": "2026-12-26T17:05:06.736384+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà repo:cybertofue/superintelligence-1, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51062125"
+      },
+      {
+        "segnale": 8,
+        "tipo": "github",
+        "documento": 1171,
+        "titolo": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "chiave": "repo:cybertofue/superintelligence-1",
+        "url_trovato": "",
+        "valore": 90.0,
+        "osservato_il": "2026-12-26T17:05:06.736384+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:cybertofue/superintelligence-1 è il repository del documento o un repository collegato",
+        "url": "https://github.com/cybertofue/superintelligence-1"
+      },
+      {
+        "segnale": 9,
+        "tipo": "hn",
+        "documento": 482,
+        "titolo": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+        "chiave": "url:lexfridman.com/boris-cherny-katelyn-lesse",
+        "url_trovato": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
+        "valore": 2.0,
+        "osservato_il": "2026-12-26T17:05:06.736384+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:lexfridman.com/boris-cherny-katelyn-lesse, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51000700"
+      },
+      {
+        "segnale": 10,
+        "tipo": "hn",
+        "documento": 480,
+        "titolo": "Open-source AI backers are organizing for a Washington fight",
+        "chiave": "url:semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "url_trovato": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "valore": 1987.0,
+        "osservato_il": "2026-12-26T17:05:06.736384+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51027595"
+      },
+      {
+        "segnale": 11,
+        "tipo": "hn",
+        "documento": 464,
+        "titolo": "German voice actors who fear being dubbed out of existence by AI",
+        "chiave": "url:bbc.com/news/articles/c3rrr5gdreveo",
+        "url_trovato": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+        "valore": 29.0,
+        "osservato_il": "2026-12-26T17:05:06.736384+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:bbc.com/news/articles/c3rrr5gdreveo, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51060978"
+      },
+      {
+        "segnale": 12,
+        "tipo": "github",
+        "documento": 395,
+        "titolo": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
+        "chiave": "repo:baarai/artex",
+        "url_trovato": "",
+        "valore": 53512.0,
+        "osservato_il": "2026-12-26T17:05:06.736384+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:baarai/artex è il repository del documento o un repository collegato",
+        "url": "https://github.com/baarai/artex"
+      },
+      {
+        "segnale": 13,
+        "tipo": "github",
+        "documento": 60,
+        "titolo": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
+        "chiave": "repo:openai/math",
+        "url_trovato": "",
+        "valore": 22071.0,
+        "osservato_il": "2026-12-26T17:05:06.736384+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:openai/math è il repository del documento o un repository collegato",
+        "url": "https://github.com/openai/math"
+      },
+      {
+        "segnale": 14,
+        "tipo": "hn",
+        "documento": 1173,
+        "titolo": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+        "chiave": "url:futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "url_trovato": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "valore": 155.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51062008"
+      },
+      {
+        "segnale": 15,
+        "tipo": "hn",
+        "documento": 1171,
+        "titolo": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "chiave": "repo:cybertofue/superintelligence-1",
+        "url_trovato": "https://github.com/CyberTofue/Superintelligence-1",
+        "valore": 112.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà repo:cybertofue/superintelligence-1, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51062125"
+      },
+      {
+        "segnale": 16,
+        "tipo": "github",
+        "documento": 1171,
+        "titolo": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "chiave": "repo:cybertofue/superintelligence-1",
+        "url_trovato": "",
+        "valore": 90.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:cybertofue/superintelligence-1 è il repository del documento o un repository collegato",
+        "url": "https://github.com/cybertofue/superintelligence-1"
+      },
+      {
+        "segnale": 17,
+        "tipo": "hn",
+        "documento": 482,
+        "titolo": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+        "chiave": "url:lexfridman.com/boris-cherny-katelyn-lesse",
+        "url_trovato": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
+        "valore": 2.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:lexfridman.com/boris-cherny-katelyn-lesse, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51000700"
+      },
+      {
+        "segnale": 18,
+        "tipo": "hn",
+        "documento": 480,
+        "titolo": "Open-source AI backers are organizing for a Washington fight",
+        "chiave": "url:semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "url_trovato": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "valore": 1987.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51027595"
+      },
+      {
+        "segnale": 19,
+        "tipo": "hn",
+        "documento": 464,
+        "titolo": "German voice actors who fear being dubbed out of existence by AI",
+        "chiave": "url:bbc.com/news/articles/c3rrr5gdreveo",
+        "url_trovato": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+        "valore": 29.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:bbc.com/news/articles/c3rrr5gdreveo, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51060978"
+      },
+      {
+        "segnale": 20,
+        "tipo": "github",
+        "documento": 432,
+        "titolo": "vllm v0.36.0",
+        "chiave": "repo:vllm-project/vllm",
+        "url_trovato": "",
+        "valore": 99637.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:vllm-project/vllm è il repository del documento o un repository collegato",
+        "url": "https://github.com/vllm-project/vllm"
+      },
+      {
+        "segnale": 21,
+        "tipo": "github",
+        "documento": 395,
+        "titolo": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
+        "chiave": "repo:baarai/artex",
+        "url_trovato": "",
+        "valore": 53512.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:baarai/artex è il repository del documento o un repository collegato",
+        "url": "https://github.com/baarai/artex"
+      },
+      {
+        "segnale": 22,
+        "tipo": "hn",
+        "documento": 83,
+        "titolo": "Mathematical proof discovery with Gemini",
+        "chiave": "url:research.google/blog/mathematical-proof-discovery-with-gemini",
+        "url_trovato": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+        "valore": 6.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:research.google/blog/mathematical-proof-discovery-with-gemini, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=50958613"
+      },
+      {
+        "segnale": 23,
+        "tipo": "github",
+        "documento": 60,
+        "titolo": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
+        "chiave": "repo:openai/math",
+        "url_trovato": "",
+        "valore": 22071.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:openai/math è il repository del documento o un repository collegato",
+        "url": "https://github.com/openai/math"
+      },
+      {
+        "segnale": 24,
+        "tipo": "hn",
+        "documento": 26,
+        "titolo": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "chiave": "url:huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "url_trovato": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "valore": 2.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:huggingface.co/blog/LiquidAI/lfm3-dflash2, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51025695"
+      },
+      {
+        "segnale": 25,
+        "tipo": "hn",
+        "documento": 18,
+        "titolo": "Bringing real-time security oversight to AI agents",
+        "chiave": "url:deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "url_trovato": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "valore": 3.0,
+        "osservato_il": "2026-12-26T17:05:32.484465+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51006894"
+      },
+      {
+        "segnale": 26,
+        "tipo": "hn",
+        "documento": 1173,
+        "titolo": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+        "chiave": "url:futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "url_trovato": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "valore": 157.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51062008"
+      },
+      {
+        "segnale": 27,
+        "tipo": "hn",
+        "documento": 1171,
+        "titolo": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "chiave": "repo:cybertofue/superintelligence-1",
+        "url_trovato": "https://github.com/CyberTofue/Superintelligence-1",
+        "valore": 112.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà repo:cybertofue/superintelligence-1, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51062125"
+      },
+      {
+        "segnale": 28,
+        "tipo": "github",
+        "documento": 1171,
+        "titolo": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "chiave": "repo:cybertofue/superintelligence-1",
+        "url_trovato": "",
+        "valore": 90.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:cybertofue/superintelligence-1 è il repository del documento o un repository collegato",
+        "url": "https://github.com/cybertofue/superintelligence-1"
+      },
+      {
+        "segnale": 29,
+        "tipo": "hn",
+        "documento": 482,
+        "titolo": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+        "chiave": "url:lexfridman.com/boris-cherny-katelyn-lesse",
+        "url_trovato": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
+        "valore": 2.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:lexfridman.com/boris-cherny-katelyn-lesse, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51000700"
+      },
+      {
+        "segnale": 30,
+        "tipo": "hn",
+        "documento": 480,
+        "titolo": "Open-source AI backers are organizing for a Washington fight",
+        "chiave": "url:semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "url_trovato": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "valore": 1987.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51027595"
+      },
+      {
+        "segnale": 31,
+        "tipo": "hn",
+        "documento": 464,
+        "titolo": "German voice actors who fear being dubbed out of existence by AI",
+        "chiave": "url:bbc.com/news/articles/c3rrr5gdreveo",
+        "url_trovato": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+        "valore": 29.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:bbc.com/news/articles/c3rrr5gdreveo, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51060978"
+      },
+      {
+        "segnale": 32,
+        "tipo": "github",
+        "documento": 432,
+        "titolo": "vllm v0.36.0",
+        "chiave": "repo:vllm-project/vllm",
+        "url_trovato": "",
+        "valore": 99637.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:vllm-project/vllm è il repository del documento o un repository collegato",
+        "url": "https://github.com/vllm-project/vllm"
+      },
+      {
+        "segnale": 33,
+        "tipo": "github",
+        "documento": 395,
+        "titolo": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
+        "chiave": "repo:baarai/artex",
+        "url_trovato": "",
+        "valore": 53512.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:baarai/artex è il repository del documento o un repository collegato",
+        "url": "https://github.com/baarai/artex"
+      },
+      {
+        "segnale": 34,
+        "tipo": "hn",
+        "documento": 83,
+        "titolo": "Mathematical proof discovery with Gemini",
+        "chiave": "url:research.google/blog/mathematical-proof-discovery-with-gemini",
+        "url_trovato": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+        "valore": 6.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:research.google/blog/mathematical-proof-discovery-with-gemini, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=50958613"
+      },
+      {
+        "segnale": 35,
+        "tipo": "github",
+        "documento": 60,
+        "titolo": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
+        "chiave": "repo:openai/math",
+        "url_trovato": "",
+        "valore": 22071.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "repository del documento",
+        "motivo": "repo:openai/math è il repository del documento o un repository collegato",
+        "url": "https://github.com/openai/math"
+      },
+      {
+        "segnale": 36,
+        "tipo": "hn",
+        "documento": 26,
+        "titolo": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "chiave": "url:huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "url_trovato": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "valore": 2.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:huggingface.co/blog/LiquidAI/lfm3-dflash2, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51025695"
+      },
+      {
+        "segnale": 37,
+        "tipo": "hn",
+        "documento": 18,
+        "titolo": "Bringing real-time security oversight to AI agents",
+        "chiave": "url:deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "url_trovato": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "valore": 3.0,
+        "osservato_il": "2026-12-26T17:07:05.545868+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51006894"
+      },
+      {
+        "segnale": 38,
+        "tipo": "hn",
+        "documento": 1179,
+        "titolo": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "chiave": "url:epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "url_trovato": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "valore": 122.0,
+        "osservato_il": "2026-12-26T17:18:12.576835+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà url:epoch.ai/data-insights/laptop-open-models-eci-gap, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51062875"
+      },
+      {
+        "segnale": 39,
+        "tipo": "hn",
+        "documento": 470,
+        "titolo": "Abandonment of safe medical advice by LLMs under patient resistance",
+        "chiave": "doi:10.1126/science.ael6556",
+        "url_trovato": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "valore": 131.0,
+        "osservato_il": "2026-12-26T17:18:12.576835+00:00",
+        "giudizio": "verificata",
+        "motivo": "l'indirizzo trovato dà doi:10.1126/science.ael6556, chiave del documento",
+        "url": "https://news.ycombinator.com/item?id=51058031"
+      }
+    ]
+  },
+  "eco": {
+    "giudizi": {},
+    "abbinamenti": []
+  },
+  "selezione": {
+    "con_risonanza": [
+      {
+        "posto": 1,
+        "storia": 77,
+        "titolo": "vllm v0.36.0",
+        "valore": 76.3,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 2,
+        "storia": 22,
+        "titolo": "Concorso internazionale ISLP per poster statistici – 2026-2027",
+        "valore": 71.3,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 3,
+        "storia": 70,
+        "titolo": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Rel",
+        "valore": 63.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 4,
+        "storia": 69,
+        "titolo": "Adversarial Hiring",
+        "valore": 63.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 5,
+        "storia": 74,
+        "titolo": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+        "valore": 60.0,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 6,
+        "storia": 26,
+        "titolo": "Feeling sick at 3am? What AI can and can’t tell you",
+        "valore": 60.0,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 7,
+        "storia": 9,
+        "titolo": "Bringing real-time security oversight to AI agents",
+        "valore": 53.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 8,
+        "storia": 16,
+        "titolo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin",
+        "valore": 47.5,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      }
+    ],
+    "senza_risonanza": [
+      {
+        "posto": 1,
+        "storia": 77,
+        "titolo": "vllm v0.36.0",
+        "valore": 76.3,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 2,
+        "storia": 22,
+        "titolo": "Concorso internazionale ISLP per poster statistici – 2026-2027",
+        "valore": 71.3,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 3,
+        "storia": 70,
+        "titolo": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Rel",
+        "valore": 63.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 4,
+        "storia": 69,
+        "titolo": "Adversarial Hiring",
+        "valore": 63.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 5,
+        "storia": 74,
+        "titolo": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+        "valore": 60.0,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 6,
+        "storia": 26,
+        "titolo": "Feeling sick at 3am? What AI can and can’t tell you",
+        "valore": 60.0,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 7,
+        "storia": 9,
+        "titolo": "Bringing real-time security oversight to AI agents",
+        "valore": 53.8,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      },
+      {
+        "posto": 8,
+        "storia": 16,
+        "titolo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin",
+        "valore": 47.5,
+        "risonanza": 0,
+        "tipo": "nuova",
+        "corsia": "valore"
+      }
+    ],
+    "entrate_per_risonanza": [],
+    "uscite_per_risonanza": [],
+    "spostate": {}
+  },
+  "rischi": {
+    "rinviati_migliori": [
+      {
+        "fonte": "istat",
+        "titolo": "Forze di Lavoro - dati longitudinali a 3 mesi",
+        "punteggio": 65.0
+      },
+      {
+        "fonte": "agid",
+        "titolo": "SPID: TeamSystem cessa l’attività di gestore dell’identità digitale",
+        "punteggio": 65.0
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "Counting antichains in $[t]^n$ by flux, for large $t$",
+        "punteggio": 57.5
+      },
+      {
+        "fonte": "theconversation-ai",
+        "titolo": "The UK can lead the world in protecting children from online abuse. But there’s still a hu",
+        "punteggio": 52.5
+      },
+      {
+        "fonte": "theconversation-ai",
+        "titolo": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
+        "punteggio": 52.5
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "Exact Bit-Level Trace-Repair Bandwidth on a Baer Subline, with Applications to Maximally R",
+        "punteggio": 51.3
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "Zelinsky's Conjecture for Numbers with at Most Eight Distinct Prime Factors",
+        "punteggio": 51.3
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "A Linear Upper Bound in Paz's Length Conjecture",
+        "punteggio": 51.3
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "Kleshchev--Martin conjecture for cyclotomic KLR algebras of affine type A",
+        "punteggio": 51.3
+      },
+      {
+        "fonte": "arxiv-ricerca-lean",
+        "titolo": "Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles",
+        "punteggio": 51.3
+      }
+    ],
+    "esclusi_fonti_ricerca": {
+      "latent-space": 3,
+      "ai-optimist": 1,
+      "lex-fridman": 8,
+      "hacker-news": 36
+    },
+    "candidate_forti": [
+      {
+        "storia": 85,
+        "titolo": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 1,
+        "risonanza": 1,
+        "in_selezione": false
+      },
+      {
+        "storia": 74,
+        "titolo": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": true
+      },
+      {
+        "storia": 73,
+        "titolo": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 1,
+        "risonanza": 0,
+        "in_selezione": false
+      },
+      {
+        "storia": 70,
+        "titolo": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Rel",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": true
+      },
+      {
+        "storia": 69,
+        "titolo": "Adversarial Hiring",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": true
+      },
+      {
+        "storia": 68,
+        "titolo": "Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": false
+      },
+      {
+        "storia": 52,
+        "titolo": "Boundary-value clauses, integrability conventions, and the finite-mass condition",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": false
+      },
+      {
+        "storia": 27,
+        "titolo": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in ",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 1,
+        "risonanza": 0,
+        "in_selezione": false
+      },
+      {
+        "storia": 26,
+        "titolo": "Feeling sick at 3am? What AI can and can’t tell you",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 2,
+        "risonanza": 0,
+        "in_selezione": true
+      },
+      {
+        "storia": 22,
+        "titolo": "Concorso internazionale ISLP per poster statistici – 2026-2027",
+        "novita": 3,
+        "impatto": 3,
+        "solidita": 3,
+        "risonanza": 0,
+        "in_selezione": true
+      }
+    ]
+  },
+  "struttura_della_selezione": {
+    "storie": 8,
+    "gruppi_di_origine_distinti": 6,
+    "gruppo_piu_presente": [
+      "The Conversation",
+      2
+    ],
+    "temi_distinti": 10,
+    "coppie_forse_stesso_evento": 0
+  },
+  "segnali_salvati": 39,
+  "codice": "48f6e387bcbe",
+  "database": "ainews_confronto_v7",
+  "giro_risonanza": {
+    "storie": 36,
+    "misurate": 0,
+    "segnali": 0,
+    "recuperati": 0,
+    "errori": 0,
+    "scadute": 0,
+    "in_coda": 0,
+    "richieste": 0
+  }
+}

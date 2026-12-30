@@ -1,0 +1,4 @@
+{% if coverage.partial %}
+<p class="notice" role="status"><strong>{% tr 'Copertura parziale.' %}</strong>
+  {% for f in coverage.failing %}{{ f.name|local }}{% if f.since %} {% tr 'non risponde correttamente dal' %} {{ f.since|date:"j E, H:i"|local_date }}{% else %} {% tr 'non è mai stata raggiunta' %}{% endif %}{% if not forloop.last %}; {% endif %}{% endfor %}{% if coverage.failing and coverage.never %}; {% endif %}{% if coverage.never %}{% tr 'in attesa del primo controllo:' %} {% for name in coverage.never %}{{ name|local }}{% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}{% tr '. Le storie di oggi potrebbero non includere queste fonti.' %}</p>
+{% endif %}

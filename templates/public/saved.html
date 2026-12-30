@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{% tr 'Salvati · AI News' %}{% endblock %}
+{% block content %}
+<h1>{% tr 'Salvati' %}</h1>
+<p class="dek reading">{% tr 'Le storie che hai salvato. Restano solo su questo dispositivo e su questo browser: nessun account.' %}</p>
+<div data-saved-list hidden></div>
+<p class="empty" data-saved-empty hidden>{% tr 'Non hai ancora salvato storie. Usa il pulsante «Salva» su una storia per ritrovarla qui.' %}</p>
+<p class="empty" data-saved-nostorage hidden>{% tr 'La memoria locale del browser è disattivata: non possiamo ricordare i salvati. Lettura, ricerca e filtri funzionano comunque.' %}</p>
+<noscript><p class="empty">{% tr 'I salvati usano JavaScript e la memoria locale del browser. Senza, puoi usare i segnalibri del browser: ogni storia ha un indirizzo permanente.' %}</p></noscript>
+<p><a href="{% url 'public:preferences' %}">{% tr 'Gestisci o cancella i dati locali' %}</a></p>
+{% endblock %}

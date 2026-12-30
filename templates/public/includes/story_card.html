@@ -1,0 +1,31 @@
+{% load ainews %}{% with r=s.shown_revision|default:s.published_revision %}
+<li class="card" data-story-card data-topics="{{ s|topic_slugs }}" data-entities="{{ s|entity_slugs }}" data-band="{{ r.importance }}">
+  <div class="kicker">{% for t in s.topics.all|slice:":2" %}<span>{{ t.name|local }}</span>{% if not forloop.last %}<span class="sep" aria-hidden="true">/</span>{% endif %}{% endfor %}<span class="sep" aria-hidden="true">·</span><span>{{ s.get_format_display|local }}</span></div>
+  <h3><a href="{{ s.get_absolute_url }}{% if level %}?livello={{ level }}{% endif %}" data-story-link>{{ r.title|local }}</a></h3>
+  {% if saved %}
+  <div data-review="{{ s.uid }}" data-version="{{ r.number }}">
+    <span class="badge" data-review-due hidden>{% tr 'Da ripassare' %}</span>
+    <details>
+      <summary>{% tr 'Ripasso · Che cosa cambia e quale dubbio rimane?' %}</summary>
+      <p>{{ r.what_changed|local }}</p>
+      <p><strong>{% tr 'Cosa resta incerto' %}</strong> · {{ r.uncertain|local }}</p>
+      <button class="btn small" type="button" data-repeat hidden>{% tr 'Ripassa tra 24 ore' %}</button>
+      <span role="status" data-review-set hidden>{% tr 'Ripasso previsto tra 24 ore nei Salvati.' %}</span>
+    </details>
+  </div>
+  {% elif level == "capire" %}<p>{{ r.capire|paragraphs|first|local|truncatewords:60 }}</p>
+  {% elif level == "tecnico" %}<p>{{ r.tecnico|paragraphs|first|local|truncatewords:60 }}</p>
+  {% else %}<p>{{ r.in_breve|local|truncatewords:45 }}</p>{% endif %}
+  <div class="meta">
+    {% if r.automatic %}<span class="badge">{% tr 'Scheda automatica' %}</span>{% endif %}
+    {% if r.kind == "sostanziale" %}<span class="badge update">{% tr 'Aggiornata' %}</span>{% elif r.kind == "rettifica" %}<span class="badge correction">{% tr 'Rettifica' %}</span>{% endif %}
+    {% if s.collection == "sintetico" %}<span class="badge synthetic">{% tr 'Esempio sintetico' %}</span>{% elif s.collection == "storico" %}<span class="badge archive">{% tr 'Archivio storico' %}</span>{% endif %}
+    <span>{{ s.get_evidence_status_display|local }}</span>
+    {% if s.event_date %}<time datetime="{{ s.event_date|date:'Y-m-d' }}">{{ s.event_date|date:"j E Y"|local_date }}</time>{% endif %}
+    <span>{% if level == "capire" %}{{ r.capire|reading_minutes }}{% elif level == "tecnico" %}{{ r.tecnico|reading_minutes }}{% else %}{{ r.in_breve|local|reading_minutes }}{% endif %} {% tr 'min di lettura' %}</span>
+    {% if show_published %}<span>{% tr 'pubblicata' %} {{ r.published_at|date:"j E, H:i"|local_date }}</span>{% endif %}
+  </div>
+  {% if s.updated_later %}<p class="later-note">{% tr 'Versione di quel giorno (revisione' %} {{ r.number }}). <a href="{% url 'public:story_history' s.slug %}">{% tr 'Aggiornata in seguito: vedi le revisioni' %}</a>.</p>{% endif %}
+  {% if show_why %}{% include "public/includes/why.html" %}{% endif %}
+</li>
+{% endwith %}

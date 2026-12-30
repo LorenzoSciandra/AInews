@@ -1,0 +1,1 @@
+{% if stories %}<ul class="cards">{% for s in stories %}{% include "public/includes/story_card.html" with show_published=True saved=True %}{% endfor %}</ul>{% else %}<p class="empty">{{ empty_text|local }}</p>{% endif %}

@@ -1,0 +1,119 @@
+{% extends "base.html" %}{% load ainews static %}
+{% block title %}{{ rev.short_title|default:rev.title|local }} · AI News{% endblock %}
+{% block description %}{{ rev.in_breve|local|truncatewords:40 }}{% endblock %}
+{% block og_title %}{{ rev.title|local }}{% endblock %}
+{% block og_description %}{{ rev.what_changed|local|truncatewords:40 }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block canonical %}{{ story.get_absolute_url }}{% endblock %}
+{% block body_class %}page-story{% endblock %}
+{% block head %}<script src="{% static 'js/figure.js' %}" defer></script>{% endblock %}
+{% block cover %}
+<div class="cover cover-story">
+  <div class="wrap">
+    {% if back %}<p class="cover-back"><a href="{{ back }}">{% tr '← Torna alla ricerca' %}</a></p>{% else %}<p class="cover-back"><a data-back-to-search hidden>{% tr '← Torna alla ricerca' %}</a></p>{% endif %}
+    {% if story.collection == "sintetico" %}
+      <p class="notice synthetic"><strong>{% tr 'Esempio sintetico di test.' %}</strong> {% tr 'Dati e fonti di questa scheda sono inventati per collaudare il sito. Non descrive un fatto reale.' %}</p>
+    {% elif story.collection == "storico" %}
+      <p class="notice archive"><strong>{% tr 'Archivio storico.' %}</strong> {% tr 'Evento del' %} {{ story.event_date|date:"j F Y"|local_date }}{% tr ': non è una novità del giorno.' %}</p>
+    {% endif %}
+    {% for c in corrections|slice:":1" %}
+      <p class="notice correction"><strong>{% tr 'Rettifica del' %} {{ c.published_at|date:"j F Y"|local_date }}.</strong> {{ c.correction_note|local }} <a href="{% url 'public:story_history' story.slug %}">{% tr 'Cronologia' %}</a></p>
+    {% endfor %}
+    <div class="story-cover-layout">
+    <header class="story-head">
+      <p class="key">{% for t in story.topics.all %}{% if not forloop.first %}<span class="key-sep" aria-hidden="true"></span>{% endif %}<a href="{% url 'public:explore' %}?tema={{ t.slug }}">{{ t.name|local }}</a>{% endfor %}<span class="key-sep" aria-hidden="true"></span><span>{{ story.get_format_display|local }}</span></p>
+      <h1 id="story-title" class="{{ rev.title|local|title_size }}">{{ rev.title|local|title_em }}</h1>
+      {% if rev.dek %}<p class="summary">{{ rev.dek|local }}</p>{% endif %}
+      <p class="hero-meta">
+        {% if primary %}<span>{% if primary.canonical_url and not primary.url_flagged %}<a href="{{ primary.canonical_url }}" rel="noopener">{{ primary.source.publisher }}<span aria-hidden="true"> ↗</span></a>{% else %}{{ primary.source.publisher }}{% endif %}</span>{% endif %}
+        {% if story.event_date %}<span>{% tr 'Evento del' %} <time datetime="{{ story.event_date|date:'Y-m-d' }}">{{ story.event_date|date:"j E Y"|local_date }}</time></span>{% endif %}
+        <span>{% if rev.number > 1 %}{% tr 'aggiornata il' %} <time datetime="{{ rev.published_at|date:'c' }}">{{ rev.published_at|date:"j E Y, H:i"|local_date }}</time> {% tr '(revisione' %} {{ rev.number }}){% else %}{% tr 'pubblicata il' %} <time datetime="{{ rev.published_at|date:'c' }}">{{ rev.published_at|date:"j E Y, H:i"|local_date }}</time>{% endif %}</span>
+        {% if rev.automatic %}<span><a href="{% url 'public:sources' %}#automazione">{% tr 'Scheda automatica' %}</a></span>{% elif editor_name %}<span>{% tr 'A cura di' %} {% if editor_url %}<a href="{{ editor_url }}" rel="author">{{ editor_name }}</a>{% else %}{{ editor_name }}{% endif %}</span>{% endif %}
+        <span><span class="badge">{{ story.get_evidence_status_display|local }}</span></span>
+      </p>
+      {% if rev.kind == "sostanziale" and rev.change_summary %}<p class="hero-change"><span class="badge update">{% tr 'Cosa è cambiato in questa revisione' %}</span> {{ rev.change_summary|local }}</p>{% endif %}
+      <div class="hero-actions">
+        <button type="button" class="save" data-share data-copy="{% tr 'Copia il link' %}" data-copied="{% tr 'Link copiato' %}" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h-3v12h18V9h-3M12 15V2m-5 5 5-5 5 5"/></svg><span>{% tr 'Condividi' %}</span></button>
+        <button type="button" class="save" data-save="{{ story.uid }}" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4q0-1 1-1h12q1 0 1 1v17l-7-5-7 5z"/></svg><span data-save-label>{% tr 'Salva' %}</span></button>
+        <a class="hero-skip" href="{% url 'public:story_history' story.slug %}">{% tr 'Cronologia (' %}{{ history|length }})</a>
+      </div>
+    </header>
+    {% with ex=rev.explainer|explainer %}{% if ex %}{% include "public/includes/explainer.html" with ex=ex compact=True only %}{% elif graphic %}{% include graphic.template with graphic=graphic only %}{% else %}{% include "public/includes/curve.html" with fig=story|main_topic|cover_figure only %}{% endif %}{% endwith %}
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block content %}
+<article class="story" data-story-uid="{{ story.uid }}" data-revision="{{ rev.number }}" aria-labelledby="story-title">
+  <div class="inside-head">
+    <h2>{% tr 'Dentro la notizia' %}</h2>
+    <div class="stage"><span class="label" aria-hidden="true">{% tr 'Profondità' %}</span>
+      <nav class="levels" aria-label="{% tr 'Profondità di lettura' %}" data-depth>
+        {% for key, label in levels %}<a href="{% querystring livello=key %}" data-level="{{ key }}" aria-current="{% if level == key or not level and key == 'breve' %}true{% else %}false{% endif %}">{{ label|local }}</a>{% endfor %}
+      </nav>
+    </div>
+  </div>
+  <div class="inside-cols">
+    <section><h3 class="q"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg>{% tr 'Cosa è cambiato' %}</h3><p>{{ rev.what_changed|local }}</p></section>
+    <section><h3 class="q"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>{% tr 'Perché conta' %}</h3><p>{{ rev.why_it_matters|local }}</p></section>
+    <section class="uncertain"><h3 class="q"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 21h20L12 3zm0 7v4m0 3v.2"/></svg>{% tr 'Cosa resta incerto' %}</h3><p>{{ rev.uncertain|local }}</p></section>
+  </div>
+
+  <div data-reader><button class="btn small" type="button" aria-pressed="false" hidden><span>{% tr 'Testo più grande' %}</span><span hidden>{% tr 'Testo standard' %}</span></button></div>
+  <div class="story-grid">
+    <div class="reading-body">
+      {% if not rev.brief_repeats_cards %}<section class="level-panel" data-level-panel="breve" {% if level != "breve" %}hidden{% endif %} aria-labelledby="lv-breve">
+        <h2 id="lv-breve">{% tr 'In breve' %}</h2>
+        <p>{{ rev.in_breve|local }}</p>
+      </section>{% endif %}
+      <section class="level-panel" data-level-panel="capire" {% if level != "capire" %}hidden{% endif %} aria-labelledby="lv-capire">
+        <h2 id="lv-capire">{% tr 'Capire' %}</h2>
+        {% for p in rev.capire_paragraphs %}
+          <p>{{ p|local }}</p>
+          {% if graphic.fractions and '1/5' in p and '1/3' in p %}{% include 'public/includes/fractions.html' %}{% endif %}
+        {% endfor %}
+      </section>
+      <section class="level-panel" data-level-panel="tecnico" {% if level != "tecnico" %}hidden{% endif %} aria-labelledby="lv-tecnico">
+        <h2 id="lv-tecnico">{% tr 'Tecnico' %}</h2>
+        {% for p in rev.tecnico_paragraphs %}<p>{{ p|local }}</p>{% endfor %}
+      </section>
+
+      {% include "public/includes/recall.html" with rev=rev only %}
+      {% if chart %}{% include chart.template with data=chart.data label=chart.label %}{% endif %}
+
+      <section class="section" aria-labelledby="claims-title">
+        <div class="section-head"><h2 id="claims-title">{% tr 'Affermazioni e fonti' %}</h2><span class="aside">{{ origin_count }} {% if origin_count == 1 %}{% tr 'origine dell\'informazione' %}{% else %}{% tr 'origini dell\'informazione' %}{% endif %} · {{ documents|length }} {% if documents|length == 1 %}{% tr 'documento' %}{% else %}{% tr 'documenti' %}{% endif %}</span></div>
+        <ul class="claims">
+          {% for c in claims %}
+          <li>
+            <span class="claim-kind {{ c.kind }}">{{ c.get_kind_display|local }}</span>
+            <p>{{ c.text|local }}{% if c.value %} <span class="num"><strong>{{ c.value }}</strong> {{ c.unit }}</span>{% endif %}</p>
+            {% if c.protocol %}<p class="claim-src">{% tr 'Condizioni:' %} {{ c.protocol|local }}</p>{% endif %}
+            {% for e in c.evidence.all %}{% with d=e.document_version.document %}
+              <p class="claim-src">{{ e.get_role_display|local }}: {% if d.canonical_url and not d.url_flagged %}<a href="{{ d.canonical_url }}" rel="noopener">{{ d.title|local|truncatechars:80 }}</a>{% else %}{{ d.title|local|truncatechars:80 }}{% endif %} · {{ d.source.publisher }}{% if e.document_version.version_label %} ({{ e.document_version.version_label }}){% endif %}{% if e.locator %} · {{ e.locator|local }}{% endif %}</p>
+            {% endwith %}{% endfor %}
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      {% if rev.next_step_text %}
+      <aside class="next-step" aria-label="{% tr 'Passo successivo' %}"><strong>{% tr 'Passo successivo.' %}</strong> {% if rev.next_step_url %}<a href="{{ rev.next_step_url }}" rel="noopener">{{ rev.next_step_text|local }}</a>{% else %}{{ rev.next_step_text|local }}{% endif %}</aside>
+      {% endif %}
+    </div>
+
+    <aside class="story-aside" aria-label="{% tr 'Contesto' %}">
+      {% if resources %}<section class="aside-box"><h2>{% tr 'Per imparare' %}</h2><ul>{% for r in resources %}<li><a href="{{ r.url }}" rel="noopener">{{ r.title|local }}</a><br><small>{{ r.get_kind_display|local }} · {{ r.get_level_display|local|lower }} · {{ r.language|lang_label|local|lower_name }} · {{ r.get_cost_display|local|lower }}</small></li>{% endfor %}</ul></section>{% endif %}
+      {% if questions %}<section class="aside-box"><h2>{% tr 'Segui la domanda' %}</h2><ul>{% for q in questions %}<li><a href="{{ q.get_absolute_url }}">{{ q.question|local }}</a><br><small>{% tr 'Ultima verifica' %} {{ q.published_version.verified_on|date:"j E Y"|local_date }}</small></li>{% endfor %}</ul></section>{% endif %}
+      {% if entities %}<section class="aside-box"><h2>{% tr 'Dossier' %}</h2><ul>{% for e in entities %}<li><a href="{% url 'public:dossier' e.slug %}">{{ e.name }}</a></li>{% endfor %}</ul></section>{% endif %}
+      <section class="aside-box"><h2>{% tr 'Provenienza' %}</h2>
+        <ul>{% for sd in documents %}<li>{% if sd.document.canonical_url and not sd.document.url_flagged %}<a href="{{ sd.document.canonical_url }}" rel="noopener">{{ sd.document.source.publisher }}</a>{% else %}{{ sd.document.source.publisher }}{% endif %} · {{ sd.get_role_display|local|lower }}{% if sd.derives_from %} {% tr '(riprende' %} {{ sd.derives_from.source.publisher }}){% endif %}</li>{% endfor %}</ul>
+      </section>
+      <section class="aside-box"><h2>{% tr 'Cronologia' %}</h2>
+        <ol class="history" reversed>{% for h in history %}<li><span class="kind-{{ h.kind }}">{{ h.get_kind_display|local }}</span> · <time datetime="{{ h.published_at|date:'c' }}">{{ h.published_at|date:"j E Y"|local_date }}</time>{% if h.change_summary %}<br><small>{{ h.change_summary|local }}</small>{% endif %}</li>{% endfor %}</ol>
+        {% if history|length > 1 %}<p><a href="{% url 'public:story_compare' story.slug %}?da={{ history.1.number }}&amp;a={{ history.0.number }}">{% tr 'Confronta con la versione precedente' %}</a></p>{% endif %}
+      </section>
+    </aside>
+  </div>
+</article>
+{% endblock %}

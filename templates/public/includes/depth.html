@@ -1,0 +1,8 @@
+<div class="depth-row">
+  <nav class="depth" aria-label="{% tr 'Profondità di lettura' %}" {% if panels %}data-depth{% endif %}>
+    {% for key, label in levels %}
+      <a href="{% querystring livello=key %}" data-level="{{ key }}" aria-current="{% if level == key or not level and key == 'breve' %}true{% else %}false{% endif %}">{{ label|local }}</a>
+    {% endfor %}
+  </nav>
+  <span class="depth-hint">{% if panels %}{% tr 'Stessa storia, stessi dati: cambia solo la profondità.' %}{% else %}{% tr 'La profondità scelta vale anche per le storie che apri.' %}{% endif %}</span>
+</div>

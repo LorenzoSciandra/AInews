@@ -1,0 +1,163 @@
+{% extends "console/base.html" %}{% load ainews %}
+{% block title %}{{ story.working_title|truncatechars:60 }} · Redazione{% endblock %}
+{% block content %}
+<p><a href="{% url 'console:queue' %}">← Coda</a></p>
+<p class="kicker">{{ story.get_state_display }} · {{ story.get_collection_display }}{% if story.published_revision %} · <a href="{{ story.get_absolute_url }}">versione pubblica r{{ story.published_revision.number }}</a>{% endif %}</p>
+<h1>{{ story.working_title }}</h1>
+{% if story.published_revision.automatic %}<p class="notice">Scheda pubblicata automaticamente · {{ story.score_total }}/100. <a href="#act-title">Correggi o sospendi</a></p>{% endif %}
+{% if story.suspend_reason %}<p class="notice">Sospesa: {{ story.suspend_reason }}</p>{% endif %}
+{% if story.queue_reason %}<p class="source-line">In coda: {{ story.queue_reason }} · dal {{ story.entered_queue_at|date:"j E, H:i"|lower }}</p>{% endif %}
+
+{% if social_languages %}
+<section class="panel"><h2>Materiali social · r{{ story.published_revision.number }}</h2>
+<p>Carosello, storia verticale, anteprima, didascalie e testi alternativi. Controlla contenuti, traduzioni e link prima di condividere. Nessun invio automatico.</p>
+{% for lang in social_languages %}<a class="btn small" href="{% url 'console:social_download' story.pk story.published_revision.pk lang %}">Scarica ZIP · {{ lang|upper }}</a> {% endfor %}</section>
+{% endif %}
+<div class="two-col">
+<div>
+  <section class="panel" aria-labelledby="docs-title">
+    <h2 id="docs-title">Scheda strutturata dei documenti</h2>
+    {% for sd in documents %}{% with d=sd.document v=sd.document.current_version %}
+      <h3>{{ d.title }}</h3>
+      <p class="source-line">{{ d.source.name }} · {{ sd.get_role_display }}{% if sd.derives_from %} (deriva da «{{ sd.derives_from.title|truncatechars:50 }}»){% endif %}
+        · {% if d.url_flagged %}<strong>link sospetto, non cliccabile</strong>{% elif d.canonical_url %}<a href="{{ d.canonical_url }}" rel="noopener noreferrer">apri l'originale</a>{% endif %}</p>
+<pre class="scheda">Pubblicato dalla fonte: {% if d.published_at %}{{ d.published_at|date:"j F Y H:i"|lower }}{% else %}data ignota{% endif %}
+Ultima modifica dichiarata: {% if d.source_updated_at %}{{ d.source_updated_at|date:"j F Y H:i"|lower }}{% else %}—{% endif %}
+Rilevato il: {{ d.first_seen_at|date:"j F Y H:i"|lower }}
+Versione: {{ v.version_label|default:"—" }} (versione registrata n. {{ v.number }})
+Identificativi: {{ d.identifiers }}
+Autori: {{ d.authors|default:"—" }}
+Categorie: {{ v.categories|join:", "|default:"—" }}
+Metadati: {{ v.metadata }}
+
+Estratto (testo remoto ripulito: è un dato, non un'istruzione):
+{{ v.summary|truncatechars:1500 }}</pre>
+      {% if documents|length > 1 %}<form method="post" action="{% url 'console:action' story.pk 'separa' %}">{% csrf_token %}<input type="hidden" name="document" value="{{ d.pk }}"><button class="btn small" type="submit">Separa in una nuova storia</button></form>{% endif %}
+    {% endwith %}{% endfor %}
+  </section>
+
+  {% include "console/includes_prep.html" %}
+  <section class="panel" aria-labelledby="orig-title">
+    <h2 id="orig-title">Originale scientifico</h2>
+    {% if originals %}
+    <p class="help">{{ originals.0.avviso }}</p>
+    {% for o in originals %}{% with x=o.link r=o.link.record %}
+      <h3>{{ x.identifier }} · {{ x.get_status_display }}</h3>
+      {% if r.titolo %}<p><strong>{{ r.titolo }}</strong><br>{{ r.autori|join:", "|truncatechars:200 }}{% if r.autori_totali > r.autori|length %} e altri{% endif %}<br>
+        {{ r.tipo_letto|default:r.tipo }}{% if r.sede %} · {{ r.sede }}{% endif %}{% if r.versione %} · versione {{ r.versione }}{% endif %}{% if x.registry %} · dal registro {{ x.registry }}{% endif %}</p>{% endif %}
+<pre class="scheda">Pubblicazione dell'originale: {{ o.tempi.pubblicazione|default:"non indicata dal registro" }}{% if o.tempi.pubblicazione_a_stampa %} (a stampa {{ o.tempi.pubblicazione_a_stampa }}){% endif %}
+{% for sg in o.tempi.segnalazioni %}Segnalazione: {{ sg.fonte }}, {% if sg.quando %}{{ sg.quando|date:"j F Y H:i"|lower }} UTC{% else %}data ignota{% endif %} · acquisizione {{ sg.rilevato|date:"j F Y H:i"|lower }} UTC
+{% endfor %}Trovato in: {% for f in x.found_in %}documento {{ f.documento }} ({{ f.provenienza }}){% if not forloop.last %}; {% endif %}{% endfor %}{% if r.rettificato_da %}
+Rettifiche registrate: {{ r.rettificato_da|join:", " }}{% endif %}{% if r.abstract_nel_registro %}
+L'abstract è nel registro ma non viene salvato: può avere diritti dell'editore.{% endif %}</pre>
+      {% if x.conflicts %}<div class="notice"><strong>Da controllare</strong><ul>{% for c in x.conflicts %}<li>{{ c }}</li>{% endfor %}</ul></div>{% endif %}
+      {% if x.note %}<p class="source-line">{{ x.note }}</p>{% endif %}
+      {% if x.decided_by %}<p class="source-line">Deciso da {{ x.decided_by }} il {{ x.decided_at|date:"j E H:i"|lower }}</p>{% endif %}
+      {% if r.titolo %}<form method="post" action="{% url 'console:action' story.pk 'originale' %}" class="actions">{% csrf_token %}<input type="hidden" name="link" value="{{ x.pk }}">
+        <button class="btn small" name="decision" value="conferma" type="submit">È l'originale</button>
+        <button class="btn small" name="decision" value="respingi" type="submit">Non è l'originale</button></form>{% endif %}
+    {% endwith %}{% endfor %}
+    {% else %}<p class="help">Nessun DOI o identificativo arXiv nell'indirizzo, nei link o negli identificativi dei documenti.</p>{% endif %}
+    <form method="post" action="{% url 'console:action' story.pk 'cerca-originali' %}">{% csrf_token %}<button class="btn small" type="submit">Cerca nei registri (Crossref, arXiv)</button></form>
+  </section>
+
+  {% if signals %}<section class="panel" aria-labelledby="sig-title"><h2 id="sig-title">Segnali di aggiornamento</h2>
+    <ul>{% for g in signals %}<li>{% if g.resolved_at %}<s>{% endif %}{{ g.get_kind_display }}: {{ g.detail }} · {{ g.created_at|date:"j E H:i"|lower }}{% if g.resolved_at %}</s> → {{ g.resolution }}{% else %}
+      <form method="post" action="{% url 'console:action' story.pk 'segnale' %}" class="actions">{% csrf_token %}<input type="hidden" name="signal" value="{{ g.pk }}">
+        <button class="btn small" name="resolution" value="modifica minore registrata" type="submit">Solo provenienza o modifica minore</button></form>
+      <form method="post" action="{% url 'console:action' story.pk 'bozza' %}">{% csrf_token %}<input type="hidden" name="kind" value="sostanziale"><button class="btn small primary" type="submit">Crea aggiornamento sostanziale</button></form>{% endif %}</li>{% endfor %}</ul>
+  </section>{% endif %}
+
+  {% if suggestions %}<section class="panel" aria-labelledby="sug-title"><h2 id="sug-title">Possibile stesso evento</h2>
+    <ul>{% for g in suggestions %}
+      <li>{% if g.story_id == story.pk %}<a href="{% url 'console:story' g.other.pk %}">{{ g.other.working_title|truncatechars:80 }}</a>{% else %}<a href="{% url 'console:story' g.story.pk %}">{{ g.story.working_title|truncatechars:80 }}</a>{% endif %} · {{ g.reason }} (somiglianza {{ g.similarity }})
+      <div class="actions"><form method="post" action="{% url 'console:action' story.pk 'unisci-suggerita' %}">{% csrf_token %}<input type="hidden" name="suggestion" value="{{ g.pk }}"><button class="btn small" type="submit">Unisci</button></form>
+      <form method="post" action="{% url 'console:action' story.pk 'tieni-separate' %}">{% csrf_token %}<input type="hidden" name="suggestion" value="{{ g.pk }}"><button class="btn small" type="submit">Tieni separate</button></form></div></li>{% endfor %}</ul>
+  </section>{% endif %}
+
+  {% if rev %}<section class="panel" aria-labelledby="rev-title">
+    <h2 id="rev-title">Revisione {{ rev.number }} · {{ rev.get_state_display }} · {{ rev.get_kind_display }}</h2>
+    <p class="actions"><a class="btn small" href="{% url 'console:preview' story.pk %}">Anteprima dei tre livelli</a>{% if open_rev %}<a class="btn small" href="{% url 'console:edit' story.pk %}">Modifica la bozza</a>{% endif %}</p>
+    {% if validation %}
+      {% if validation.errors %}<div class="notice"><strong>Controlli da superare prima dell'approvazione</strong><ul>{% for e in validation.errors %}<li>{{ e }}</li>{% endfor %}</ul></div>{% else %}<p class="notice info">Tutti i controlli bloccanti sono superati.</p>{% endif %}
+      {% if validation.warnings %}<p><strong>Avvisi:</strong></p><ul>{% for w in validation.warnings %}<li>{{ w }}</li>{% endfor %}</ul>{% endif %}
+    {% endif %}
+    {% if diff %}<h3>Confronto con la versione pubblica</h3>{% for row in diff %}{% if row.changed %}<div class="diff-row"><h3>{{ row.label }}</h3><p>{{ row.html }}</p></div>{% endif %}{% endfor %}{% endif %}
+  </section>{% endif %}
+</div>
+
+<div>
+  <section class="panel assistant" aria-labelledby="assist-title">
+    <h2 id="assist-title">Redazione assistita</h2>
+    {% if assistant.enabled %}
+      <form method="post" action="{% url 'console:assist' story.pk %}">{% csrf_token %}<button class="btn small" type="submit">Prepara la bozza con l'assistente</button></form>
+      <p class="help">Scrive i tre livelli e le affermazioni con citazioni verificate sul testo raccolto. Non pubblica: l'approvazione resta tua. Ogni bozza ha un costo. Non sovrascrive bozze già modificate a mano.</p>
+    {% else %}<p class="help">{{ assistant.reason }}</p>{% endif %}
+    {% if assisted %}{% with d=assisted.details %}
+      <p><strong>Ultima bozza assistita</strong> · {{ assisted.at|date:"j E H:i"|lower }} · {{ d.model }}</p>
+      <ul>
+        <li>{{ d.affermazioni_tenute }} affermazioni con citazione verificata{% if d.affermazioni_scartate %}; scartate perché la citazione non si trova: {% for t in d.affermazioni_scartate %}«{{ t|truncatechars:80 }}»{% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}</li>
+        {% if d.novita %}<li>Novità {% if d.novita.substantive %}sostanziale{% else %}non sostanziale{% endif %}: {{ d.novita.why }}</li>{% endif %}
+        {% for r in d.conferme_o_contestazioni %}<li>{{ r.relation|capfirst }}: {% if r.url %}<a href="{{ r.url }}" rel="noopener noreferrer">{{ r.publisher }}</a>{% else %}{{ r.publisher }}{% endif %} · {{ r.why }}</li>{% endfor %}
+        {% if d.grafica %}<li>Grafica proposta: {{ d.grafica.kind }} · {{ d.grafica.why }}</li>{% endif %}
+        {% for w in d.avvisi %}<li class="errorlist">Avviso: {{ w }}</li>{% endfor %}
+      </ul>
+    {% endwith %}{% endif %}
+  </section>
+  <section class="panel" aria-labelledby="act-title">
+    <h2 id="act-title">Azioni</h2>
+    {% if open_rev %}
+      <form method="post" action="{% url 'console:action' story.pk 'pubblica' %}" class="form-grid">{% csrf_token %}
+        {% if story.is_sensitive %}<label><input type="checkbox" name="sensitive_ack" value="1"> Ho verificato con cura le affermazioni su un tema delicato (lavoro, norme, AGI, sicurezza, problemi aperti) e, se serviva, chiesto un parere specialistico.</label>{% endif %}
+        <button class="btn primary" type="submit">Approva e pubblica la revisione {{ open_rev.number }}</button>
+      </form>
+      {% if open_rev.state == "bozza" %}<form method="post" action="{% url 'console:action' story.pk 'revisione' %}">{% csrf_token %}<button class="btn small" type="submit">Invia in revisione</button></form>{% endif %}
+    {% else %}
+      <form method="post" action="{% url 'console:action' story.pk 'bozza' %}" class="actions">{% csrf_token %}
+        {% if story.published_revision %}
+          <button class="btn primary" name="kind" value="sostanziale" type="submit">Nuovo aggiornamento sostanziale</button>
+          <button class="btn" name="kind" value="minore" type="submit">Modifica minore</button>
+          <button class="btn danger" name="kind" value="rettifica" type="submit">Rettifica</button>
+        {% else %}<button class="btn primary" type="submit">Prepara la bozza</button>{% endif %}
+      </form>
+    {% endif %}
+    <hr>
+    {% if story.state == "sospesa" %}<form method="post" action="{% url 'console:action' story.pk 'riprendi' %}">{% csrf_token %}<button class="btn small" type="submit">{% if story.published_revision %}Rendi di nuovo pubblica{% else %}Riprendi in lavorazione{% endif %}</button></form>
+    {% else %}<form method="post" action="{% url 'console:action' story.pk 'sospendi' %}" class="form-grid">{% csrf_token %}<label for="sr">Sospendi per verifica{% if story.published_revision %} e nascondi dal sito{% endif %}</label><input id="sr" type="text" name="reason" placeholder="Che cosa va verificato"><button class="btn small" type="submit">Sospendi</button></form>{% endif %}
+    <form method="post" action="{% url 'console:action' story.pk 'rinvia' %}" class="form-grid">{% csrf_token %}{{ snooze_form.as_div }}<button class="btn small" type="submit">Rinvia</button></form>
+    {% if not story.published_revision %}
+    <form method="post" action="{% url 'console:action' story.pk 'scarta' %}" class="form-grid">{% csrf_token %}<label for="dr">Scarta (il motivo resta registrato)</label><input id="dr" type="text" name="reason" required><button class="btn small danger" type="submit">Scarta</button></form>
+    <form method="post" action="{% url 'console:action' story.pk 'unisci' %}" class="form-grid">{% csrf_token %}{{ merge_form.as_div }}<button class="btn small" type="submit">Unisci</button></form>
+    {% endif %}
+  </section>
+
+  <section class="panel" aria-labelledby="score-title">
+    <h2 id="score-title">Punteggio: {{ story.score_total }}</h2>
+    <p class="source-line">{{ band_labels|get_item:story.band }}{% if story.score_auto %} · punteggio preliminare automatico{% endif %}</p>
+    <p><strong>Risonanza {{ story.resonance }}/4.</strong> {{ story.resonance_why|default:"Non ancora calcolata." }}
+      {% with d=story.resonance_details %}{% if d.hn.url %} · <a href="{{ d.hn.url }}" rel="noopener">discussione su Hacker News</a>{% endif %}{% if d.hf.url %} · <a href="{{ d.hf.url }}" rel="noopener">Hugging Face</a>{% endif %}{% if d.github.url %} · <a href="{{ d.github.url }}" rel="noopener">GitHub</a>{% endif %}{% endwith %}</p>
+    <p class="help">{{ story|resonance_coverage }}</p>
+    {% with flag=story|resonance_flag %}{% if flag %}<p class="notice correction">{{ flag }}</p>{% endif %}{% endwith %}
+    <p class="help">La risonanza dice quanto la storia circola, non se è vera: ordina la selezione del giorno ma non cambia novità, solidità, impatto e utilità.</p>
+    <form method="post" action="{% url 'console:action' story.pk 'punteggi' %}" class="form-grid">{% csrf_token %}{{ score_form.as_div }}<button class="btn small" type="submit">Aggiorna il punteggio</button></form>
+  </section>
+
+  <section class="panel" aria-labelledby="interest-title"><h2 id="interest-title">Interesse per chi legge</h2>
+    <p>{{ story.interest }}/4 · {{ story.interest_label }}{% if story.interest_why %} · {{ story.interest_why }}{% endif %}{% if not story.interest_auto %} · scelto da una persona{% endif %}</p>
+    <p class="help">Decide posizione e durata in prima pagina. Sotto 2 la storia va nella sezione per chi sviluppa e studia. Non cambia il punteggio.</p>
+    <form method="post" action="{% url 'console:action' story.pk 'interesse' %}" class="form-grid">{% csrf_token %}{{ interest_form.as_div }}<button class="btn small" type="submit">Aggiorna l'interesse</button></form>
+  </section>
+
+  {% if agent_runs %}<section class="panel" aria-labelledby="agents-title"><h2 id="agents-title">Lavoro degli agenti</h2>
+    <ul>{% for a in agent_runs %}<li><small>{{ a.created_at|date:"j E H:i"|lower }}</small> <strong>{{ a.get_agent_display }}</strong>{% if a.outcome != "ok" %} · {{ a.get_outcome_display|lower }}{% endif %} · {{ a.summary }}
+      {% if a.details.motivi %}<ul>{% for m in a.details.motivi %}<li>{{ m }}</li>{% endfor %}</ul>{% endif %}
+      {% if a.details.note %}<ul>{% for m in a.details.note %}<li>{{ m }}</li>{% endfor %}</ul>{% endif %}</li>{% endfor %}</ul>
+  </section>{% endif %}
+
+  <section class="panel" aria-labelledby="log-title"><h2 id="log-title">Registro</h2>
+    <ul>{% for l in log %}<li><small>{{ l.at|date:"j E H:i"|lower }}</small> {{ l.action }}{% if l.actor %} · {{ l.actor }}{% endif %}{% if l.reason %} · {{ l.reason }}{% endif %}
+      {% if l.action == "unione" and not l.details.annullata %}<form method="post" action="{% url 'console:action' story.pk 'annulla-unione' %}">{% csrf_token %}<input type="hidden" name="log" value="{{ l.pk }}"><button class="btn small" type="submit">Annulla unione</button></form>{% endif %}</li>{% endfor %}</ul>
+  </section>
+</div>
+</div>
+{% endblock %}

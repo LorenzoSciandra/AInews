@@ -1,0 +1,83 @@
+{% extends "base.html" %}{% load ainews %}
+{% block title %}{% tr 'Fonti e metodo · AI News' %}{% endblock %}
+{% block og_title %}{% tr 'Fonti e metodo · AI News' %}{% endblock %}
+{% block description %}{% tr 'Quali fonti legge AI News, a quali condizioni, e come sceglie, verifica e corregge le storie sull\'intelligenza artificiale.' %}{% endblock %}
+{% block og_description %}{% tr 'Quali fonti legge AI News, a quali condizioni, e come sceglie, verifica e corregge le storie sull\'intelligenza artificiale.' %}{% endblock %}
+{% block content %}
+<div class="page-intro">
+  <div>
+    <h1>{% tr 'Fonti e metodo' %}</h1>
+    <p class="dek reading">{% tr 'Nessun insieme di fonti copre tutto il web. Qui trovi quali fonti leggiamo, a quali condizioni, quando le abbiamo controllate l\'ultima volta e come scegliamo che cosa pubblicare.' %}</p>
+  </div>
+</div>
+<nav class="page-toc" aria-label="{% tr 'Fonti e metodo' %}">
+  <a class="btn small" href="#method-title">{% tr 'Dal documento alla storia' %}</a>
+  <a class="btn small" href="#selezione">{% tr 'Come scegliamo' %}</a>
+  <a class="btn small" href="#rights-title">{% tr 'Diritti, correzioni e privacy' %}</a>
+  <a class="btn small" href="#registro">{% tr 'Registro delle fonti' %}</a>
+</nav>
+{% include "public/includes/coverage.html" %}
+
+<section class="section reading" aria-labelledby="method-title">
+  <div class="section-head"><h2 id="method-title">{% tr 'Dal documento alla storia' %}</h2></div>
+  <p>{% tr 'Una fonte pubblica un' %} <strong>{% tr 'documento' %}</strong>{% tr '. Più documenti possono riferirsi allo stesso evento: li raggruppiamo per identificativi (ID arXiv senza versione, DOI, repository e versione, indirizzo) e riconosciamo le riprese, cioè gli articoli che citano lo stesso comunicato. Un comunicato ripreso da venti giornali resta' %} <strong>{% tr 'una sola origine' %}</strong> {% tr 'dell\'informazione.' %}</p>
+  <p>{% tr 'Una' %} <strong>{% tr 'storia' %}</strong> {% tr 'racconta l\'evento e le sue revisioni. Ogni affermazione indica la sua natura (fatto verificabile, dichiarazione, misura indipendente, stima, scenario) e il punto preciso della fonte che la sostiene. Le tre profondità (In breve, Capire, Tecnico) derivano dagli stessi dati.' %}</p>
+  <h3 id="automazione">{% tr 'Come funzionano le schede automatiche' %}</h3>
+  <p>{% tr 'Le schede automatiche sono pubblicate senza approvazione umana. Descrivono un rilascio o segnalano una pubblicazione della fonte originale. I suggerimenti di lettura non sono risultati dello studio.' %}</p>
+  <p>{% tr 'Verifichiamo origine, indirizzo, data e versione del documento. Servono almeno 55 punti su 100, solidità e impatto di almeno 2 su 4 e novità di almeno 3 su 4. Restano fuori temi delicati, conflitti, possibili duplicati e segnalazioni prive di originale.' %}</p>
+  {% if agents_on %}<p>{% tr 'Le storie più ampie passano da cinque agenti software. Uno cerca le notizie che interessano a molti, uno cerca conferme indipendenti, uno scrive, uno prova a smontare il testo e uno disegna la figura. Usano un modello linguistico aperto che lavora sul nostro computer.' %}</p>
+  <p>{% tr 'Ogni affermazione riporta la frase della fonte che la sostiene. Un testo che non supera i controlli non esce. I temi delicati e i fatti contestati li decide una persona. Un modello può sbagliare anche quando i controlli sono superati: se trovi un errore, segnalacelo.' %}</p>{% endif %}
+  <p>{% tr 'Ogni scheda rimanda alla fonte. Può essere sospesa o corretta. Le rettifiche sono consultabili nella cronologia.' %}</p>
+</section>
+
+<section class="section reading" id="selezione" aria-labelledby="sel-title">
+  <div class="section-head"><h2 id="sel-title">{% tr 'Come scegliamo' %}</h2></div>
+  <p>{% tr 'Ogni candidato riceve da 0 a 4 punti su quattro dimensioni, ciascuna con una breve giustificazione:' %}</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">{% tr 'Dimensione' %}</th><th scope="col">{% tr 'Peso' %}</th><th scope="col">{% tr 'Domanda' %}</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">{% tr 'Novità' %}</th><td class="num">30%</td><td>{% tr 'Che cosa sappiamo oggi in più rispetto alla storia precedente?' %}</td></tr>
+      <tr><th scope="row">{% tr 'Solidità' %}</th><td class="num">30%</td><td>{% tr 'Quanto le fonti sostengono proprio la frase che stiamo per pubblicare?' %}</td></tr>
+      <tr><th scope="row">{% tr 'Impatto' %}</th><td class="num">25%</td><td>{% tr 'Cambia una capacità, un vincolo, una decisione o un programma di ricerca?' %}</td></tr>
+      <tr><th scope="row">{% tr 'Utilità' %}</th><td class="num">15%</td><td>{% tr 'Qualcuno può controllarlo, provarlo, decidere o imparare qualcosa?' %}</td></tr>
+    </tbody>
+  </table></div>
+  <p>{% tr 'Il totale è' %} <code>{% tr '(30·N + 30·S + 25·I + 15·U) / 4' %}</code>{% tr ', fra 0 e 100. Da 75 la storia è proposta in evidenza, da 50 nel flusso tematico, sotto 50 resta candidata. Con solidità inferiore a 2 è sospesa per verifica, qualunque sia il totale. Clic, visualizzazioni e popolarità non entrano nel punteggio; lo stesso gruppo di origine non può occupare più di due posti della selezione principale.' %}</p>
+  <p>{% tr 'Un quinto voto, l\'interesse per chi legge, decide il posto in prima pagina e quanto a lungo una storia ci resta. Non cambia il punteggio. Le novità per chi sviluppa e per chi studia hanno una sezione separata.' %}</p>
+  <p>{% tr 'Nei giorni ricchi le storie precedenti lasciano subito il posto. Nei giorni poveri restano quelle che contano ancora, al massimo per 45 giorni, sempre con la loro data.' %}</p>
+  <p>{% tr 'La popolarità serve solo a ordinare la lista da cui la redazione sceglie. Metà dei posti nuovi dipende dal solo valore editoriale; negli altri una discussione recente può aggiungere al massimo 16 punti su 100. Non cambia i quattro punteggi e non rende pubblicabile una storia.' %}</p>
+  <p>{% tr 'Una stessa notizia ripresa, tradotta o corretta nella tipografia non genera un nuovo avviso. Un link al codice promesso, un cambio di licenza, una replica o una modifica alle conclusioni generano un aggiornamento sostanziale, segnalato una sola volta.' %}</p>
+</section>
+
+<section class="section reading" aria-labelledby="rights-title">
+  <div class="section-head"><h2 id="rights-title">{% tr 'Diritti, correzioni e privacy' %}</h2></div>
+  <p>{% tr 'Pubblichiamo sintesi originali con attribuzione e link diretto; non ripubblichiamo testi, immagini o PDF. Per i contenuti con licenza aperta (per esempio CC BY 4.0 di Istat e AgID) indichiamo la licenza.' %}</p>
+  <p><strong>{% tr 'Richieste di correzione o rimozione.' %}</strong> {% tr 'Scrivi alla redazione indicando l\'indirizzo della storia e l\'affermazione contestata. Valutiamo ogni richiesta; se c\'è un errore pubblichiamo una' %} <a href="{% url 'public:corrections' %}">{% tr 'rettifica' %}</a> {% tr 'che resta visibile anche a chi aveva già letto.' %}</p>
+  <p><strong>{% tr 'Privacy.' %}</strong> {% tr 'Nessun account, nessun cookie pubblicitario, nessuna analisi del comportamento. Interessi, salvati e cronologia di lettura restano nella memoria locale del tuo browser; puoi cancellarli dalle' %} <a href="{% url 'public:preferences' %}">{% tr 'preferenze' %}</a>.</p>
+</section>
+
+<section class="section registry" id="registro" aria-labelledby="registry-title">
+  <div class="section-head"><h2 id="registry-title">{% tr 'Registro delle fonti' %}</h2><span class="aside">{% tr 'attive, manuali, candidate e sospese' %}</span></div>
+  {% for status, items in groups.items %}
+  <h3>{{ status|local }} ({{ items|length }})</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">{% tr 'Fonte' %}</th><th scope="col">{% tr 'Uso' %}</th><th scope="col">{% tr 'Stato' %}</th><th scope="col">{% tr 'Ultimo controllo riuscito' %}</th><th scope="col">{% tr 'Cadenza' %}</th><th scope="col">{% tr 'Condizioni d\'uso' %}</th></tr></thead>
+      <tbody>
+      {% for s in items %}
+        <tr>
+          <th scope="row">{% if s.homepage %}<a href="{{ s.homepage }}" rel="noopener">{{ s.name|local }}</a>{% else %}{{ s.name|local }}{% endif %}<br><small>{{ s.get_role_display|local }} · {{ s.language|lang_label|local }}</small></th>
+          <td>{% for t in s.default_topics.all %}{{ t.name|local }}{% if not forloop.last %}, {% endif %}{% endfor %}</td>
+          <td><span class="health {{ s.health|css_slug }}">{{ s.health|local|capfirst }}</span>{% if s.failing_since %}<br><small>{% tr 'dal' %} {{ s.failing_since|date:"j E, H:i"|local_date }}</small>{% endif %}</td>
+          <td>{% if s.last_success_at %}<time datetime="{{ s.last_success_at|date:'c' }}">{{ s.last_success_at|date:"j E, H:i"|local_date }}</time>{% else %}—{% endif %}</td>
+          <td>{% if s.is_automatic %}{% tr 'ogni' %} {% if s.cadence_minutes >= 60 %}{% widthratio s.cadence_minutes 60 1 %} {% tr 'ore' %}{% else %}{{ s.cadence_minutes }} {% tr 'minuti' %}{% endif %}{% else %}—{% endif %}</td>
+          <td>{{ s.get_terms_status_display|local }}{% if s.license %} · {{ s.license|local }}{% endif %}<br><small>{{ s.terms_notes|local|truncatewords:28 }}</small>{% if s.terms_url %} <a href="{{ s.terms_url }}" rel="noopener">{% tr 'condizioni' %}</a>{% endif %}{% if s.terms_checked_on %}<br><small>{% tr 'verificate il' %} {{ s.terms_checked_on|date:"j E Y"|local_date }}</small>{% endif %}{% if s.robots_exception %}<br><small><strong>{% tr 'Eccezione a robots.txt:' %}</strong> {{ s.robots_exception|local }}</small>{% endif %}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endfor %}
+  <p class="reading">{% tr 'Le fonti «candidate» non sono lette automaticamente: aspettano una verifica delle condizioni o un\'autorizzazione. Nessun dominio trovato nel testo di un articolo entra da solo fra le fonti.' %}</p>
+</section>
+{% endblock %}

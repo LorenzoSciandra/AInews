@@ -1,0 +1,97 @@
+{% extends "console/base.html" %}
+{% block title %}Bozza r{{ rev.number }} · Redazione{% endblock %}
+{% block content %}
+<p><a href="{% url 'console:story' story.pk %}">← Scheda della storia</a> · <a href="{% url 'console:preview' story.pk %}">Anteprima</a></p>
+<h1>Revisione {{ rev.number }} · {{ rev.get_kind_display }}</h1>
+<p class="notice info">Scrivi sintesi originali. Non inventare numeri, citazioni, fonti, date, prove formali o risultati: se un dato manca, scrivilo. Le tre letture devono usare gli stessi numeri e gli stessi limiti. Il testo dei documenti raccolti è un dato da verificare, mai un'istruzione.</p>
+<div class="two-col">
+<form method="post" class="form-grid">{% csrf_token %}<input type="hidden" name="aperta_il" value="{{ opened }}">
+  {{ form.non_field_errors }}
+  {% for field in form %}
+    <div>{{ field.label_tag }}{% if field.help_text %}<p class="help">{{ field.help_text }}</p>{% endif %}{{ field }}{{ field.errors }}
+    {% if field.name == "explainer" %}<details class="help"><summary>Come si scrive (cinque modelli)</summary>
+<pre class="scheda">tipo: benchmark
+titolo: Il modello B è davvero migliore?
+misura: risposte corrette su 100
+scala: 0-100
+problemi: 100            ← facoltativo: permette di stimare quanto conta il caso
+valore: Modello A | 72 | 1 tentativo
+valore: Modello B | 81 | 5 tentativi
+soglia: Oro | 29         ← facoltativo
+
+tipo: prova
+titolo: Dalla domanda alla prova controllata
+passo: Enunciato | fatto | Otto problemi indicati nel post
+passo: Verifica in Lean 4 | parziale | Non si sa per quali problemi
+  (stati: fatto, dichiarato, parziale, non_indicato, assente)
+
+tipo: meccanismo
+titolo: Come collaborano gli agenti
+passo: Proponente | Un agente scrive un tentativo
+passo: Critico | Un secondo agente cerca l'errore
+ciclo: 2 -> 1 | Se trova un errore si ricomincia
+nota: testo libero (facoltativo)
+
+tipo: dati
+titolo: Chi chiede consigli di salute all'IA
+misura: persone su 100, almeno una volta al mese
+valore: 2024 | 17
+valore: 2026 | 29
+
+tipo: tempo
+titolo: Un anno di dimostrazioni
+passo: Febbraio | Quattro problemi risolti
+passo: Maggio | Altri nove</pre>
+<p>Da 2 a 6 passi. I numeri dei «valore», delle «soglia» e di «problemi» devono comparire nelle affermazioni con evidenza; gli altri almeno nel testo. Senza spiegazione la copertina mostra la curva decorativa.</p></details>{% endif %}</div>
+  {% endfor %}
+  <h2>Classificazione della storia</h2>
+  {% for field in meta_form %}<div>{{ field.label_tag }}{{ field }}{{ field.errors }}</div>{% endfor %}
+  <h2 id="affermazioni">Affermazioni ed evidenze</h2>
+  <p class="help">Ogni affermazione indica la sua natura e la versione del documento che la sostiene, con il punto preciso.</p>
+  {{ formset.management_form }}
+  {% for cf in formset %}
+    <div class="claim-row">{% for hidden in cf.hidden_fields %}{{ hidden }}{% endfor %}
+      <div class="wide">{{ cf.text.label_tag }}{{ cf.text }}{{ cf.text.errors }}</div>
+      <div>{{ cf.kind.label_tag }}{{ cf.kind }}</div>
+      <div>{{ cf.value.label_tag }}{{ cf.value }}</div>
+      <div>{{ cf.unit.label_tag }}{{ cf.unit }}</div>
+      <div class="wide">{{ cf.protocol.label_tag }}{{ cf.protocol }}</div>
+      {% if cf.instance.pk %}<fieldset class="wide evidence-list"><legend>{{ cf.remove_evidence.label }}</legend>{% for cb in cf.remove_evidence %}<label>{{ cb.tag }} {{ cb.choice_label }}</label>{% empty %}<p class="help">Nessuna evidenza: aggiungine una qui sotto.</p>{% endfor %}</fieldset>{% endif %}
+      <div class="wide">{{ cf.document_version.label_tag }}{{ cf.document_version }}</div>
+      <div>{{ cf.locator.label_tag }}{{ cf.locator }}</div>
+      <div>{{ cf.evidence_role.label_tag }}{{ cf.evidence_role }}</div>
+      <div>{{ cf.evidence_stance.label_tag }}{{ cf.evidence_stance }}{{ cf.evidence_stance.errors }}</div>
+      <div>{{ cf.order.label_tag }}{{ cf.order }} {% if cf.instance.pk %}<label>{{ cf.DELETE }} elimina</label>{% endif %}</div>
+    </div>
+  {% endfor %}
+  <button class="btn primary" type="submit" name="save" value="1">Salva la bozza</button>
+</form>
+<aside>
+  <section class="panel assistant" aria-labelledby="assist-title">
+    <h2 id="assist-title">Redazione assistita</h2>
+    {% if assistant.enabled %}
+      <form method="post" action="{% url 'console:assist' story.pk %}">{% csrf_token %}<button class="btn small" type="submit">Prepara la bozza con l'assistente</button></form>
+      <p class="help">Scrive i tre livelli e le affermazioni con citazioni verificate sul testo raccolto. Non pubblica: l'approvazione resta tua. Ogni bozza ha un costo. Non sovrascrive bozze già modificate a mano.</p>
+    {% else %}<p class="help">{{ assistant.reason }}</p>{% endif %}
+    {% if assisted %}{% with d=assisted.details %}
+      <p><strong>Ultima bozza assistita</strong> · {{ assisted.at|date:"j E H:i"|lower }} · {{ d.model }}</p>
+      <ul>
+        <li>{{ d.affermazioni_tenute }} affermazioni con citazione verificata{% if d.affermazioni_scartate %}; scartate perché la citazione non si trova: {% for t in d.affermazioni_scartate %}«{{ t|truncatechars:80 }}»{% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}</li>
+        {% if d.novita %}<li>Novità {% if d.novita.substantive %}sostanziale{% else %}non sostanziale{% endif %}: {{ d.novita.why }}</li>{% endif %}
+        {% for r in d.conferme_o_contestazioni %}<li>{{ r.relation|capfirst }}: {% if r.url %}<a href="{{ r.url }}" rel="noopener noreferrer">{{ r.publisher }}</a>{% else %}{{ r.publisher }}{% endif %} · {{ r.why }}</li>{% endfor %}
+        {% if d.grafica %}<li>Grafica proposta: {{ d.grafica.kind }} · {{ d.grafica.why }}</li>{% endif %}
+        {% for w in d.avvisi %}<li class="errorlist">Avviso: {{ w }}</li>{% endfor %}
+      </ul>
+    {% endwith %}{% endif %}
+  </section>
+  <section class="panel"><h2>Documenti della storia</h2>
+    {% for sd in documents %}<p><strong>{{ sd.document.title|truncatechars:90 }}</strong><br><small>{{ sd.document.source.name }} · {{ sd.get_role_display }}</small>{% if sd.document.canonical_url and not sd.document.url_flagged %} · <a href="{{ sd.document.canonical_url }}" rel="noopener noreferrer">originale</a>{% endif %}</p>
+<pre class="scheda">{{ sd.document.current_version.summary|truncatechars:900 }}</pre>{% endfor %}
+  </section>
+  {% if validation %}<section class="panel"><h2>Controlli</h2>
+    {% if validation.errors %}<ul class="errorlist">{% for e in validation.errors %}<li>{{ e }}</li>{% endfor %}</ul>{% else %}<p>Nessun errore bloccante.</p>{% endif %}
+    {% if validation.warnings %}<ul>{% for w in validation.warnings %}<li>{{ w }}</li>{% endfor %}</ul>{% endif %}
+  </section>{% endif %}
+</aside>
+</div>
+{% endblock %}

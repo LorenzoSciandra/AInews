@@ -1,0 +1,51 @@
+{% comment %}Miniature concettuali, senza dati o misure del percorso.{% endcomment %}
+<svg class="path-diagram" viewBox="0 0 360 148" fill="none" stroke-width="1.5" aria-hidden="true" focusable="false">
+  <g stroke="#37688d" opacity=".27" stroke-width=".8">
+    <path d="M0 14H360M0 34H360M0 54H360M0 74H360M0 94H360M0 114H360M0 134H360"/>
+    <path d="M20 0V148M40 0V148M60 0V148M80 0V148M100 0V148M120 0V148M140 0V148M160 0V148M180 0V148M200 0V148M220 0V148M240 0V148M260 0V148M280 0V148M300 0V148M320 0V148M340 0V148"/>
+  </g>
+  {% if path.slug == "capire-ia-senza-formule" %}
+    <path d="M58 127C160 126 116 37 196 70S274 60 308 17" stroke="#ffdd74" stroke-width="2.6"/>
+    <g fill="#66cff9">
+      <circle cx="70" cy="51" r="5"/><circle cx="124" cy="58" r="5"/><circle cx="163" cy="35" r="5"/>
+      <circle cx="119" cy="31" r="5"/><circle cx="215" cy="51" r="5"/><circle cx="242" cy="38" r="5"/>
+      <circle cx="99" cy="86" r="5"/><circle cx="78" cy="102" r="5"/><circle cx="93" cy="68" r="5"/>
+      <circle cx="262" cy="54" r="5"/><circle cx="189" cy="24" r="5"/>
+    </g>
+    <path stroke="#74eac7" stroke-width="3" stroke-linecap="round" d="M154 99l8 8m-8 0 8-8M185 109l8 8m-8 0 8-8M230 102l8 8m-8 0 8-8M198 87l8 8m-8 0 8-8M121 124l8 8m-8 0 8-8M273 94l8 8m-8 0 8-8M300 74l8 8m-8 0 8-8M265 119l8 8m-8 0 8-8M292 106l8 8m-8 0 8-8"/>
+  {% elif path.slug == "modelli-linguistici-dal-codice" %}
+    <g stroke="#65c6f4" opacity=".45">
+      <path d="M58 31L138 18 58 74 138 55 58 117 138 92 58 31 138 129 58 74 138 92M58 31L138 55M58 117L138 18M58 117L138 129"/>
+      <path d="M138 18L219 18 138 55 219 55 138 92 219 92 138 129 219 129 138 18 219 55 138 129 219 18 138 92 219 129 138 55 219 92 138 18"/>
+      <path d="M219 18L302 45 219 55 302 103 219 92 302 45 219 129 302 103 219 18"/>
+    </g>
+    <path d="M58 74 138 55 219 92 302 45" stroke="#ffdd74" stroke-width="2.6"/>
+    <g stroke="#66cff9" stroke-width="2" fill="#143553">
+      <circle cx="58" cy="31" r="9"/><circle cx="58" cy="117" r="9"/>
+      <circle cx="138" cy="18" r="8"/><circle cx="138" cy="92" r="8"/><circle cx="138" cy="129" r="8"/>
+      <circle cx="219" cy="18" r="8"/><circle cx="219" cy="55" r="8"/><circle cx="219" cy="129" r="8"/>
+      <circle cx="302" cy="103" r="10" stroke="#74eac7"/>
+    </g>
+    <g stroke="#ffdd74" fill="#725a1a" stroke-width="2">
+      <circle cx="58" cy="74" r="9"/><circle cx="138" cy="55" r="8"/><circle cx="219" cy="92" r="8"/><circle cx="302" cy="45" r="10" fill="#ffdd74"/>
+    </g>
+  {% elif path.slug == "primi-passi-con-lean" %}
+    <g stroke-linejoin="round" stroke-width="2" transform="translate(114 93) scale(.91) rotate(-8)">
+      <path d="M0 0h48v48H0Z" fill="#103b5b" stroke="#66cff9"/>
+      <path d="M0 0v-36h-36v36Z" fill="#114237" stroke="#74eac7"/>
+      <path d="M0 -36 36 -84 84 -48 48 0Z" fill="#4a3b19" stroke="#ffdd74"/>
+      <path d="M0 -36V0h48zM0 -7h7v7" stroke="#edf1f7"/>
+    </g>
+    <g font-family="Georgia, serif" font-style="italic" font-size="24" text-anchor="middle">
+      <text x="95" y="85" fill="#74eac7">{% tr 'a²' %}</text><text x="139" y="118" fill="#66cff9">{% tr 'b²' %}</text>
+      <text x="147" y="56" fill="#ffdd74">{% tr 'c²' %}</text>
+      <text x="266" y="83" fill="#fff"><tspan fill="#74eac7">{% tr 'a²' %}</tspan> + <tspan fill="#66cff9">{% tr 'b²' %}</tspan> = <tspan fill="#ffdd74">{% tr 'c²' %}</tspan></text>
+    </g>
+  {% else %}
+    <g stroke="#66cff9">
+      <ellipse cx="180" cy="74" rx="100" ry="28" transform="rotate(-32 180 74)"/>
+      <ellipse cx="180" cy="74" rx="100" ry="28" transform="rotate(32 180 74)" stroke="#74eac7"/>
+    </g>
+    <circle cx="180" cy="74" r="8" fill="#ffdd74"/>
+  {% endif %}
+</svg>

@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block description %}{{ entity.name }} · {{ entity.description|local|truncatewords:32 }}{% endblock %}
+{% block title %}{{ entity.name }} {% tr '· Dossier · AI News' %}{% endblock %}
+{% block og_title %}{{ entity.name }}{% endblock %}
+{% block og_description %}{{ entity.description|local|truncatewords:32 }}{% endblock %}
+{% block content %}
+<p><a href="{% url 'public:dossier_list' %}">{% tr '← Tutti i dossier' %}</a></p>
+<p class="kicker">{% tr 'Dossier ·' %} {{ entity.get_kind_display|local }}</p>
+<h1>{{ entity.name }}</h1>
+{% if entity.description %}<p class="dek reading">{{ entity.description|local }}</p>{% endif %}
+{% if entity.url %}<p><a href="{{ entity.url }}" rel="noopener">{% tr 'Sito ufficiale' %}</a></p>{% endif %}
+<div class="two-col">
+  <section aria-labelledby="tl-title">
+    <div class="section-head"><h2 id="tl-title">{% tr 'Linea del tempo' %}</h2><span class="aside">{% tr '● realizzata · ○ attesa · ■ risultato' %}</span></div>
+    {% if milestones %}
+    <ol class="timeline">
+      {% for m in milestones %}
+      <li class="{% if m.kind == 'risultato' %}result{% elif m.status == 'realizzata' %}done{% elif m.status == 'mancata' or m.status == 'smentita' or m.status == 'rinviata' %}missed{% endif %}">
+        <span class="tl-kind">{{ m.get_kind_display|local }} · {{ m.get_status_display|local }}</span><br>
+        <strong>{{ m.title|local }}</strong><br>
+        <small>{% if m.happened_on %}{% tr 'Avvenuta il' %} {{ m.happened_on|date:"j F Y"|local_date }}{% elif m.expected_date %}{% tr 'Prevista per il' %} {{ m.expected_date|date:"j F Y"|local_date }}{% if m.expected_date < today and m.status == 'attesa' %} {% tr '· scaduta, da verificare' %}{% endif %}{% endif %}{% if m.recheck_on and m.status == 'attesa' %} {% tr '· ricontrollo il' %} {{ m.recheck_on|date:"j E Y"|local_date }}{% endif %}</small>
+        {% if m.source_url %}<br><a href="{{ m.source_url }}" rel="noopener">{{ m.source_label|default:"Fonte"|local }}</a>{% endif %}
+        {% if m.story %}{% if m.story.published_revision_id %} · <a href="{{ m.story.get_absolute_url }}">{% tr 'storia' %}</a>{% endif %}{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+    {% else %}<p class="empty">{% tr 'Nessuna tappa registrata.' %}</p>{% endif %}
+  </section>
+  <section aria-labelledby="st-title">
+    <div class="section-head"><h2 id="st-title">{% tr 'Storie' %}</h2><span class="aside">{% tr 'in ordine cronologico' %}</span></div>
+    {% if stories %}<ul class="cards">{% for s in stories %}{% include "public/includes/story_card.html" %}{% endfor %}</ul>{% else %}<p class="empty">{% tr 'Nessuna storia pubblicata su questo dossier.' %}</p>{% endif %}
+  </section>
+</div>
+{% endblock %}

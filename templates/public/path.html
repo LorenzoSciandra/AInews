@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% load ainews %}
+{% block description %}{{ path.goal|local|truncatewords:32 }}{% endblock %}
+{% block title %}{{ path.title|local }} {% tr '· Impara · AI News' %}{% endblock %}
+{% block og_title %}{{ path.title|local }}{% endblock %}
+{% block og_description %}{{ path.goal|local|truncatewords:32 }}{% endblock %}
+{% block content %}
+<p><a href="{% url 'public:learn' %}">{% tr '← Impara' %}</a></p>
+<p class="kicker">{% tr 'Percorso' %}</p>
+<h1>{{ path.title|local }}</h1>
+<p class="dek reading"><strong>{% tr 'Obiettivo:' %}</strong> {{ path.goal|local }}</p>
+<p class="reading"><strong>{% tr 'Per chi:' %}</strong> {{ path.audience|local }}</p>
+{% if path.intro %}<p class="next-step">{{ path.intro|local }}</p>{% endif %}
+<ol class="path-steps section">{% for st in path.steps.all %}
+  <li><h2 class="display"><a href="{{ st.resource.url }}" rel="noopener">{{ st.resource.title|local }}</a></h2>
+  <p>{{ st.note|local }}</p>
+  <p><small>{{ st.resource.get_kind_display|local }} · {{ st.resource.language|lang_label|local }} · {{ st.resource.get_level_display|local|lower }} · {{ st.resource.get_cost_display|local|lower }} · {{ st.resource.get_access_display|local|lower }}</small></p></li>
+{% endfor %}</ol>
+{% if related %}<section class="section"><div class="section-head"><h2>{% tr 'Storie collegate' %}</h2></div><ul class="cards">{% for s in related %}{% include "public/includes/story_card.html" %}{% endfor %}</ul></section>{% endif %}
+{% endblock %}

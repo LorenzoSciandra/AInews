@@ -1,0 +1,103 @@
+{% extends "console/base.html" %}
+{% block title %}Coda di redazione · AI News{% endblock %}
+{% block content %}
+<h1>Coda di redazione</h1>
+<section class="panel" id="automazione">
+  <h2>Pubblicazione automatica · {% if automation.enabled %}attiva{% elif automation.paused %}in pausa{% else %}disattivata sul server{% endif %}</h2>
+  <p>{{ auto_sources }} fonti abilitate · {% if automation.last_run %}ultimo giro {{ automation.last_run|date:"j E H:i" }}{% if automation.enabled %} · prossimo controllo dal {{ automation.next_due|date:"j E H:i" }}{% endif %}{% else %}nessun giro completato{% endif %}</p>
+  {% if automatic_alerts %}<div class="notice"><strong>Schede da controllare</strong><ul>
+    {% for s in automatic_alerts %}<li><a href="{% url 'console:story' s.pk %}">{{ s.working_title }}</a> · {{ s.suspend_reason|default:s.queue_reason }}</li>{% endfor %}
+  </ul></div>{% elif automation.enabled %}<p>Nessun avviso aperto sulle schede automatiche.</p>{% endif %}
+  <form method="post" class="actions" action="{% url 'console:automation' %}">{% csrf_token %}
+    <label>Intervallo in ore <input name="hours" type="number" min="1" max="24" value="{{ automation.interval }}" required></label>
+    <button class="btn primary" name="mode" value="enable">{% if automation.paused %}Riprendi{% else %}Salva intervallo{% endif %}</button>
+    {% if not automation.paused %}<button class="btn" name="mode" value="pause">Metti in pausa</button>{% endif %}
+  </form>
+  <p class="help">La pausa ferma le nuove schede. La raccolta continua. Puoi sospendere una singola storia o pubblicare una rettifica dalla sua pagina.</p>
+  {% if automation.report %}<details><summary>Ultimo giro · {{ automation.report.selezionate|length }} pubblicazioni</summary>
+    <ul>{% for motivo,n in automation.report.escluse.items %}<li>{{ motivo }} · {{ n }}</li>{% endfor %}</ul>
+    {% if automation.report.dettaglio %}<details><summary>Decisioni per singola proposta</summary><ul>
+      {% for item in automation.report.dettaglio %}<li><a href="{% url 'console:story' item.id %}">Storia {{ item.id }}</a> · {{ item.motivo }}</li>{% endfor %}
+    </ul></details>{% endif %}
+  </details>{% endif %}
+  {% if automatic_stories %}<h3>Schede automatiche recenti</h3><ul>{% for s in automatic_stories %}
+    <li>{% if s.needs_attention %}<strong>Da controllare · </strong>{% endif %}{{ s.get_state_display }} · <a href="{% url 'console:story' s.pk %}">{{ s.working_title }}</a></li>{% endfor %}</ul>{% endif %}
+</section>
+<section class="panel" id="agenti">
+  <h2>Redazione automatica · {% if not agents.status.ready %}{% if agents.status.engine == "spento" %}spenta{% else %}non pronta{% endif %}{% elif not automation.enabled %}in pausa{% elif agents.level < 2 %}prepara bozze{% else %}pubblica le storie non delicate{% endif %}</h2>
+  <p>{{ agents.status.reason }}{% if agents.last_at %} · ultimo passaggio {{ agents.last_at|date:"j E H:i" }}{% endif %}</p>
+  {% if agents.waiting %}<div class="notice"><strong>Pronte per una persona</strong><ul>
+    {% for s in agents.waiting %}<li><a href="{% url 'console:edit' s.pk %}">{{ s.working_title }}</a>{% if s.agent_note %} · {{ s.agent_note }}{% endif %}</li>{% endfor %}
+  </ul></div>{% endif %}
+  {% if agents.steps %}<details><summary>Ultimo giro, passaggio per passaggio</summary><ol>
+    {% for a in agents.steps %}<li><strong>{{ a.get_agent_display }}</strong>{% if a.outcome != "ok" %} · {{ a.get_outcome_display|lower }}{% endif %} · {{ a.summary }}{% if a.story %} · <a href="{% url 'console:story' a.story_id %}">storia {{ a.story_id }}</a>{% endif %} · {{ a.seconds|floatformat:0 }} s</li>{% endfor %}
+  </ol></details>{% endif %}
+  <p class="help">La pausa qui sopra ferma anche gli agenti. Se modifichi una bozza, gli agenti non la toccano più.</p>
+</section>
+{% if health.alerts %}<div class="notice"><strong>Allarmi tecnici</strong><ul>{% for a in health.alerts %}<li>{{ a }}</li>{% endfor %}</ul><a href="{% url 'console:sources' %}">Fonti e salute</a></div>{% endif %}
+<ul class="stat-row">
+  <li class="stat"><b>{{ counts.candidati }}</b>candidati</li>
+  <li class="stat"><b>{{ counts.aggiornamenti }}</b>aggiornamenti da valutare</li>
+  <li class="stat"><b>{{ counts.sospese }}</b>sospese per verifica</li>
+  <li class="stat"><b>{{ counts.pubblicate }}</b>storie pubblicate</li>
+  <li class="stat"><b>{% if delay.median_h is not None %}{{ delay.median_h }} h{% else %}—{% endif %}</b>ritardo mediano di revisione (30 giorni, {{ delay.count }} storie)</li>
+  <li class="stat"><b>{{ health.ok_24h_count }}/{{ health.active_count }}</b>fonti controllate nelle 24 ore</li>
+</ul>
+<section class="panel shortlist" aria-labelledby="shortlist-title">
+  <div class="section-head"><h2 id="shortlist-title">Selezione del giorno</h2><span class="aside">{{ shortlist|length }} storie su cui lavorare oggi · <a href="{% url 'console:metrics' %}">quante ne arrivano in pagina</a></span></div>
+  {% if shortlist %}
+  <ul class="stat-row readiness-counts" aria-label="Che cosa blocca la selezione">{% for g in group_counts %}<li class="stat ready-{{ g.key }}"><b>{{ g.n }}</b>{{ g.label|lower }}</li>{% endfor %}</ul>
+  <p class="help">Una storia può stare in più gruppi insieme. «Pronta per la decisione» vuol dire che i controlli sono superati, non che è approvata: le schede automatiche seguono regole separate.</p>
+  <ol class="shortlist-list readiness-list">{% for item in shortlist %}{% with s=item.story r=item.readiness %}
+    <li class="ready-item" id="selezione-{{ s.pk }}">
+      <p class="ready-title"><a href="{% url 'console:story' s.pk %}">{{ s.working_title|truncatechars:110 }}</a>
+        {% if item.kind == "aggiornamento" %}<span class="badge update">aggiornamento</span>{% endif %}
+        {% for k in r.keys %}<span class="badge ready-{{ k }}">{% if k == "originale" %}manca l'originale{% elif k == "scrivere" %}da scrivere{% elif k == "verifica" %}verifica rafforzata{% else %}pronta per la decisione{% endif %}</span>{% endfor %}</p>
+      <dl class="ready-facts">
+        <dt>Originale</dt><dd>{% if r.original.ok %}{% if r.original.url %}<a href="{{ r.original.url }}" rel="noopener">{{ r.original.label }}</a>{% else %}{{ r.original.label }}{% endif %}{% else %}<strong>{{ r.original.label }}</strong>{% endif %}</dd>
+        <dt>Età</dt><dd>{% if r.fact_age_h is not None %}fonte di {{ r.fact_age_h }} h fa{% else %}data della fonte ignota{% endif %}{% if r.seen_age_h is not None %} · rilevata {{ r.seen_age_h }} h fa{% endif %} · in coda da {{ r.queue_age_h }} h</dd>
+        <dt>Perché è qui</dt><dd>punteggio {{ s.score_total }}{% if s.score_auto %} (preliminare){% endif %} · {{ item.reason|truncatechars:220 }}</dd>
+      </dl>
+      {% for g in r.groups %}<div class="ready-group ready-{{ g.key }}"><p><strong>{{ g.label }}</strong></p><ul>{% for x in g.items %}<li>{% if x.fields %}Campi vuoti: {% for f in x.fields %}<a href="{{ f.href }}">{{ f.text }}</a>{% if not forloop.last %}, {% endif %}{% endfor %}{% else %}<a href="{{ x.href }}">{{ x.text|truncatechars:240 }}</a>{% endif %}</li>{% endfor %}</ul></div>{% endfor %}
+      <p class="actions">{% if r.draft %}<a class="btn small" href="{% url 'console:edit' s.pk %}">Apri la bozza r{{ r.draft.number }}</a>{% else %}<form method="post" action="{% url 'console:action' s.pk 'bozza' %}">{% csrf_token %}<button class="btn small" type="submit">Prepara la bozza</button></form>{% endif %}
+        <a class="btn small" href="{% url 'console:story' s.pk %}#prep-title">Dossier di preparazione</a></p>
+    </li>
+  {% endwith %}{% endfor %}</ol>
+  {% else %}<p>Nessuna candidata in attesa: la giornata è libera.</p>{% endif %}
+  <p class="help">Al massimo due storie per gruppo di origine e tre per tema, come in Oggi. Le altre restano nella coda qui sotto.</p>
+  <details class="help"><summary>Collegamento agli originali scientifici: prerequisiti di rete</summary><ul>{% for p in prerequisites %}<li><strong>{{ p.label }}</strong>: {{ p.detail }}</li>{% endfor %}</ul></details>
+</section>
+<section class="panel" aria-labelledby="edition-title">
+  <h2 id="edition-title">Edizione di oggi</h2>
+  {% if edition_closed %}<p>Chiusa da {{ edition_closed.closed_by }} alle {{ edition_closed.closed_at|date:"H:i" }}. In «Oggi» i lettori vedono «edizione chiusa».</p>
+  <form method="post" action="{% url 'console:edition' %}">{% csrf_token %}<button class="btn small" name="azione" value="riapri" type="submit">Riapri</button></form>
+  {% else %}<p class="help">Finché è aperta, se non c'è nulla di nuovo «Oggi» dice ai lettori che la revisione è ancora in corso, senza titoli né dettagli. Chiudila quando hai deciso la giornata, anche con zero pubblicazioni.</p>
+  <form method="post" action="{% url 'console:edition' %}">{% csrf_token %}<button class="btn small" name="azione" value="chiudi" type="submit">Chiudi l'edizione di oggi</button></form>{% endif %}
+</section>
+{% if alerts %}<div class="notice info"><strong>Alto impatto in attesa:</strong> {% for s in alerts|slice:":5" %}<a href="{% url 'console:story' s.pk %}">{{ s.working_title|truncatechars:70 }}</a> ({{ s.score_total }}){% if not forloop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+
+<form method="get" class="search-bar" aria-label="Filtri della coda">
+  {{ form.q }} {{ form.stato }} {{ form.banda }} {{ form.tema }} {{ form.fonte }}
+  <label>{{ form.rinviate }} rinviate</label>
+  <button class="btn" type="submit">Filtra</button>
+</form>
+<div class="table-wrap">
+<table class="queue-table">
+  <thead><tr><th scope="col">Storia</th><th scope="col">Punteggio</th><th scope="col">Proposta</th><th scope="col">Stato</th><th scope="col">In attesa</th><th scope="col">Segnali</th></tr></thead>
+  <tbody>
+  {% for s in stories %}
+    <tr>
+      <td class="title"><a href="{% url 'console:story' s.pk %}">{{ s.working_title|truncatechars:110 }}</a><br><small>{% if s.first_doc %}{{ s.first_doc.document.source.name }}{% endif %} · {% for t in s.topics.all %}{{ t.name }}{% if not forloop.last %}, {% endif %}{% endfor %}{% if s.collection != "attualita" %} · <span class="badge synthetic">{{ s.get_collection_display }}</span>{% endif %}</small></td>
+      <td class="num"><strong>{{ s.score_total }}</strong><br><small>N{{ s.novelty }} S{{ s.solidity }} I{{ s.impact }} U{{ s.utility }}{% if s.score_auto %} · auto{% endif %}{% if s.resonance %} · R{{ s.resonance }}{% endif %}</small></td>
+      <td>{% with b=s.band %}{% if b == "evidenza" %}In evidenza{% elif b == "tematico" %}Tematico{% elif b == "verifica" %}<strong>Da verificare</strong>{% else %}Candidato{% endif %}{% endwith %}</td>
+      <td>{{ s.get_state_display }}{% if s.needs_attention %}<br><span class="badge update">aggiornamento</span>{% endif %}{% if s.snoozed_until %}<br><small>rinviata al {{ s.snoozed_until|date:"j E"|lower }}</small>{% endif %}</td>
+      <td class="num">{{ s.wait_h }} h</td>
+      <td>{% if s.open_signals %}{{ s.open_signals }} da valutare{% endif %}{% if s.open_suggestions %}<br>{{ s.open_suggestions }} possibile stesso evento{% endif %}</td>
+    </tr>
+  {% empty %}
+    <tr><td colspan="6">La coda è vuota.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endblock %}

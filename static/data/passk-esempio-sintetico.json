@@ -1,0 +1,11 @@
+{
+  "versione": 1,
+  "sintetico": true,
+  "titolo": "Esempio sintetico: due modelli, due protocolli diversi",
+  "condizioni": [
+    {"modello": "Modello A", "corrette": 72, "domande": 100, "tentativi": 1, "metrica": "pass@1", "regola": "Conta la sola risposta data"},
+    {"modello": "Modello B", "corrette": 81, "domande": 100, "tentativi": 5, "metrica": "pass@5", "regola": "Successo se almeno una delle cinque risposte è corretta"}
+  ],
+  "dato_mancante": "Il punteggio pass@1 del modello B (o pass@5 del modello A): senza, il confronto non è alla pari.",
+  "fonti": [{"titolo": "Dati inventati per i test dell'interfaccia", "editore": "Redazione AI News", "data": "2026-12-26", "url": "", "usata_per": "tutto"}]
+}

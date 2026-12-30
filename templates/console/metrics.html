@@ -1,0 +1,57 @@
+{% extends "console/base.html" %}
+{% block title %}Misure della redazione · AI News{% endblock %}
+{% block content %}
+<h1>Misure della redazione</h1>
+<p>Ultimi {{ m.days }} giorni · <a href="?giorni=7">7 giorni</a> · <a href="?giorni=30">30 giorni</a> · <a href="?giorni=90">90 giorni</a></p>
+
+<section class="section" aria-labelledby="res-title">
+  <div class="section-head"><h2 id="res-title">Coda delle misure di risonanza</h2></div>
+  {% if giro %}
+  <ul class="stat-row">
+    <li class="stat"><b>{{ giro.storie }}</b>storie recenti ricalcolate nell'ultimo giro</li>
+    <li class="stat"><b>{{ giro.misurate }}</b>misurate in rete nell'ultimo giro</li>
+    <li class="stat"><b>{{ giro.in_coda }}</b>in attesa di misura (prima le mai misurate, poi le più vecchie)</li>
+    <li class="stat"><b>{{ giro.errori }}</b>storie non aggiornate per un errore</li>
+  </ul>
+  <p class="help">Ultimo giro: {{ giro.quando|date:"j E H:i" }} · {{ giro.richieste }} richieste esterne.</p>
+  {% else %}<p class="help">Nessun giro registrato dall'ultimo avvio.</p>{% endif %}
+</section>
+
+<section class="section" aria-labelledby="time-title">
+  <div class="section-head"><h2 id="time-title">Tempo</h2></div>
+  <ul class="stat-row">
+    <li class="stat"><b>{{ m.first_count }}</b>prime pubblicazioni di attualità</li>
+    <li class="stat"><b>{% if m.detect_median_h is not None %}{{ m.detect_median_h }} h{% else %}—{% endif %}</b>dal rilevamento all'approvazione (mediana)</li>
+    <li class="stat"><b>{% if m.detect_p90_h is not None %}{{ m.detect_p90_h }} h{% else %}—{% endif %}</b>dal rilevamento all'approvazione (9 storie su 10 entro)</li>
+    <li class="stat"><b>{% if m.minutes_median is not None %}{{ m.minutes_median }} min{% else %}—{% endif %}</b>di scrittura per storia (mediana, {{ m.minutes_measured }} misurate)</li>
+  </ul>
+  <p class="help">I minuti di scrittura sommano, per ogni salvataggio della bozza, il tempo dall'apertura del modulo (al massimo 45 minuti per salvataggio). Si misurano dalle bozze salvate dopo l'introduzione di questa pagina.</p>
+</section>
+
+<section class="section" aria-labelledby="quality-title">
+  <div class="section-head"><h2 id="quality-title">Qualità</h2></div>
+  <ul class="stat-row">
+    <li class="stat"><b>{{ m.merges }}</b>fusioni di doppioni</li>
+    <li class="stat"><b>{{ m.undone }}</b>fusioni annullate{% if m.wrong_merge_rate is not None %} ({{ m.wrong_merge_rate }}%){% endif %}</li>
+    <li class="stat"><b>{{ m.splits }}</b>documenti separati a mano</li>
+    <li class="stat"><b>{{ m.suggestions_open }}</b>possibili doppioni da decidere</li>
+    <li class="stat"><b>{{ m.corrections }}</b>rettifiche su {{ m.published }} pubblicazioni{% if m.correction_rate is not None %} ({{ m.correction_rate }}%){% endif %}</li>
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="selection-title">
+  <div class="section-head"><h2 id="selection-title">Selezione</h2><a class="aside" href="{% url 'console:selection' %}">Campione da giudicare</a></div>
+  <ul class="stat-row">
+    <li class="stat"><b>{{ m.shortlist_total }}</b>storie proposte nella selezione del giorno ({{ m.shortlist_days }} giorni)</li>
+    <li class="stat"><b>{{ m.shortlist_published }}</b>poi pubblicate</li>
+    <li class="stat"><b>{{ m.shortlist_discarded }}</b>poi scartate</li>
+    <li class="stat"><b>{{ m.deferred }}</b>rinvii per capacità nelle raccolte</li>
+    <li class="stat"><b>{{ m.recovered }}</b>rinviati recuperati quando si è liberato posto</li>
+  </ul>
+  <div class="table-wrap"><table><caption>Documenti rilevati nel periodo, per esito della selezione automatica</caption>
+    <thead><tr><th scope="col">Candidati</th><th scope="col">Rinviati</th><th scope="col">Esclusi</th><th scope="col">Archivio</th><th scope="col">Solo raccolti</th></tr></thead>
+    <tbody><tr><td class="num">{{ m.triage.candidato }}</td><td class="num">{{ m.triage.rinviato }}</td><td class="num">{{ m.triage.escluso }}</td><td class="num">{{ m.triage.archivio }}</td><td class="num">{{ m.triage.raccolto }}</td></tr></tbody>
+  </table></div>
+  {% for r in audit.rows %}<p><strong>{{ r.label }}:</strong> {{ r.advice }}</p>{% endfor %}
+</section>
+{% endblock %}

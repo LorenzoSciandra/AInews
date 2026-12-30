@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}{% tr 'Dossier · AI News' %}{% endblock %}
+{% block og_title %}{% tr 'Dossier · AI News' %}{% endblock %}
+{% block description %}{% tr 'Che cosa era stato promesso, che cosa è successo e che cosa manca: i dossier di AI News seguono nel tempo modelli, progetti, problemi matematici e norme sull\'IA.' %}{% endblock %}
+{% block og_description %}{% tr 'Che cosa era stato promesso, che cosa è successo e che cosa manca: i dossier di AI News seguono nel tempo modelli, progetti, problemi matematici e norme sull\'IA.' %}{% endblock %}
+{% block content %}
+<h1>{% tr 'Dossier' %}</h1>
+<p class="dek reading">{% tr 'Un dossier segue nel tempo un modello, un progetto, un problema matematico o una politica: distingue le promesse e le scadenze previste dai risultati.' %}</p>
+{% if questions %}
+<section class="section" aria-labelledby="questions-title">
+  <div class="section-head"><h2 id="questions-title">{% tr 'Le grandi domande' %}</h2><span class="aside">{% tr 'la migliore risposta di oggi, con le prove e i dubbi' %}</span></div>
+  <ul class="cards">{% for q in questions %}<li class="card"><h3><a href="{{ q.get_absolute_url }}">{{ q.question|local }}</a></h3><p>{{ q.published_version.answer|local|truncatewords:30 }}</p><div class="meta"><span>{% tr 'Ultima verifica' %} {{ q.published_version.verified_on|date:"j E Y"|local_date }}</span></div></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% if entities %}
+<ul class="cards">{% for e in entities %}<li class="card"><h3><a href="{% url 'public:dossier' e.slug %}">{{ e.name }}</a></h3><p>{{ e.description|local|truncatewords:30 }}</p><div class="meta"><span>{{ e.get_kind_display|local }}</span><span>{{ e.n }} {% tr 'storie' %}</span></div></li>{% endfor %}</ul>
+{% else %}<p class="empty">{% tr 'Nessun dossier ancora: si formano quando le storie pubblicate vengono collegate a un\'entità.' %}</p>{% endif %}
+{% endblock %}

@@ -1,0 +1,8 @@
+{% load ainews %}{% with r=s.published_revision ex=s.published_revision.explainer|explainer %}
+<li class="front-card{% if ex %} with-figure{% endif %}" data-story-card data-topics="{{ s|topic_slugs }}" data-entities="{{ s|entity_slugs }}" data-band="{{ r.importance }}">
+  {% if ex %}{% include "public/includes/mini_figure.html" with ex=ex only %}{% endif %}
+  <p class="front-key">{% with t=s|main_topic %}{% if t %}{{ t.name|local }}{% endif %}{% endwith %}{% include "public/includes/still.html" with s=s only %}</p>
+  <h3><a href="{{ s.get_absolute_url }}{% if level %}?livello={{ level }}{% endif %}" data-story-link>{% if r.reader_question %}{{ r.reader_question|local }}{% else %}{{ r.title|local }}{% endif %}</a></h3>
+  <p class="front-answer">{% if r.short_answer %}{{ r.short_answer|local }}{% elif r.dek %}{{ r.dek|local }}{% else %}{{ r.what_changed|local|first_sentence }}{% endif %}</p>
+  <p class="front-source">{% with d=s.primary_document %}{% if d %}{{ d.source.publisher }} · {% endif %}{% endwith %}{{ s.get_evidence_status_display|local }}{% if r.automatic %} · {% tr 'Scheda automatica' %}{% endif %}</p>
+</li>{% endwith %}

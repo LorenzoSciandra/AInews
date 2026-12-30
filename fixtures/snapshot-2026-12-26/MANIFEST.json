@@ -1,0 +1,55 @@
+{
+  "descrizione": "Istantanea reale di feed pubblici, scaricata il 26 dicembre 2026 tra le 12:05 e le 12:12 (Europe/Rome) con il client AINewsBot/0.1. Serve alla modalità offline ripetibile. I file XML sono sottoinsiemi dei primi N elementi del feed originale; il contenuto degli elementi non è stato modificato.",
+  "scaricato_il": "2026-12-26T11:10:00Z",
+  "file": {
+    "arxiv-rss.xml": {
+      "fonte": "arxiv-rss",
+      "url": "https://rss.arxiv.org/rss/cs.AI+cs.LG+cs.CL+cs.LO",
+      "nota": "Valido ma con zero elementi: il 26 dicembre arXiv non ha annunci.",
+      "licenza": "Metadati arXiv CC0 1.0"
+    },
+    "arxiv-ricerca-lean.atom": {
+      "fonte": "arxiv-ricerca-lean",
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22Lean%204%22+OR+all:%22theorem%20proving%22+OR+all:%22formal%20proof%22&sortBy=submittedDate&sortOrder=descending&max_results=12",
+      "elementi": 12,
+      "licenza": "Metadati arXiv CC0 1.0"
+    },
+    "lean4-releases.json": {
+      "fonte": "github-lean4",
+      "url": "https://api.github.com/repos/leanprover/lean4/releases?per_page=5",
+      "elementi": 5,
+      "licenza": "Repository leanprover/lean4 con licenza Apache-2.0; metadati delle release dall'API pubblica di GitHub"
+    },
+    "deepmind.xml": {
+      "fonte": "deepmind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "elementi": 8,
+      "nota": "Il server lo invia compresso con gzip",
+      "licenza": "Nessuna licenza aperta: si conservano solo metadati, titolo e link per la prova locale"
+    },
+    "huggingface.xml": {
+      "fonte": "huggingface-blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "elementi": 8,
+      "licenza": "Licenza indicata da ciascun contenuto; dal feed si conservano solo metadati, titolo e link"
+    },
+    "agid.xml": {
+      "fonte": "agid",
+      "url": "https://www.agid.gov.it/it/rss.xml",
+      "elementi": 10,
+      "licenza": "CC BY 4.0 (note legali AgID)"
+    },
+    "istat.xml": {
+      "fonte": "istat",
+      "url": "https://www.istat.it/feed/",
+      "elementi": 10,
+      "licenza": "CC BY 4.0 (note legali Istat)"
+    },
+    "theconversation-ai.atom": {
+      "fonte": "theconversation-ai",
+      "url": "https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom",
+      "elementi": 10,
+      "licenza": "CC BY-ND 4.0 per articolo"
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "metodo": {
+    "fonte": "jmlr",
+    "stato": "archivio",
+    "motivo_contiene": "prima escluso dal filtro",
+    "popolazione": 131,
+    "campione": 20,
+    "seme": 20261226,
+    "estrazione": "random.Random(seme).sample(ID ordinati, n), poi ordinati per ID",
+    "comando": "manage.py campione_documenti --fonte jmlr --stato archivio --motivo 'prima escluso dal filtro' -n 20 --seme 20261226 --nome campione-jmlr-20261226"
+  },
+  "giudizi": {
+    "pertinenza_ml": "Il lavoro riguarda machine learning o IA? (sì / no / incerto), con motivo",
+    "importanza": "Merita l'attenzione di un lettore di AI News? Giudizio separato, del curatore",
+    "chi_ha_giudicato_la_pertinenza": "sviluppatore (assistente AI) dal solo titolo, il 26/12/2026: da confermare"
+  },
+  "documenti": [
+    {
+      "id": 538,
+      "titolo": "On a synergistic learning phenomenon in nonparametric domain adaptation",
+      "indirizzo": "http://jmlr.org/papers/v27/25-2678.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "adattamento di dominio, apprendimento statistico",
+      "importanza": ""
+    },
+    {
+      "id": 552,
+      "titolo": "Randomized Local Coordination for Decentralized Optimization",
+      "indirizzo": "http://jmlr.org/papers/v27/25-2286.html",
+      "pertinenza_ml": "incerto",
+      "motivo_pertinenza": "ottimizzazione decentralizzata: metodo usato nel ML distribuito, non un lavoro di ML in senso stretto",
+      "importanza": ""
+    },
+    {
+      "id": 566,
+      "titolo": "Tensor Topic Modeling Via HOSVD",
+      "indirizzo": "http://jmlr.org/papers/v27/25-0207.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "topic modeling",
+      "importanza": ""
+    },
+    {
+      "id": 573,
+      "titolo": "A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration",
+      "indirizzo": "http://jmlr.org/papers/v27/26-0243.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "SGD decentralizzato per l'addestramento",
+      "importanza": ""
+    },
+    {
+      "id": 586,
+      "titolo": "Semidefinite programming relaxations and debiasing for MAXCUT-based clustering",
+      "indirizzo": "http://jmlr.org/papers/v27/25-1670.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "clustering",
+      "importanza": ""
+    },
+    {
+      "id": 588,
+      "titolo": "CLASSIX: A High-Performance Library for Explainable~Clustering",
+      "indirizzo": "http://jmlr.org/papers/v27/26-1057.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "libreria di clustering spiegabile",
+      "importanza": ""
+    },
+    {
+      "id": 591,
+      "titolo": "Anderson Mixing in Bures–Wasserstein Space of Gaussian Measures",
+      "indirizzo": "http://jmlr.org/papers/v27/26-0075.html",
+      "pertinenza_ml": "incerto",
+      "motivo_pertinenza": "ottimizzazione nello spazio di Bures-Wasserstein: strumento matematico",
+      "importanza": ""
+    },
+    {
+      "id": 630,
+      "titolo": "Symmetric Rank-k Methods",
+      "indirizzo": "http://jmlr.org/papers/v27/26-0038.html",
+      "pertinenza_ml": "incerto",
+      "motivo_pertinenza": "metodi quasi-Newton: ottimizzazione numerica",
+      "importanza": ""
+    },
+    {
+      "id": 641,
+      "titolo": "scikit-activeml: A Comprehensive and User-Friendly Active Learning Library",
+      "indirizzo": "http://jmlr.org/papers/v27/25-1999.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "libreria di active learning",
+      "importanza": ""
+    },
+    {
+      "id": 650,
+      "titolo": "Clustering and Pruning in Causal Data Fusion",
+      "indirizzo": "http://jmlr.org/papers/v27/25-1140.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "inferenza causale con dati multipli e clustering",
+      "importanza": ""
+    },
+    {
+      "id": 662,
+      "titolo": "Optimal Convergence Rates for Neural Operators",
+      "indirizzo": "http://jmlr.org/papers/v27/25-0507.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "operatori neurali",
+      "importanza": ""
+    },
+    {
+      "id": 712,
+      "titolo": "The Within-Orbit Adaptive Leapfrog No-U-Turn Sampler",
+      "indirizzo": "http://jmlr.org/papers/v27/25-1452.html",
+      "pertinenza_ml": "incerto",
+      "motivo_pertinenza": "campionamento MCMC: statistica bayesiana computazionale",
+      "importanza": ""
+    },
+    {
+      "id": 747,
+      "titolo": "Multi-relational Network Autoregression Model with Latent Group Structures",
+      "indirizzo": "http://jmlr.org/papers/v27/24-1191.html",
+      "pertinenza_ml": "incerto",
+      "motivo_pertinenza": "modello autoregressivo su reti: statistica",
+      "importanza": ""
+    },
+    {
+      "id": 760,
+      "titolo": "Bayes-Optimal Fair Classification with Linear Disparity Constraints via Pre-, In-, and Post-processing",
+      "indirizzo": "http://jmlr.org/papers/v27/24-0188.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "classificazione equa",
+      "importanza": ""
+    },
+    {
+      "id": 764,
+      "titolo": "Global Fr{\\'{e}}chet Manifold Learning for Random Objects, With Application to Low-Dimensional Wasserstein Representations of Distributional Data",
+      "indirizzo": "http://jmlr.org/papers/v27/23-1392.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "manifold learning",
+      "importanza": ""
+    },
+    {
+      "id": 767,
+      "titolo": "Nonparametric generative modeling for time series via Schr{\\\"{o}}dinger bridge",
+      "indirizzo": "http://jmlr.org/papers/v27/23-1162.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "modelli generativi per serie storiche",
+      "importanza": ""
+    },
+    {
+      "id": 779,
+      "titolo": "Boosted Control Functions: Distribution Generalization and Invariance in Confounded Models",
+      "indirizzo": "http://jmlr.org/papers/v27/24-2207.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "generalizzazione fuori distribuzione",
+      "importanza": ""
+    },
+    {
+      "id": 783,
+      "titolo": "Convergence and complexity of block majorization-minimization for constrained block-Riemannian optimization",
+      "indirizzo": "http://jmlr.org/papers/v27/24-0020.html",
+      "pertinenza_ml": "incerto",
+      "motivo_pertinenza": "ottimizzazione su varietà riemanniane: strumento matematico",
+      "importanza": ""
+    },
+    {
+      "id": 795,
+      "titolo": "Exploring Novel Uncertainty Quantification through Forward Intensity Function Modeling",
+      "indirizzo": "http://jmlr.org/papers/v27/23-1465.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "quantificazione dell'incertezza",
+      "importanza": ""
+    },
+    {
+      "id": 806,
+      "titolo": "An Anytime Algorithm for Good Arm Identification",
+      "indirizzo": "http://jmlr.org/papers/v27/24-0680.html",
+      "pertinenza_ml": "sì",
+      "motivo_pertinenza": "bandit: identificazione del braccio migliore",
+      "importanza": ""
+    }
+  ],
+  "riepilogo_pertinenza": {
+    "sì": 14,
+    "incerto": 6,
+    "no": 0
+  }
+}

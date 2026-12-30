@@ -1,0 +1,240 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Mc8yVHhuyWrhWizSeiBgaCcZrUA</id>
+  <title>arXiv Query: search_query=all:"Lean 4" OR all:"theorem proving" OR all:"formal proof"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-26T11:10:59Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Lean+4%22+OR+(all:%22theorem+proving%22+OR+all:%22formal+proof%22)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>3584</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.41408v1</id>
+    <title>Finite Groups have no Nontrivial Periodic Automorphism Towers</title>
+    <updated>2026-12-24T18:43:56Z</updated>
+    <link href="https://arxiv.org/abs/2612.41408v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41408v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that, up to isomorphism, the automorphism tower $\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\ge 1$, then already $\mathrm{Aut}(G)\cong G$. The core of the proof is a pair of inequalities for finite $p$-groups that may be of separate interest. First, the elementary abelian rank never drops: $a(P)\le a(\mathrm{Aut}\,P)$ for every finite nonabelian $p$-group $P$. Second, when $\mathrm{Aut}\,P$ is a $p$-group and the rank does not grow, a natural measure of how far $P$ is from having a normal elementary abelian subgroup of largest order strictly decreases, unless it is already zero. In a periodic tower both quantities are constant, and what remains is a short analysis of $p$-groups with a normal elementary abelian subgroup of largest order. The argument was found by a system of AI agents, which also produced a complete formal proof of the theorem in Lean; an appendix describes how.</summary>
+    <category term="math.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T18:43:56Z</published>
+    <arxiv:comment>16 pages; formal proof in Lean 4 linked in the appendix</arxiv:comment>
+    <arxiv:primary_category term="math.GR"/>
+    <author>
+      <name>Hazel Mak</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.41395v1</id>
+    <title>Kleshchev--Martin conjecture for cyclotomic KLR algebras of affine type A</title>
+    <updated>2026-12-24T18:35:03Z</updated>
+    <link href="https://arxiv.org/abs/2612.41395v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41395v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove that irreducible modules over cyclotomic KLR algebras of type $A^{(1)}_{e-1}$ associated to a dominant weight $Λ$ have no self-extensions over any field provided that $e \geq 3$ and $Λ$ is a sum of distinct fundamental weights. Our argument interprets a recent AI-assisted proof of the Kleshchev--Martin conjecture by Boehmler and Marczinzik in terms of bubble generating functions in the Kac--Moody 2-category. The Kleshchev--Martin conjecture for symmetric groups in odd characteristic and its analogue for Iwahori--Hecke algebras of type A in quantum characteristic at least 3 follow from our result via the Brundan--Kleshchev isomorphism.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T18:35:03Z</published>
+    <arxiv:comment>16 pages; main proof strategy extends arguments from https://hexagonmath.org/2612.01684v1 in the KLR setting, Lean 4 formalization available</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Jonathan Brundan</name>
+    </author>
+    <author>
+      <name>Alistair Savage</name>
+    </author>
+    <author>
+      <name>Ben Webster</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.41381v1</id>
+    <title>A Linear Upper Bound in Paz's Length Conjecture</title>
+    <updated>2026-12-24T18:29:45Z</updated>
+    <link href="https://arxiv.org/abs/2612.41381v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41381v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $S$ generate the full matrix algebra $M_n(F)$ over an arbitrary field. Its length $\ell(S)$ is the least $k$ such that products of at most $k$ elements of $S$, including the empty product, span $M_n(F)$. We prove that $\ell(S)\le (3/\sqrt{2})n-2$. We also prove the sharp bound $\ell(S)\le 2n-2$ for $n\le 33$ and for odd $n\le 43$.
+  The linear coefficient comes from comparing two estimates for the growth of the word spaces. A repeated minimum for right multiplication induces a cyclic action of the generators on a quotient. Counting extensions of normal words in its simple factors gives a lower bound for growth over an entire interval. Two constructions of generating pairs then convert the asymptotic bound into finite estimates involving the maximal degree of a minimal polynomial in the first word space.
+  The three upper bounds have been verified in Lean 4.</summary>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T18:29:45Z</published>
+    <arxiv:primary_category term="math.RA"/>
+    <author>
+      <name>Igor Vorotnikov</name>
+    </author>
+    <author>
+      <name>Nikita Glebskii</name>
+    </author>
+    <author>
+      <name>Alina Shipova</name>
+    </author>
+    <author>
+      <name>Igor Afanasev</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.41315v1</id>
+    <title>Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles</title>
+    <updated>2026-12-24T17:42:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.41315v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41315v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study convex minimization over a compact convex set $C$ using an exact linear minimization oracle (LMO) and a first-order oracle. We present two approaches that certify an $\varepsilon$-optimal feasible point with $O(\log(1/\varepsilon))$ calls to each oracle for fixed dimension, diameter bound and subgradient bound. Both cover nonsmooth objectives and sets with empty interior. Our joint ellipsoid approach uses subgradients of a convex Lipschitz extension of the objective on an enclosing ball. Our main result, Primal-Directional Localization, requires only objective values and bounded subgradients on $C$. It reuses past LMO answers across centers to construct feasible queries and search for separating directions.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T17:42:05Z</published>
+    <arxiv:comment>24 pages, 1 table, 1 algorithm. Lean 4 proofs of the oracle bounds are available at https://lemmata.iol.berlin/abs/2612.00044</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Jannis Halbey</name>
+    </author>
+    <author>
+      <name>Karl Welzel</name>
+    </author>
+    <author>
+      <name>Sebastian Pokutta</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.41268v1</id>
+    <title>Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs</title>
+    <updated>2026-12-24T17:07:58Z</updated>
+    <link href="https://arxiv.org/abs/2612.41268v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41268v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Joint-embedding models such as LeJEPA train an encoder to map data to a standard Gaussian while giving augmented views the same embedding. If an invertible encoder met the Gaussian goal exactly, the volume change measured by its Jacobian would track data density. JEPA-SCORE exploits this link, using the Jacobian log-volume as a zero-shot density score, e.g. for out-of-distribution (OOD) detection. We show the score can rank inputs backwards even when embeddings look healthy. On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (at most 0.31), and support accurate linear probes (74.5-86.1% on the head, 80.0-89.3% on the backbone), yet OOD AUROC falls as low as 0.02 against chance 0.5. Pretrained LeJEPA, I-JEPA, DINO, and DINOv2 Vision Transformers likewise score patch-shuffled and semantically close OOD images above in-distribution ones, though most still rank unrelated textures and species correctly. We trace the inversion to view invariance: matching a Gaussian stretches regions where data are dense, while invariance flattens those same regions. In one dimension we prove LeJEPA's regularizer (SIGReg) caps the encoder's slope at a constant times 1/p(x), so the densest regions get the tightest cap; a KL objective contains a barrier that prevents this. For encoders that reduce dimension, invariance to crops and color changes can shrink the Jacobian around the training data without disturbing the Gaussian fit. We also prove rescaled random-projection sketches of the log-volume are biased upward on anisotropic spectra; the core bounds are checked in Lean 4. Rank, covariance, and probe accuracy do not certify a Jacobian-based OOD score, so its ranking should be tested directly before use.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T17:07:58Z</published>
+    <arxiv:comment>Code, Lean 4 proofs, and result ledgers: https://github.com/cango91/beyond-full-rank (archive DOI: 10.5281/zenodo.25578374)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Recep Kerem Çelik</name>
+    </author>
+    <author>
+      <name>Can Göloğlu</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.41165v1</id>
+    <title>Exact Bit-Level Trace-Repair Bandwidth on a Baer Subline, with Applications to Maximally Recoverable Grid Codes</title>
+    <updated>2026-12-24T15:54:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.41165v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41165v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Trace repair allows each helper node in a scalar linear code to transmit fewer bits than its stored symbol holds. We ask whether bit-level ($\mathbb{F}_2$-linear) repair can strictly beat subfield-level ($\mathbb{F}_q$-linear) repair, and settle this exactly for an infinite MDS family. Let $q = 2^s$ ($s \ge 3$) and consider the $[q+2, q-1]$ non-GRS MDS code over $\mathbb{F}_{q^2}$ whose parity-check columns form a Baer $\mathbb{F}_q$-subline on a conic plus one off-conic point. Every $\mathbb{F}_2$-linear scheme repairing the off-conic node from the $q+1$ subline helpers downloads at least $P_1^*(s) = (2s-1)2^{s-1} + s$ bits, attained by an explicit trace-adjoint map; optimal $\mathbb{F}_q$-linear repair needs $s \cdot 2^s$ bits, so bits save exactly $2^{s-1} - s$ bits.
+  Excluding two helpers leaves a $1$-bit Grassmann counting slack on the remaining $q-1$ helpers, which we close analytically for all $s \ge 3$ to $B_{\mathrm{unt}}^*(s) = (2s-1)2^{s-1} - s$ via a rigidity lemma placing near-extremal kernels in one regulus of the hyperbolic quadric $Q^+(3,q)$; by contrast, $B_{\mathrm{unt}}^*(s) - 1$ remains feasible for a bivariate mixed-alphabet Delsarte LP (verified for $s \in \{3,4,5,6\}$). Applying this to $3$-site maximally recoverable (MR) grid codes $T_{3\times(2^s+1)}(1,1,2)/\mathbb{F}_{2^{2s}}$ (MR for subfield multipliers iff $s \ge 2$ is even) gives the exact per-shard $4$-cycle optimum $(2s-1)2^{s-1} + 3s$ bits, versus $6s$ bits under rack-aware site aggregation. We also prove closed-form anchor lower bounds for shortened Reed--Solomon codes ($35, 42, 56$ bits on $\mathrm{RS}(14,10),(16,12),(20,16)/\mathbb{F}_{256}$; $147, 315$ bits on $(32,28),(64,60)/\mathbb{F}_{65536}$) and Baer-subline bounds ($84$ to $110$ bits) for $T_{3\times 12}(0,1,2)/\mathbb{F}_{256}$ MR-LRCs.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T15:54:54Z</published>
+    <arxiv:comment>28 pages, 3 figures; ancillary files include Python verification scripts, witnesses, and a Lean 4 check</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>James Kurz</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.41131v1</id>
+    <title>How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations</title>
+    <updated>2026-12-24T15:32:32Z</updated>
+    <link href="https://arxiv.org/abs/2612.41131v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41131v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish conditions under which a causal transformer, trained to predict the next token, reproduces in its computations the hierarchy of semantic operations of a language. The same semantic unit may enter into various patterns of higher order; in the network, this relation corresponds to the reuse of an intermediate result.
+  This correspondence is described by two homomorphisms: the first relates the construction of linguistic expressions to the formation of semantic units, and the second relates semantic units to invariants of the transformer's internal representations. Matching the algebra of semantic ensembles of the language with the algebra of actions of functional ensembles of the network identifies which internal structures carry meaning and how the network uses them in subsequent operations.
+  We establish conditions under which such training helps to decrease the homomorphism defect. They relate the cost advantage of reusing semantic units to the sensitivity of internal operations to weight changes and to the direction of the training signal. We also show that the cost advantage alone is not sufficient for this.
+  For full gradient descent on the expected risk, we bound the total homomorphism defect over training on a finite trial catalog with positive weights, in which the defect at each step is weighted by the saving at that step. Hence, for every sequence of operations of positive weight, the homomorphism defect tends to zero if the saving on it stably exceeds a positive quantity.
+  Under full coverage of the operations and preservation in the limit of semantic distinctions, admissibility of operations, shared roles, and actual transfer of values, the approximate correspondence becomes asymptotically exact. We call such a homomorphism accommodative, since it arises during the accommodation of the transformer, the restructuring of its internal mechanisms by training.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T15:32:32Z</published>
+    <arxiv:comment>609 pages. Lean 4 formalization: https://github.com/kutomanovhennadii/transformer-semantic-structure</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Hennadii Kutomanov</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.41028v1</id>
+    <title>An Unconditional All-$N$ Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Window-and-Table Barriers</title>
+    <updated>2026-12-24T14:11:57Z</updated>
+    <link href="https://arxiv.org/abs/2612.41028v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41028v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $h(N)$ be the maximum size of a Sidon subset of $\{1,\dots,N\}$ (Erdős #30; Green #31; Tao 5a, $C_{5a}:=\limsup_{N\to\infty}(h(N)-\sqrt{N})/N^{1/4}$). Carter, O'Bryant, and Tao (arXiv:2610.36207v2) proved $C_{5a} \le \frac{2\sqrt{2}}{3}$ via window-and-table (WT) triples and $h(N) \le \sqrt{N}+0.945 N^{1/4}+0.447$ for all $N$ via tables; Umaru (PALOMAR-2026-12-05-000029) formalized $\sqrt{N}+\frac{2\sqrt{2}}{3}N^{1/4}+\frac{4}{9}$ in Lean 4 for $N \ge 10^7$; and Cintioli (arXiv:2612.00687v3) proved $\inf 2\sqrt{αβ} = \frac{4\sqrt{2}}{3}$ for WT triples and symmetric mixtures, leaving open the deterministic case.
+  We prove four results with a Lean 4 formalization (PALOMAR-2026-12-21-000082): (1) For all $N \ge 0$, $h(N) \le \sqrt{N}+\frac{2\sqrt{2}}{3}N^{1/4}+\frac{4}{9}$ without tables. (2) Resolving Problem 8.6 of Carter-O'Bryant-Tao, for $γ$-Golomb rulers with $k \ge \sqrt{γN}-b N^{1/4}$, $V_q = O_{q,b,γ}(N^{3/4})$, and for Sidon parity, $||A_{\mathrm{even}}|-|A_{\mathrm{odd}}|| \le \sqrt{2b+8/3}\,N^{3/8}+O_b(N^{1/8})$. (3) Modulo-$q$ difference caps preserve the smoothing optimum via a simplex PSD Gram lift. (4) Every WT triple obeys $αβ\ge \frac{8}{9}$ (weakening $\int w=1$ to $\mathbb{E}[\int w]=1$ gives $\frac{1551}{2500}$, communicated by Patrizio Cintioli), while in the deterministic symmetric strong class, $\frac{4\sqrt{2}}{3} &lt; \inf 2\sqrt{αβ} \le 2\sqrt{\frac{143}{150}} &lt; \frac{22}{5\sqrt{5}} &lt; 2$ (5-step bound $\frac{143}{150}$ communicated by Patrizio Cintioli).
+  Throughout this paper, the expression "communicated by Patrizio Cintioli" refers to contributions generated by ChatGPT (OpenAI) in the course of his interactions with the system. Cintioli takes full responsibility for the mathematical content of these contributions as communicated to the author.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T14:11:57Z</published>
+    <arxiv:comment>13 pages, 1 table; companion Lean 4 formalization (0 sorry, 0 native_decide) registered in the Palomar Registry as PALOMAR-2026-12-21-000082 (https://github.com/patators-commits/erdos-30-sidon-5a-all-n)</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Aleksei Voskresenskii</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.41007v1</id>
+    <title>Reducing the Cost of Formally Verified Quantum Phase Estimation for FeMoco</title>
+    <updated>2026-12-24T13:56:37Z</updated>
+    <link href="https://arxiv.org/abs/2612.41007v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.41007v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We verify three quantum phase estimation circuits for a 76-orbital, 113-electron fixed-point FeMoco Hamiltonian. Lean 4 certifies a 1 mHa capped root-mean-square error bound for every eigenstate in the 113-electron sector. On 333-qubit P450, independent search cuts verified T gates by 0.57%. On FeMoco, schedule shortening and walk recompilation cut T gates by 9.02% from our baseline to $2.50 \times 10^9$ on 734 logical qubits. With four factories, we estimate 6.454 h of magic-state supply per shot, 25.9% below Low et al. and 17.4% below Fu and Shang in the same model.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T13:56:37Z</published>
+    <arxiv:comment>8 pages, 5 figures, 4 tables</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Hao Wu</name>
+    </author>
+    <author>
+      <name>Honghui Shang</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.40705v1</id>
+    <title>A proof of the density Hales-Jewett theorem</title>
+    <updated>2026-12-24T10:04:15Z</updated>
+    <link href="https://arxiv.org/abs/2612.40705v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40705v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a fully self-contained combinatorial proof of the density Hales-Jewett theorem by induction on the alphabet size, packing subspaces in individual sections of insensitive sets and using double counting of substitutions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T10:04:15Z</published>
+    <arxiv:comment>7 pages. The proof is fully formalized in Lean 4. The formalization is available at https://github.com/janhubicka/lean-density-hales-jewett</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jan Hubička</name>
+    </author>
+    <author>
+      <name>Matěj Konečný</name>
+    </author>
+    <author>
+      <name>Stevo Todorčević</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.40703v1</id>
+    <title>Counting antichains in $[t]^n$ by flux, for large $t$</title>
+    <updated>2026-12-24T10:02:19Z</updated>
+    <link href="https://arxiv.org/abs/2612.40703v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40703v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $α([t]^n)$ be the number of antichains in $[t]^n=\{0,\dots,t-1\}^n$ with the coordinatewise order, and $\ell$ the size of a largest one. We prove that $\log_2α([t]^n)=(1+2^{-Θ(n)})\ell$ if $t\ge e^{θn}$ with $θ&gt;0$ fixed. Falgas-Ravry, Räty and Tomon suggested this for all $t$. It was known for $t\le cn/(\log n)^4$, by work of Korshunov, of Jenssen, Park and Sarantis, and, in a recent preprint, of the author; the range in between remains open. We also improve by a factor $\log n$ the best relative error known to hold for all $n,t\ge2$, and for $t\ge e^{θn}$ we describe the size and the average shape of a typical antichain.
+  Antichains correspond to down-sets. We fix a flow on $[t]^n$ for which at most $\ell$ units leave any down-set, and show that few down-sets have a small outflow. This needs a normalized matching flow whose weights near the middle are $O(1/n)$, uniformly in $t$, which we obtain by repeatedly halving the set of coordinates. The same flow gives a supersaturation theorem of the form proposed by Noel, Scott and Sudakov, with constants independent of $t$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T10:02:19Z</published>
+    <arxiv:comment>33 pages, 1 figure. Lean 4 formalization of part of the results included as ancillary files</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Rotem Ashkenazi</name>
+    </author>
+  </entry>
+<entry>
+    <id>http://arxiv.org/abs/2612.40701v1</id>
+    <title>Zelinsky's Conjecture for Numbers with at Most Eight Distinct Prime Factors</title>
+    <updated>2026-12-24T10:01:06Z</updated>
+    <link href="https://arxiv.org/abs/2612.40701v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.40701v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove Zelinsky's Conjecture 1 for primitive non-deficient numbers with at most eight distinct prime factors. The proof combines analytic reductions, exact computational certificates and a machine-checked verification in Lean 4 with Mathlib. The Lean proof covers four to seven prime factors completely and, for eight odd prime factors, every support beginning 3,5 except the branch 3,5,17,257, together with the part of the Fermat prefix 3,5,17,257,65537 in which the sixth prime exceeds 2^33. The remaining cases of the branch 3,5,17,257 are closed by a divisor parametrisation of the gap-three equation and exact computations: exhaustive for the Fermat prefix, and with an exact pruning bound for the other fifth primes, each reproduced by independently written code. A coverage ledger records, for every case, the method that closes it and how it was verified.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-24T10:01:06Z</published>
+    <arxiv:comment>19 pages. Lean formalisation: https://github.com/Arnav-M10/conjectures ; supplementary data: https://doi.org/10.5281/zenodo.25549186</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Arnav Mittal</name>
+    </author>
+    <author>
+      <name>Tony Newton</name>
+    </author>
+  </entry>
+</feed>

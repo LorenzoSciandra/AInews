@@ -1,0 +1,5 @@
+<div class="status-line">
+  <span><span class="status-dot{% if coverage.partial %} partial{% endif %}" aria-hidden="true"></span>{% tr 'Ultimo controllo delle fonti:' %} {% if coverage.last_check %}<time datetime="{{ coverage.last_check|date:'c' }}">{{ coverage.last_check|date:"j E, H:i"|local_date }}</time>{% else %}{% tr 'nessun controllo ancora riuscito' %}{% endif %}</span>
+  <span>{{ coverage.active }} {% tr 'fonti automatiche attive ·' %} <a href="{% url 'public:sources' %}">{% tr 'fonti e metodo' %}</a></span>
+</div>
+{% include "public/includes/coverage_notice.html" %}

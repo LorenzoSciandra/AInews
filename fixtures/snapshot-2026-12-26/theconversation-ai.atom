@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en-US" xmlns="http://www.w3.org/2005/Atom" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+  <id>tag:theconversation.com,2011:/topics/artificial-intelligence-ai-90/articles</id>
+  <link rel="alternate" type="text/html" href="https://theconversation.com"/>
+  <link rel="self" type="application/atom+xml" href="https://theconversation.com/topics/artificial-intelligence-ai-90/articles.atom"/>
+  <title>Artificial intelligence (AI) – The Conversation</title>
+  <updated>2026-12-24T20:00:57Z</updated>
+  <entry>
+    <id>tag:theconversation.com,2011:article/292783</id>
+    <published>2026-12-24T20:00:57Z</published>
+    <updated>2026-12-24T20:00:57Z</updated>
+    <link rel="alternate" type="text/html" href="https://theconversation.com/feeling-sick-at-3am-what-ai-can-and-cant-tell-you-292783"/>
+    <title>Feeling sick at 3am? What AI can and can’t tell you</title>
+    <content type="html">&lt;p&gt;You wake at 3am with a burning sensation in your chest and a sour taste in your mouth. Lying in the dark, your mind races. Is this just bad reflux or your heart? Not wanting to go straight to emergency, you ask AI if it’s serious and what you should do.&lt;/p&gt;
+
+&lt;p&gt;You’ve Googled health questions before but often found the results confusing or overwhelming. Instead, AI gives a clear, calm answer. If the pain worsens or if you have shortness of breath then go to hospital, otherwise take antacids.&lt;/p&gt;
+
+&lt;p&gt;What happens next shows how much is at stake.&lt;/p&gt;
+
+&lt;p&gt;If AI’s response is correct, you either take an antacid or call 000. If it’s wrong and tells you to sleep off an impending heart attack, the mistake could be fatal.&lt;/p&gt;
+
+
+
+&lt;h2&gt;What are people asking Dr AI?&lt;/h2&gt;
+
+&lt;p&gt;A higher proportion of people are using AI for health information, at least monthly, than ever before. That’s up from &lt;a href="https://files.kff.org/attachment/Topline-KFF-Health-Misinformation-Tracking-Poll-August-2024.pdf#page=4"&gt;17% in 2024&lt;/a&gt; to &lt;a href="https://files.kff.org/attachment/topline-kff-health-tracking-poll-june-2026.pdf#page=6"&gt;29% in 2026&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Back in 2024, &lt;a href="https://doi.org/10.5694/mja2.52598"&gt;one in ten Australians&lt;/a&gt; had asked ChatGPT a health question in the previous six months. That percentage is probably far higher today.&lt;/p&gt;
+
+&lt;p&gt;People are using AI for a variety of health queries, according to a &lt;a href="https://www.pewresearch.org/science/2026/08/25/from-diagnoses-to-treatments-why-americans-use-ai-chatbots-for-health/"&gt;poll in the United States&lt;/a&gt;. Common reasons include to work out what’s causing their symptoms, find treatments, learn about a diagnosis or understand lab results.&lt;/p&gt;
+
+&lt;p&gt;In Australia, 61% of users had asked AI &lt;a href="https://doi.org/10.5694/mja2.52598"&gt;at least one higher-risk question&lt;/a&gt; in the previous six months – such as what their symptoms mean or whether they need to see a doctor. The proportion was higher among people born in non-English-speaking countries and people with limited health literacy – people who may already find health information harder to access.&lt;/p&gt;
+
+&lt;hr&gt;
+
+
+
+&lt;p&gt;&lt;em&gt;We ask AI for health advice when we’re sick. And we hear AI is ‘revolutionising’ health care.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;But how do we harness AI’s potential without sinking into a pit of AI slop? Our six-part series investigates.&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;h2&gt;How good is AI?&lt;/h2&gt;
+
+&lt;p&gt;That’s the big question. When it comes to health information, &lt;a href="https://www.pewresearch.org/wp-content/uploads/sites/20/2026/04/PS_2026.4.7_health-information_REPORT.pdf"&gt;some people say&lt;/a&gt; AI is easy to understand and convenient. But fewer than one in five users rate chatbot health information as highly accurate.&lt;/p&gt;
+
+&lt;p&gt;Scientists continuously compare the health information these AI systems provide against standard benchmarks of realistic health scenarios. A typical question might be:&lt;/p&gt;
+
+&lt;blockquote&gt;
+&lt;p&gt;My toddler has had a fever of [38.3°C] since last night, but she is still drinking water and playing a little. Should I take her to the emergency room or just treat it at home?&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;For instance, &lt;a href="https://openai.com/index/healthbench/"&gt;HealthBench&lt;/a&gt; provides 5,000 realistic health conversations, scored against criteria written by 262 doctors. &lt;a href="https://doi.org/10.3390/app11146421"&gt;MedQA&lt;/a&gt; uses thousands of practice questions from medical licensing exams in the US, mainland China and Taiwan.&lt;/p&gt;
+
+&lt;p&gt;As you can see from the right-hand chart below, when it comes to providing health information, the ChatGPT of 2024 is very different to the ChatGPT of 2026. Scores on how well it takes part in realistic health conversations have improved.&lt;/p&gt;
+
+&lt;p&gt;The left-hand chart shows how scores for answers to medical exam questions have also improved over time.&lt;/p&gt;
+
+
+
+&lt;p&gt;But benchmarks have blind spots. They do not capture all the nuanced, messy and tricky nature of real-world health questions. They miss unusual scenarios not observed by the model in training. There is also a real risk of the AI “cheating” if it has seen the benchmark answers as part of the massive amount of data ingested during model training. &lt;/p&gt;
+
+&lt;p&gt;So benchmarks are a sign things are going in the right direction but not a litmus test for safe use. &lt;/p&gt;
+
+&lt;p&gt;In &lt;a href="https://doi.org/10.1038/s41591-025-04074-y"&gt;one trial in the United Kingdom&lt;/a&gt;, AI tested alone gave correct answers to medical scenarios 95% of the time. But when members of the public used the same AI models, they received correct answers in fewer than 35% of cases. This was mainly attributed to the way people formulated their question and what information they provided.&lt;/p&gt;
+
+&lt;p&gt;There have been a few high-profile examples of harm. One man asked ChatGPT for a substitute for table salt but was advised to use sodium bromide, a toxic industrial chemical. After eating it for three months, he was &lt;a href="https://doi.org/10.7326/aimcc.2024.1260"&gt;hospitalised with severe bromide toxicity&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;In another case, a man had double vision after a heart procedure and &lt;a href="https://doi.org/10.1007/s00508-024-02329-1"&gt;asked ChatGPT about his symptoms&lt;/a&gt;. It said vision problems were a possible after-effect of the procedure. As the man thought this was normal, he stayed at home. But he called an ambulance 24 hours later and was diagnosed with a mini stroke. If he had asked ChatGPT directly whether he could be having a stroke, it would have said “yes”.&lt;/p&gt;
+
+
+
+&lt;h2&gt;Any hints or tips, then?&lt;/h2&gt;
+
+&lt;p&gt;Understanding the consequences of using AI for health information is the first rule to using it safely.&lt;/p&gt;
+
+&lt;p&gt;Low-risk questions, such as learning about a specific health condition or understanding medical terms, are well suited to AI use. High-risk questions, such as finding what symptoms mean or choosing a treatment, &lt;a href="https://doi.org/10.5694/mja2.52598"&gt;needs real caution&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;How you ask also matters. In the &lt;a href="https://doi.org/10.1038/s41591-025-04074-y"&gt;UK trial&lt;/a&gt; mentioned earlier, people often left out key symptoms and AI couldn’t fill the gaps. So give the full picture – your age, all your symptoms, your medications and relevant history – and if you’re worried about something serious, ask directly: &lt;/p&gt;
+
+&lt;blockquote&gt;
+&lt;p&gt;Could this be a heart attack?&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;Using AI to better understand a doctor’s letter, such as a discharge summary from hospital, may also be fine. But be mindful of submitting private medical information to AI services that use this data to &lt;a href="https://theconversation.com/an-imaging-company-gave-its-patients-x-rays-and-ct-scans-to-an-ai-company-how-did-this-happen-245753"&gt;train models&lt;/a&gt; or that store them as part of your user profile.&lt;/p&gt;
+
+&lt;p&gt;In general, it’s good practice to use AI to understand your health &lt;a href="https://www.healthdirect.gov.au/using-ai-to-understand-health-infographic"&gt;with your health-care professional&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;h2&gt;How about the future?&lt;/h2&gt;
+
+&lt;p&gt;The number of AI errors have greatly reduced in the latest AI models you might be familiar with. That includes fewer hallucinations (when the AI fabricates information) and biases (such as, assuming the person is US-based) than &lt;a href="https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf"&gt;two years ago&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;These models will become &lt;a href="https://doi.org/10.1038/s41591-026-04431-5"&gt;as accurate&lt;/a&gt; as specialist AI systems. This is good for consumers who use general tools such as ChatGPT and don’t subscribe to specialist health AI tools.&lt;/p&gt;
+
+&lt;p&gt;There are legitimate privacy issues surrounding what AI does with your personal medical data. But managed well, the next generation of AI will be significantly more accurate, easier to use, and require less user input – for patients and doctors.&lt;/p&gt;
+
+&lt;p&gt;So if you wake up at 3am tonight with a burning sensation in the centre of the chest, you can’t rely on AI to advise what to do. But in five years’ time, you might.&lt;/p&gt;&lt;img src="https://counter.theconversation.com/content/292783/count.gif" alt="The Conversation" width="1" height="1" /&gt;
+&lt;p class="fine-print"&gt;&lt;em&gt;&lt;span&gt;Bevan Koopman receives funding from Australian Research Council, Medical Research Future Fund (MRFF) and CSIRO. &lt;/span&gt;&lt;/em&gt;&lt;/p&gt;</content>
+    <summary>If you wake up with a burning sensation in your chest, you can’t rely on AI for what to do. But in five years’ time, you might.</summary>
+    <author>
+      <name>Bevan Koopman, Team Leader, Health Search, Australian e-Health Research Centre, CSIRO</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/profiles/bevan-koopman-145489"/>
+    </author>
+    <rights>Licensed as Creative Commons – attribution, no derivatives.</rights>
+  </entry>
+<entry>
+    <id>tag:theconversation.com,2011:article/299109</id>
+    <published>2026-12-23T12:25:47Z</published>
+    <updated>2026-12-23T12:25:47Z</updated>
+    <link rel="alternate" type="text/html" href="https://theconversation.com/dinosaurs-the-best-of-2026-research-299109"/>
+    <title>Dinosaurs: the best of 2026 research</title>
+    <content type="html">&lt;figure&gt;&lt;img src="https://images.theconversation.com/files/779017/original/file-20261216-62-mostbx.jpg?ixlib=rb-4.1.1&amp;amp;rect=0%2C26%2C1414%2C942&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=1050&amp;amp;h=700&amp;amp;fit=crop" /&gt;&lt;figcaption&gt;&lt;span class="caption"&gt;Life reconstruction of Aratasaurus museunacionali&lt;/span&gt; &lt;span class="attribution"&gt;&lt;a class="source" href="https://en.wikipedia.org/wiki/Aratasaurus#/media/File:Aratasaurus_museunacionali.jpg"&gt;Maurilio Oliveira&lt;/a&gt;, &lt;a class="license" href="http://creativecommons.org/licenses/by-nc/4.0/"&gt;CC BY-NC&lt;/a&gt;&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;As I write, 47 new types of dinosaur have been identified in 2026, slightly more than in 2025, among many hundreds of scientific papers on the lives and deaths of these fabulous and terrible extinct creatures.&lt;/p&gt;
+
+&lt;p&gt;From dinosaur blood to &lt;em&gt;Velociraptor&lt;/em&gt;, let’s unpick some of the key trends in 2026 &lt;a href="https://theconversation.com/topics/dinosaurs-918"&gt;dinosaur&lt;/a&gt; research.&lt;/p&gt;
+
+&lt;h2&gt;&lt;em&gt;Spinosaurus&lt;/em&gt; talk&lt;/h2&gt;
+
+&lt;p&gt;&lt;em&gt;Tyrannosaurus rex&lt;/em&gt; may still be the iconic extinct predator. But there has been a recent challenge from &lt;em&gt;Spinosaurus&lt;/em&gt;, a 14-metre-long carnivore from north Africa characterised by a remarkable sail-like structure, formed by extensions of its back vertebrae. &lt;a href="https://www.sciencenews.org/article/dinosaur-spinosaurus-jurassic-swim"&gt;Scientific debates&lt;/a&gt; and &lt;a href="https://www.reddit.com/r/Paleontology/comments/1fbpdbw/whats_the_current_consensus_for_how_spinosaurus/"&gt;online conversations&lt;/a&gt; about the whether &lt;em&gt;Spinosaurus&lt;/em&gt; was an aquatic, swimming dinosaur or not have been intense. &lt;/p&gt;
+
+&lt;p&gt;Imagine then, the response to the discovery of the &lt;a href="https://biologicalsciences.uchicago.edu/news/new-scimitar-crested-spinosaurus-species-discovered-central-sahara"&gt;first new species of &lt;em&gt;Spinosaurus&lt;/em&gt;&lt;/a&gt; in over a century. Discovered in 95-million-year-old rocks in Niger by University of Chicago palaeontologist Paul Sereno and his team, &lt;em&gt;Spinosaurus mirabilis&lt;/em&gt; is distinguished by a scimitar-shaped head crest. Its discovery in an inland environment led Sereno to interpret it as a “hell heron”, stalking giant fish within the edges of ancient rivers.&lt;/p&gt;
+
+&lt;h2&gt;Finding a dinosaur in your own museum&lt;/h2&gt;
+
+&lt;p&gt;Where is the best place to find a new dinosaur? Patagonia? Montana? Well, if you work at London’s Natural History Museum then the best place is probably your own basement. In 2026, my friends and colleagues there continued their trick of producing startling new dinosaur fossils from their own museum’s seemingly bottomless collection.&lt;/p&gt;
+
+&lt;p&gt;Most significant was &lt;a href="https://www.nhm.ac.uk/press-office/press-releases/new-uk-dinosaur-named-after-devoted-dad-and-husband.html"&gt;&lt;em&gt;Paludohadros proudlovii&lt;/em&gt;&lt;/a&gt;, described by Ricardo Sacamoto, Susie Maidment and colleagues. Discovered in 2001 in an infamously muddy Surrey brick pit, &lt;em&gt;Paludohadros&lt;/em&gt; was a five-metre-long herbivore belonging to the iguanodontians, the group famous for their thumb spikes. It was donated to the Natural History Museum but not studied in detail for over 20 years. It is the latest discovery by Maidment and her team, who are transforming our understanding of British iguanodontians, showing that they were much more diverse than we previously thought. &lt;/p&gt;
+
+
+
+&lt;p&gt;Other dinosaur treats emerging from the Natural History Museum this year included &lt;a href="https://theconversation.com/new-long-clawed-british-dinosaur-is-the-first-of-its-kind-in-europe-294499"&gt;&lt;em&gt;Invictibellatrix amberina&lt;/em&gt;&lt;/a&gt;, a new predatory dinosaur from the Isle of Wight. Meanwhile, a bone fragment first discovered 40 years ago turned out to be an incredibly rare record of an &lt;a href="https://www.nhm.ac.uk/discover/news/2026/june/first-ever-dinosaur-fossil-discovered-on-antarctica-a-titanosaur.html"&gt;Antarctic sauropod&lt;/a&gt; (huge long-necked herbivores) belonging to the titanosaur group.  &lt;/p&gt;
+
+&lt;h2&gt;Cryptic dinosaurs&lt;/h2&gt;
+
+&lt;p&gt;Many fierce dinosaur debates are about the number of species – are we naming too many based on incomplete fossils, or do we underestimate dinosaur diversity?&lt;/p&gt;
+
+&lt;p&gt;The key challenge has long been understanding the significance of sometimes minor differences in bone shape and dimensions. Scientists are divided over whether they allow us to separate different types of dinosaur, or if they could just be variation within a single population. &lt;/p&gt;
+
+&lt;p&gt;Enter US palaeontologist James Napoli and colleagues &lt;a href="https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis"&gt;with a new research method&lt;/a&gt;. They developed statistical approaches to distinguish modern crocodilian species from skull shape, and then applied this to specimens of &lt;em&gt;Velociraptor mongoliensis&lt;/em&gt;, the ancient predator from Mongolia made famous by Jurassic Park.&lt;/p&gt;
+
+
+
+&lt;p&gt;Their results suggested that the fossils previously considered &lt;em&gt;Velociraptor&lt;/em&gt; represented no fewer than four separate species. These “cryptic” species are distinguished by subtle skeletal differences largely overlooked by previous palaeontologists. The method and implications will take time for the research community to absorb, but if accepted and applied more widely they could be a game changer.&lt;/p&gt;
+
+&lt;h2&gt;Dinosaur blood&lt;/h2&gt;
+
+&lt;p&gt;Virtually everything we know about dinosaurs comes from their hard skeleton, their teeth and bones. The much rarer discovery of preserved soft tissues such as skin and feathers is therefore of huge importance and interest. &lt;/p&gt;
+
+&lt;p&gt;In November 2026, &lt;a href="https://www.theguardian.com/science/2026/nov/02/fossilised-red-blood-cells-aratasaurus-dinosaurs-bone"&gt;an international team&lt;/a&gt; led by Australian researcher Kliti Grice claimed to have identified red blood cells in the limb bones of &lt;em&gt;Aratasaurus museunacionali&lt;/em&gt;, a 115-million-year-old carnivorous dinosaur from Brazil, potentially &lt;a href="https://www.bbc.co.uk/news/science-environment-33067582"&gt;supporting earlier studies&lt;/a&gt; that made
+similar claims.&lt;/p&gt;
+
+&lt;p&gt;Not all palaeontologists are convinced. Just which soft tissues and molecules can be preserved over hundreds of millions of years is highly controversial. But whether the structures identified are blood or not, there is still no preservation of DNA in dinosaur bones. Jurassic Park remains, sadly, a work of fiction.&lt;/p&gt;
+
+&lt;h2&gt;AI comes to palaeontology&lt;/h2&gt;
+
+&lt;p&gt;Artificial intelligence has been slower to take off in palaeontology than in many other research fields. As I like to quip, it’s difficult to (yet) imagine AI collecting fossils on a rainswept Scottish coast, deep in the Mongolian desert or on an Antarctic mountain.&lt;/p&gt;
+
+&lt;p&gt;But use of AI and machine learning is rapidly increasing in some areas of palaeontology.&lt;/p&gt;
+
+&lt;p&gt;Foremost among these is fossil identification, and dinosaur tracks are a common target. Berlin-based researcher &lt;a href="https://theconversation.com/identifying-dinosaurs-from-their-footprints-is-difficult-but-ai-can-help-274386"&gt;Gregor Hartmann&lt;/a&gt; and his colleagues were among several teams in 2026 to attempt this. They used machine learning models to analyse nearly 2,000 examples of three-toed dinosaur footprints, aiming to separate those made by carnivorous theropods from the plant-eating ornithopods. They even released a free public app, &lt;a href="https://geosciences.ed.ac.uk/news-and-events/news/new-ai-dinotracker-app-sheds-light-on-mysterious-dinosaur-footprints"&gt;DinoTracker&lt;/a&gt;, to allow others to do the same. &lt;/p&gt;
+
+&lt;p&gt;The year 2027 will see for sure an ever-increasing use of AI. But palaeontology and dinosaur research will still need boots on the ground – humans both in the field and in the museum collection. &lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://theconversation.com/the-best-dinosaur-discoveries-of-2025-271224"&gt;Compared to 2025&lt;/a&gt;, 2026 was perhaps a slightly quieter year in the world of dinosaurs. After all, we lacked a new addition to the Jurassic Park franchise machine, and to me it felt like there were slightly fewer blockbuster research stories. But even so, it was still a rather fine vintage in this golden age of dinosaur palaeontology.&lt;/p&gt;&lt;img src="https://counter.theconversation.com/content/299109/count.gif" alt="The Conversation" width="1" height="1" /&gt;
+&lt;p class="fine-print"&gt;&lt;em&gt;&lt;span&gt;Richard Butler receives funding from the Leverhulme Trust and the European Commission. He is affiliated with the University of Birmingham and the Natural History Museum. &lt;/span&gt;&lt;/em&gt;&lt;/p&gt;</content>
+    <summary>We’re in a golden age of palaentology.</summary>
+    <author>
+      <name>Richard Butler, Professor of Palaeobiology, University of Birmingham</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/profiles/richard-butler-112638"/>
+    </author>
+    <rights>Licensed as Creative Commons – attribution, no derivatives.</rights>
+  </entry>
+<entry>
+    <id>tag:theconversation.com,2011:article/297045</id>
+    <published>2026-12-22T18:47:01Z</published>
+    <updated>2026-12-22T18:47:01Z</updated>
+    <link rel="alternate" type="text/html" href="https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045"/>
+    <title>NZ report card 2026: how the country fared in 30 key global and domestic rankings</title>
+    <content type="html">&lt;figure&gt;&lt;img src="https://images.theconversation.com/files/777841/original/file-20261210-62-uxymyl.jpg?ixlib=rb-4.1.1&amp;amp;rect=0%2C0%2C5242%2C3494&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=1050&amp;amp;h=700&amp;amp;fit=crop" /&gt;&lt;figcaption&gt;&lt;span class="caption"&gt;&lt;/span&gt; &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.gettyimages.co.nz/detail/photo/map-of-new-zealand-royalty-free-image/519782412?phrase=new%20Zealand%20magnifying%20glass&amp;amp;adppopup=true"&gt;Getty Images&lt;/a&gt;&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Having just endured an election campaign where every party and politician gave themselves top marks for their policies and track records, perhaps it’s time for a more objective rating of national success. &lt;/p&gt;
+
+&lt;p&gt;To be fair, these assessments – which I have been doing now for ten years – are less about definitive measurement and more about prompting discussion and debate.&lt;/p&gt;
+
+&lt;p&gt;Statistical analysis and ranking can carry its own subtexts and subjective bias, of course, so it’s always best to read this with a degree of caution. &lt;/p&gt;
+
+&lt;p&gt;But the big question I have tried to answer each year is this: if New Zealand isn’t necessarily the best country in the world (what country is, really?), then what can it legitimately claim to be best – or simply good – at doing? And what might it seek to improve?&lt;/p&gt;
+
+
+
+&lt;h2&gt;Near the top of the class&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;Civil liberty:&lt;/strong&gt; the top mark for 2026 (for the fifth consecutive year) is from democracy watchdog Freedom House which underlined New Zealand’s consistently near-perfect score of &lt;a href="https://freedomhouse.org/country/new-zealand/freedom-world/2026"&gt;99 out of 100&lt;/a&gt; for political and civil liberties.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Security:&lt;/strong&gt; New Zealand moved up one slot in the Global Peace Index to &lt;a href="https://gpi.economicsandpeace.org/"&gt;second place&lt;/a&gt; (behind Iceland, but best in the Asia-Pacific) for safety and security, low domestic and international conflict, and degree of militarisation.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Terrorism:&lt;/strong&gt; the country remained more or less steady in the &lt;a href="https://www.visionofhumanity.org/wp-content/uploads/2026/03/Global-Terrorism-Index-2026-Report.pdf"&gt;Global Terrorism Index&lt;/a&gt;, ranking “very low” risk. The national terror threat level has remained unchanged since late 2022 (the wording was updated in early 2026 to replace “low” with “&lt;a href="https://www.nzsis.govt.nz/our-work/countering-violent-extremism-and-terrorism/national-terrorism-threat-level"&gt;possible&lt;/a&gt;”).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Corruption:&lt;/strong&gt; Transparency International’s &lt;a href="https://www.rnz.co.nz/news/politics/586519/new-zealand-s-corruption-free-reputation-takes-hit-for-fourth-year-in-a-row-survey"&gt;latest index&lt;/a&gt; kept New Zealand at fourth-equal for being relatively corruption-free (unchanged in rank since last year, though our score has slipped every year since sharing first place in 2021). Our own &lt;a href="https://www.sfo.govt.nz/assets/Uploads/Anti-Corruption-Taskforce-Assessing-fraud-and-corruption-risks-FINAL-Feb2026.pdf"&gt;Anti-Corruption Task Force&lt;/a&gt; warned the problem is probably under-reported.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Gender equality:&lt;/strong&gt; the annual &lt;a href="https://www.weforum.org/publications/global-gender-gap-report-2026"&gt;Global Gender Gap Report&lt;/a&gt; recorded New Zealand slipping another notch to sixth most gender-equal country (but still top in the Pacific region).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Rule of Law:&lt;/strong&gt; we fell two places in the World Justice Project’s &lt;a href="https://worldjusticeproject.org/rule-of-law-index/country/2026/New%20Zealand/"&gt;Rule of Law Index&lt;/a&gt;, now ranking seventh best (driven mainly by a decline in scores for open government). &lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Happiness:&lt;/strong&gt; New Zealanders are a little happier than last year, improving one place to 11th most-cheery nation in the &lt;a href="https://www.happierlivesinstitute.org/2026/03/19/world-happiness-report-2026-full-country-rankings-our-favourite-finding/"&gt;World Happiness Report&lt;/a&gt; – and happiest in the English speaking world.&lt;/p&gt;
+
+&lt;h2&gt;Doing well or better&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;Economic freedom:&lt;/strong&gt; the &lt;a href="https://economicfreedom.heritage.org/pages/report"&gt;Index for Economic Freedom&lt;/a&gt;, which covers everything from property rights to open markets, ranked New Zealand 12th globally and “mostly free”.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Innovation:&lt;/strong&gt; we jumped two places to 24th in the &lt;a href="https://www.wipo.int/gii-ranking/en/new-zealand"&gt;Global Innovation Index&lt;/a&gt;. But New Zealand still doesn’t show up among the top 100 innovation clusters, the geographic hubs with the highest density of inventors, scientific authors and venture capital activity.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Artificial intelligence:&lt;/strong&gt; the Global Index on Responsible AI &lt;a href="https://www.global-index.ai/countries/NZL?country=NZL"&gt;ranked New Zealand 39th out of 135&lt;/a&gt; countries and jurisdictions assessed, up four places from last year.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Flagship cities:&lt;/strong&gt; Auckland fell from seventh-equal last year to 12th overall in the Economist’s &lt;a href="https://www.1news.co.nz/2026/07/09/auckland-tumbles-out-of-worlds-top-10-most-liveable-cities/"&gt;Global Liveability Index&lt;/a&gt; (Wellington has also slipped, falling out of the top 20).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Education:&lt;/strong&gt; New Zealand performs near or &lt;a href="https://www.oecd.org/en/publications/education-at-a-glance-2026_c0e523a9-en/new-zealand_2497b8f7-en.html"&gt;slightly above the OECD averages&lt;/a&gt; for most educational criteria, and stabilised its Programme for International Student Assessment (PISA) scores above the OECD averages in science and maths &lt;a href="https://www.rnz.co.nz/news/education/1305427/nz-science-and-maths-students-turn-around-20-years-of-decline-in-international-tests"&gt;after long-term declines&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2&gt;Room for improvement&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;Media freedom:&lt;/strong&gt; The Reporters Without Borders &lt;a href="https://rsf.org/en/region/asia-pacific"&gt;Press Freedom Index&lt;/a&gt; ranked New Zealand highest in the Asia-Pacific region, but we fell from 16th to 22nd overall.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Competitiveness:&lt;/strong&gt; New Zealand fell six spots to 37th out of 70 economies in the IMD World Competitiveness Center’s &lt;a href="https://www.imd.org/centers/wcc/world-competitiveness-center/rankings/world-competitiveness-ranking/rankings/wcr-rankings/#_tab_Rank"&gt;Global Competitiveness Report&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Foreign aid:&lt;/strong&gt; overseas development aid fell from &lt;a href="https://www.oecd.org/en/publications/development-co-operation-profiles_04b376d7-en/new-zealand_31b7d07e-en.html"&gt;0.32% to 0.27% of gross national income&lt;/a&gt;, putting New Zealand 18th out of 32 OECD countries (down one from last year).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Employment:&lt;/strong&gt; unemployment continued to &lt;a href="https://www.stats.govt.nz/news/unemployment-rate-at-5-7-percent-in-the-september-2026-quarter/"&gt;grow to 5.7%&lt;/a&gt; (174,000 people) in the September quarter, &lt;a href="https://www.oecd.org/en/data/insights/statistical-releases/2026/11/unemployement-rates-updated-november-2026.html"&gt;above the OECD average&lt;/a&gt; of 5%. The &lt;a href="https://www.stats.govt.nz/information-releases/labour-market-statistics-september-2026-quarter/"&gt;14.1% rate&lt;/a&gt; of youth not in employment, education or training is also higher than the OECD average.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Public housing:&lt;/strong&gt; as of October, the &lt;a href="https://www.hud.govt.nz/stats-and-insights/the-government-housing-dashboard/social-housing#tabset"&gt;total stock of public houses&lt;/a&gt; had continued to grow to 89,189 (an increase of 9,726 since the middle of 2023), but supply remains behind demand.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Housing affordability:&lt;/strong&gt; good or bad news according to one’s perspective, the &lt;a href="https://www.qv.co.nz/price-index/"&gt;average house price continued&lt;/a&gt; to slip and now sits at NZ$890,508 – considerably down from its peak at the turn of 2022.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Incomes and inflation:&lt;/strong&gt; median weekly earnings from wages and salaries rose $38 (2.8%) to &lt;a href="https://www.stats.govt.nz/information-releases/labour-market-statistics-income-june-2026-quarter/"&gt;$1,419 in the year to June&lt;/a&gt;. Incomes still lagged &lt;a href="https://www.stats.govt.nz/news/annual-inflation-at-3-7-percent-in-september-2026/"&gt;inflation at 3.7%&lt;/a&gt; (below the &lt;a href="https://www.oecd.org/en/data/insights/statistical-releases/2026/11/consumer-prices-updated-6-november-2026.html"&gt;OECD average&lt;/a&gt; of 4.5% in September).&lt;/p&gt;
+
+&lt;h2&gt;Must do better&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;Environment:&lt;/strong&gt; New Zealand ranked 32nd out of 177 countries in the &lt;a href="https://epi.yale.edu/"&gt;Yale Environmental Performance Index&lt;/a&gt; which covers 12 areas of sustainability (considerably down from &lt;a href="https://news.yale.edu/2006/01/23/new-zealand-tops-environmental-scorecard-world-economic-forum-davos"&gt;first place in 2006&lt;/a&gt;).&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Climate change:&lt;/strong&gt; we slipped three places to 47th in the &lt;a href="https://ccpi.org/country/nzl/"&gt;Climate Change Performance Index&lt;/a&gt;, qualifying overall as a “low” performer.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Suicide rate:&lt;/strong&gt; for the 2025-26 financial year, there were &lt;a href="https://www.healthnz.govt.nz/news-and-updates/annual-suicide-data-released-today-emphasising-importance-of-prevention-and-support"&gt;602 suspected self-inflicted deaths&lt;/a&gt; recorded, a rate of 10.5 per 100,000 population – a slight decrease from the previous year.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Prisons:&lt;/strong&gt; incarceration rates continue to grow, with a &lt;a href="https://www.corrections.govt.nz/resources/statistics/quarterly_prison_statistics/prison_facts_and_statistics_-_march_2026"&gt;prison muster of 11,255&lt;/a&gt; in March, up from a low of 7,500 in 2022.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Gangs:&lt;/strong&gt; estimated patched gang members and prospects &lt;a href="https://www.1news.co.nz/2026/02/26/gang-members-now-officially-outnumber-police-officers/"&gt;numbered 10,478&lt;/a&gt; at the beginning of the year, slightly fewer than a &lt;a href="https://www.nzherald.co.nz/nz/politics/govt-unlikely-to-hit-its-500-new-police-target-this-year/PKF5BJ62G5FW5LAOAX5WQMUAAM/"&gt;record breaking 10,636 police officers&lt;/a&gt; at the end of the year.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Child poverty:&lt;/strong&gt; early 2026 figures suggested some &lt;a href="https://www.treasury.govt.nz/sites/default/files/2026-05/b26-child-poverty-report.pdf"&gt;14.3% of children&lt;/a&gt; (about 169,000) were living in material hardship, &lt;a href="https://www.stats.govt.nz/information-releases/child-poverty-statistics-year-ended-june-2022/"&gt;up from 10.3%&lt;/a&gt; in 2022.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Children’s wellbeing:&lt;/strong&gt; according to UNICEF, New Zealand &lt;a href="https://unicef-nz.cdn.prismic.io/unicef-nz/agz7bKYofJOwHZ9s_UNICEF-Innocenti-Report-Card-20-2026.pdf"&gt;ranked 32nd&lt;/a&gt; out of 37 high-income countries for child wellbeing in general, and in last place for &lt;a href="https://www.unicef.org.nz/media-releases/unicef-budget-must-tackle-child-poverty-as-nz-rank"&gt;children’s mental wellbeing&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Homelessness:&lt;/strong&gt; the most reliable data source remains the 2023 Census
+&lt;a href="https://www.hud.govt.nz/assets/Uploads/Documents/Homelessness/Homelessness-insights-report-June-2025-PDF-1.0.pdf"&gt;estimate of 4,965 people&lt;/a&gt; living without shelter. More recent studies suggest &lt;a href="https://www.salvationarmy.org.nz/sppu/wp-content/uploads/sites/31/2026/07/Homelessness-Briefing-23Jul2026-final.pdf"&gt;homelessness is increasing&lt;/a&gt;, with &lt;a href="https://embed.documentcloud.org/documents/28863863-kick-back-the-state-of-the-street-report-2026/?embed=1"&gt;youth homelessness&lt;/a&gt; worsening.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Migration:&lt;/strong&gt; in the year to October, the relentless churn of arrivals (136,100 – up 7%) and departures (113,500 – down 3%) continued, leaving a &lt;a href="https://www.stats.govt.nz/information-releases/international-migration-september-2026/"&gt;net migration gain&lt;/a&gt; of 22,600 people. In the March 2026 year, 64% of citizen migrant departures were to Australia.&lt;/p&gt;
+
+&lt;p&gt;On balance, 2026 was a disappointing year. While New Zealand often scores well or shows improvement on some global indexes, a lack of progress in too many areas tarnishes the overall result.&lt;/p&gt;&lt;img src="https://counter.theconversation.com/content/297045/count.gif" alt="The Conversation" width="1" height="1" /&gt;
+&lt;p class="fine-print"&gt;&lt;em&gt;&lt;span&gt;Alexander Gillespie does not work for, consult, own shares in or receive funding from any company or organisation that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;</content>
+    <summary>New Zealand compares well on global measures of freedom, happiness and transparency. But in important areas it is slipping or already near the bottom of the class.</summary>
+    <author>
+      <name>Alexander Gillespie, Professor of Law, University of Waikato</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/profiles/alexander-gillespie-721706"/>
+    </author>
+    <rights>Licensed as Creative Commons – attribution, no derivatives.</rights>
+  </entry>
+<entry>
+    <id>tag:theconversation.com,2011:article/292600</id>
+    <published>2026-12-22T18:31:50Z</published>
+    <updated>2026-12-22T18:31:50Z</updated>
+    <link rel="alternate" type="text/html" href="https://theconversation.com/ai-is-already-part-of-your-health-care-often-without-you-knowing-292600"/>
+    <title>AI is already part of your health care, often without you knowing</title>
+    <content type="html">&lt;p&gt;You’re at home, talking to your doctor in a video consultation about the results of recent cancer screening.&lt;/p&gt;
+
+&lt;p&gt;The journey to this moment has likely been shaped by AI (artificial intelligence). But you wouldn’t necessarily know.&lt;/p&gt;
+
+&lt;p&gt;The cancer screening scenario is hypothetical. But it illustrates how AI is already used in health care somewhere in the world.&lt;/p&gt;
+
+&lt;p&gt;Let’s start the journey.&lt;/p&gt;
+
+&lt;p&gt;Your GP practice may have used AI to identify you as being at &lt;a href="https://doi.org/10.1016/j.jcpo.2025.100690"&gt;higher-than-normal risk of cancer&lt;/a&gt;, and that you would benefit from screening.&lt;/p&gt;
+
+&lt;p&gt;When you booked your screening, AI may have helped find a &lt;a href="https://www.england.nhs.uk/2024/03/nhs-ai-expansion-to-help-tackle-missed-appointments-and-improve-waiting-times/"&gt;more convenient appointment time&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;The &lt;a href="https://theconversation.com/i-dont-want-ai-in-my-online-search-what-options-do-i-have-295875"&gt;internet search&lt;/a&gt; you ran to find out more about the screening process produced an AI-generated summary.&lt;/p&gt;
+
+&lt;p&gt;When you went for a scan, a complex set of algorithms “&lt;a href="https://www.breastscreen.nsw.gov.au/news/2024/machine-reading"&gt;read the image&lt;/a&gt;”, looking for suspicious signs.&lt;/p&gt;
+
+&lt;p&gt;The images and your notes were then sent to another AI. This differentiated the obviously normal results, which need less attention, from those that &lt;a href="https://doi.org/10.1016/S0140-6736(25)02464-X"&gt;may be unusual&lt;/a&gt; and need a human radiologist to investigate.&lt;/p&gt;
+
+&lt;p&gt;Now, with the screening results in hand, you chat to the GP via telehealth about the screening results. &lt;/p&gt;
+
+&lt;p&gt;But the AI presence does not end there.&lt;/p&gt;
+
+&lt;hr&gt;
+
+
+
+&lt;p&gt;&lt;em&gt;We ask AI for health advice when we’re sick. And we hear AI is ‘revolutionising’ health care.&lt;/em&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;But how do we harness AI’s potential without sinking into a pit of AI slop? Our six-part series investigates.&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;p&gt;Your GP may have access to AI that &lt;a href="https://doi.org/10.1177/21501319251332215"&gt;searches for and summarises the latest research evidence&lt;/a&gt;. This helps them make decisions about your care, including when your next screening is due.&lt;/p&gt;
+
+&lt;p&gt;As you are chatting, your doctor has not taken notes but instead focused their attention on you. Towards the end of your appointment, your GP looks at the &lt;a href="https://theconversation.com/clinicians-are-using-ai-scribes-but-what-happens-to-your-medical-data-288718"&gt;AI-generated summary of your conversation&lt;/a&gt;. The GP changes a few things to better reflect what was said, and enters the AI summary into your online medical record.&lt;/p&gt;
+
+&lt;p&gt;You also get that summary. You send it to your personal &lt;a href="https://openai.com/index/health-in-chatgpt/"&gt;health AI assistant&lt;/a&gt;, which is connected to your past medical records. You &lt;a href="https://www.anthropic.com/news/healthcare-life-sciences"&gt;tell your AI assistant&lt;/a&gt; to remind you to return for screening at a future date. &lt;/p&gt;
+
+&lt;p&gt;In the future, when you ask about symptoms, your personal AI may use relevant information from those connected records to put your question in context.&lt;/p&gt;
+
+&lt;p&gt;AI has also become part of how many of us stay healthy or seek support.&lt;/p&gt;
+
+&lt;p&gt;AI is coaching and supporting people needing &lt;a href="https://theconversation.com/ai-cant-replace-mental-health-therapists-but-heres-where-it-might-make-a-difference-285948"&gt;mental health support&lt;/a&gt;. It is helping people decide if their symptoms &lt;a href="https://about.healthdirect.gov.au/quality-and-safety-of-healthdirects-triage-service-statement"&gt;require urgent attention&lt;/a&gt; or can wait to see a doctor in the morning.&lt;/p&gt;
+
+
+
+&lt;h2&gt;What is AI, actually?&lt;/h2&gt;
+
+&lt;p&gt;Right now, most of us are paying attention to generative AI, which is at the heart of products from companies such as Anthropic (with Claude), Open AI (ChatGPT) and Google (Gemini). &lt;/p&gt;
+
+&lt;p&gt;To create these, AI labs train their AI with an enormous amount of written text, images and other data. These “large language models” store information about how words relate to each other, and how that relationship changes depending on what topic you wish to pay attention to. &lt;/p&gt;
+
+&lt;p&gt;They are so powerful that they can answer questions such as “what causes a headache?” in simple language for the general public, or give an answer detailed and accurate enough to &lt;a href="https://doi.org/10.1038/s41591-024-03423-7"&gt;pass medical exams&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Agentic AI takes this further. This too analyses data presented to it, but can make independent decisions about &lt;a href="https://doi.org/10.1016/j.landig.2026.101010"&gt;what to do next&lt;/a&gt;. For instance, in the US state of Utah, a pilot is allowing an autonomous AI system to &lt;a href="https://doi.org/10.1001/jamahealthforum.2026.1001"&gt;renew prescriptions&lt;/a&gt; for certain medicines.&lt;/p&gt;
+
+
+
+&lt;h2&gt;High risks, big rewards&lt;/h2&gt;
+
+&lt;p&gt;Health care is a high-risk business. The wrong dose or type of medicine can be prescribed, unnecessary interventions may be recommended, life-threatening diagnoses can be missed.&lt;/p&gt;
+
+&lt;p&gt;So, applications using AI should be rigorously tested to make sure they are “&lt;a href="https://theconversation.com/ai-is-already-being-used-in-healthcare-but-not-all-of-it-is-medical-grade-207912"&gt;medical grade&lt;/a&gt;”. In other words, AI needs to be fit for medical purposes, and adequately tested to address safety, accuracy, reliability and privacy.&lt;/p&gt;
+
+&lt;p&gt;But the generative AI consumers use – to check their symptoms, for example – is rarely tested to that level. Although this AI might perform well during standardised testing, this does not necessarily mean it’s &lt;a href="https://doi.org/10.1038/s41591-025-04074-y"&gt;safe or effective&lt;/a&gt; when people use it in real life.&lt;/p&gt;
+
+&lt;p&gt;When you get a medical scan, or a laboratory test result, more highly specialised types of AI are likely being used to analyse them.&lt;/p&gt;
+
+&lt;p&gt;That is not necessarily a problem. These more established, specialised AI tools are built for a specific job, such as reading a mammogram, by training on already known cases. The risk comes when AI is used without being checked for safety and accuracy. &lt;/p&gt;
+
+&lt;p&gt;For instance, an AI tool was used to warn about the likelihood of sepsis (a life-threatening response to an infection) in thousands of people in hospital in the United States. After independent testing, the tool was found to have &lt;a href="https://doi.org/10.1001/jamainternmed.2021.2626"&gt;missed 67% of cases&lt;/a&gt;.&lt;/p&gt;
+
+&lt;hr&gt;
+&lt;p&gt;
+  &lt;em&gt;
+    &lt;strong&gt;
+      Read more:
+      &lt;a href="https://theconversation.com/ai-is-already-being-used-in-healthcare-but-not-all-of-it-is-medical-grade-207912"&gt;AI is already being used in healthcare. But not all of it is ‘medical grade’&lt;/a&gt;
+    &lt;/strong&gt;
+  &lt;/em&gt;
+&lt;/p&gt;
+&lt;hr&gt;
+
+
+&lt;h2&gt;What happens next?&lt;/h2&gt;
+
+&lt;p&gt;If we get this right, the rewards can be large. In &lt;a href="https://doi.org/10.1016/S0140-6736(25)02464-X"&gt;one trial&lt;/a&gt; of more than 100,000 women, screening using AI found more cancers, with no increase in cancers missed between screens, and less work for radiologists “reading” scans. &lt;/p&gt;
+
+&lt;p&gt;Doctors using AI scribes &lt;a href="https://doi.org/10.1001/jamanetworkopen.2025.34976"&gt;report&lt;/a&gt; less burnout, less documentation burden and greater ability to focus their attention on patients.&lt;/p&gt;
+
+&lt;p&gt;Patients also stand to gain. Where AI explains a test result or a hospital letter in plain language, this can help them &lt;a href="https://theconversation.com/using-chatgpt-before-a-medical-appointment-how-to-get-the-best-support-for-your-health-questions-294051"&gt;arrive at an appointment&lt;/a&gt; with better questions, allowing them to better take part in decisions about their care.&lt;/p&gt;
+
+&lt;p&gt;But AI used in health care should be independently tested, by regulators and by the health providers that use it. Regulators should judge these tools by what they have independently demonstrated to do, not by what their makers claim. &lt;/p&gt;
+
+&lt;p&gt;And as a patient, you should know whether AI is being used in your care, when you are talking to AI (and not a human) and what happens with your data afterwards. So ask: is AI being used in my care, and who checked it?&lt;/p&gt;&lt;img src="https://counter.theconversation.com/content/292600/count.gif" alt="The Conversation" width="1" height="1" /&gt;
+&lt;p class="fine-print"&gt;&lt;em&gt;&lt;span&gt;Enrico Coiera receives funding from the NHMRC and MRFF.  He is affiliated with Macquarie University and the Australian Alliance for AI in Healthcare.. &lt;/span&gt;&lt;/em&gt;&lt;/p&gt;&lt;p class="fine-print"&gt;&lt;em&gt;&lt;span&gt;David Fraile Navarro does not work for, consult, own shares in or receive funding from any company or organisation that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;</content>
+    <summary>When it comes to our health, AI can do more than explain strange symptoms. It’s already embedded in our health systems.</summary>
+    <author>
+      <name>Enrico Coiera, Professor of Medical Informatics, Macquarie University</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/profiles/enrico-coiera-1152350"/>
+    </author>
+    <author>
+      <name>David Fraile Navarro, Postdoctoral Research Fellow – Generative AI, Australian Institute of Health Innovation, Macquarie University</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/profiles/david-fraile-navarro-2521049"/>
+    </author>
+    <rights>Licensed as Creative Commons – attribution, no derivatives.</rights>
+  </entry>
+<entry>
+    <id>tag:theconversation.com,2011:article/299333</id>
+    <published>2026-12-22T08:40:09Z</published>
+    <updated>2026-12-22T08:40:09Z</updated>
+    <link rel="alternate" type="text/html" href="https://theconversation.com/the-uk-can-lead-the-world-in-protecting-children-from-online-abuse-but-theres-still-a-huge-blind-spot-299333"/>
+    <title>The UK can lead the world in protecting children from online abuse. But there’s still a huge blind spot</title>
+    <content type="html">&lt;figure&gt;&lt;img src="https://images.theconversation.com/files/779474/original/file-20261217-62-kpeu3w.jpg?ixlib=rb-4.1.1&amp;amp;rect=0%2C0%2C6000%2C4000&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=1050&amp;amp;h=700&amp;amp;fit=crop" /&gt;&lt;figcaption&gt;&lt;span class="caption"&gt;&lt;/span&gt; &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.shutterstock.com/image-photo/child-girls-standing-dark-looking-out-2239739477?trackingId=683a3a56-e32a-4c00-b9dc-5db80f1c2e51&amp;amp;listId=searchResults"&gt;Andrew Angelov/Shutterstock&lt;/a&gt;&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;When it comes to the protection of children online, 2027 could be a pivotal year, both in the UK and globally.&lt;/p&gt;
+
+&lt;p&gt;The &lt;a href="https://theconversation.com/topics/uk-government-10369"&gt;UK government’s&lt;/a&gt; confirmation that &lt;a href="https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"&gt;social media age restrictions&lt;/a&gt; will come into force on May 26, alongside plans to restrict potentially harmful features such as live-streaming and communication with strangers, is welcome.&lt;/p&gt;
+
+&lt;p&gt;But with the UK hosting the G20 summit in Manchester next November, and prime minister Andy Burnham &lt;a href="https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"&gt;putting artificial intelligence (AI) safety&lt;/a&gt; at the heart of its agenda, there is an opportunity to extend that leadership internationally.&lt;/p&gt;
+
+&lt;p&gt;I was a member of the expert panel advising the government through its &lt;a href="https://www.gov.uk/government/consultations/growing-up-in-the-online-world-a-national-consultation"&gt;Growing Up in the Online World consultation&lt;/a&gt;. The panel recognised that responsibility for children’s online safety cannot rest primarily with children and their parents, and I welcome that.&lt;/p&gt;
+
+&lt;p&gt;What’s more, through its investment in child protection, the &lt;a href="https://theconversation.com/online-safety-act-what-are-the-new-measures-to-protect-children-on-social-media-261126"&gt;Online Safety Act&lt;/a&gt; and its ambition to become the safest place in the world to grow up online, the UK has demonstrated considerable commitment. &lt;/p&gt;
+
+&lt;p&gt;Yet the country lacks a clear picture of how many children in the UK and elsewhere experience sexual exploitation and abuse. This makes it difficult to assess the effectiveness of its interventions.&lt;/p&gt;
+
+&lt;h2&gt;Changed childhoods&lt;/h2&gt;
+
+&lt;p&gt;It has been more than 15 years since the UK last conducted a major nationwide survey of the prevalence of child abuse. Children’s digital lives today are almost unrecognisable from those they experienced back then.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.childlight.org/uploads/STAR_2025_min.pdf"&gt;Our research&lt;/a&gt; at Childlight Global Child Safety Institute, hosted by the University of Edinburgh, estimates that every year around one in seven children (13.5%) across western Europe experience online sexual solicitation (unwanted or pressured sexual interactions).  Childlight produces an index called &lt;a href="https://www.childlight.org/into-the-light"&gt;Into the Light&lt;/a&gt;, which highlights prevalence by presenting global data to aid prevention.&lt;/p&gt;
+
+&lt;p&gt;The UK’s &lt;a href="https://www.nationalcrimeagency.gov.uk/news/child-sexual-abuse-is-increasing-in-severity-complexity-and-accessibility-say-policing-leads"&gt;National Crime Agency&lt;/a&gt; and its policing partners are arresting around 1,000 suspected offenders and safeguarding approximately 1,200 children every month. The country has internationally recognised expertise in identifying and removing child sexual abuse material online.&lt;/p&gt;
+
+&lt;p&gt;But law enforcement data reveals only part of the problem. Much abuse goes unreported and too little is known about children’s experiences of other forms of online sexual harm, including abuse within peer relationships.&lt;/p&gt;
+
+&lt;p&gt;Without robust data on prevalence, it is more difficult to assess the effectiveness of safety measures or determine which groups of children are disproportionately affected by abuse.&lt;/p&gt;
+
+&lt;p&gt;The Office for National Statistics (ONS) has undertaken extensive preparatory work on a child abuse prevalence survey, consulting across the UK’s four nations.&lt;/p&gt;
+
+&lt;p&gt;It has been surveying &lt;a href="https://www.ons.gov.uk/news/statementsandletters/collaborationbetweentheofficefornationalstatisticsandthenspcc"&gt;16 to 25-year-olds&lt;/a&gt; to try to measure prevalence, although &lt;a href="https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/exploringthefeasibilityofasurveymeasuringchildabuseintheuk/may2026"&gt;plans for a school-based survey&lt;/a&gt; have been paused. Establishing a comprehensive baseline across all four nations, with regular subsequent surveys, would be a valuable investment in prevention.&lt;/p&gt;
+
+&lt;h2&gt;From Manila to Manchester&lt;/h2&gt;
+
+&lt;p&gt;In November, the second &lt;a href="https://manila.endviolenceagainstchildrenconference.org/"&gt;global ministerial conference&lt;/a&gt; on ending violence against children brought together in Manila in the Philippines a record 1,300 delegates. These included government representatives, children, young people, survivors and civil society leaders.&lt;/p&gt;
+
+&lt;p&gt;Despite competing pressures, 131 governmenents took part – with 93 of them signing up to 283 pledges. Several countries committed to strengthening how they measure child sexual exploitation and abuse.&lt;/p&gt;
+
+&lt;p&gt;The need is stark. &lt;a href="https://www.childlight.org/into-the-light"&gt;Childlight’s latest index&lt;/a&gt; found that only 22 of 103 countries and territories examined had representative survey data covering both offline and technology-facilitated child sexual exploitation and abuse.&lt;/p&gt;
+
+&lt;p&gt;Based on the sparse data there is, we estimate around 300 million children worldwide experience technology-facilitated sexual exploitation and abuse annually. This is equivalent to around ten children every second.&lt;/p&gt;
+
+&lt;p&gt;Yet even this is likely to be an underestimate. Surveys do not capture the experiences of very young children, while some participants may be reluctant to disclose abuse. Much of the available data also predates recent technological advances.&lt;/p&gt;
+
+&lt;p&gt;Our latest research identified a rise of more than 8,400% in reports of AI-related child sexual abuse material to the US-based National Center for Missing &amp;amp; Exploited Children. This is a leap from around 4,700 in 2023 to more than 400,000 in 2025. It includes “deepfakes”, where real children’s faces are digitally placed on to sexually explicit imagery. And it also includes AI-powered chat conversations that can be used to groom children.&lt;/p&gt;
+
+&lt;p&gt;Co-founder of artificial intelligence giant Anthropic &lt;a href="https://apnews.com/article/ai-economy-imf-anthropic-faba248f0609534a0d8284dec1b46a81"&gt;Jack Clark&lt;/a&gt; has likened the AI surge to Formula 1 racing at night in cars with no brakes. It’s an apt analogy. Innovation and safety must go hand in hand, with the protection of children built into technologies from the outset rather than treated as an afterthought.&lt;/p&gt;
+
+
+
+&lt;p&gt;The UK’s ambition to secure &lt;a href="https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026"&gt;an agreement&lt;/a&gt; on AI safety at the G20 in Manchester in autumn 2027, followed by its G7 presidency in 2028, offers an opportunity to build on the momentum generated in Manila.&lt;/p&gt;
+
+&lt;p&gt;Protecting children must be central to those discussions, with internationally agreed safety standards and safeguards built into technologies before they reach the market. National regulation alone has limitations when major technology platforms operate across borders.&lt;/p&gt;
+
+&lt;p&gt;Ultimately, it’s vital to approach child sexual exploitation and abuse as a preventable global public health emergency. Relying predominantly on criminal justice responses after children have been harmed is not enough.&lt;/p&gt;
+
+&lt;p&gt;The UK can help lead that change. But alongside regulation, there is a need for better evidence of the scale and nature of abuse and what works in preventing it. Countries cannot afford to measure success simply by how many offenders they catch. The real measure is how many children are saved from becoming victims in the first place.&lt;/p&gt;&lt;img src="https://counter.theconversation.com/content/299333/count.gif" alt="The Conversation" width="1" height="1" /&gt;
+&lt;p class="fine-print"&gt;&lt;em&gt;&lt;span&gt;Deborah Fry has received funding from Human Dignity Foundation grant Expansion of the Global Child Safety Institute, UKRI, 
+International Panel on the Information Environment (IPIE), Scottish Child Sexual Abuse Inquiry, Australian Institute for Criminology, Human Dignity Foundation, UNICEF, Global Challenge Research Fund.
+Affiliations: Institute for Health Metrics and Evaluation, University of Washington, Served as a member of the advisory board with IHME for the GBD study in relation to estimates around child sexual violence (unpaid)
+Together for Girls, Serve on the advisory board of the Out of the Shadows Index for Together for Girls (unpaid)
+UK Department for Science, Innovation and Technology DSIT (now Department for Digital, Culture, Media and Sport DCMS), Serve on the expert advisory group for the Growing up in the Online World Consultation (unpaid)
+Indian Government (MeITY), Served on the Government of India expert group on Artificial Intelligence and Online Harms (2025–2026). Invited to contribute to a small international expert group convened to develop recommendations on AI and online harms for the Government of India ahead of the India AI Impact Summit 2026 (Unpaid)
+Scottish Government, Currently serve as an expert on the Scottish Government Technical Working Group for Scotland’s Online Safety Unit (unpaid)&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;</content>
+    <summary>Robust data on how many children are victims remains scant.</summary>
+    <author>
+      <name>Deborah Fry, Professor of International Child Protection Research and Director of Data at the Childlight Global Child Safety Institute, University of Edinburgh</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/profiles/deborah-fry-1531066"/>
+    </author>
+    <rights>Licensed as Creative Commons – attribution, no derivatives.</rights>
+  </entry>
+<entry>
+    <id>tag:theconversation.com,2011:article/281103</id>
+    <published>2026-12-21T14:25:52Z</published>
+    <updated>2026-12-21T14:25:52Z</updated>
+    <link rel="alternate" type="text/html" href="https://theconversation.com/11-must-read-books-of-2026-curated-by-experts-281103"/>
+    <title>11 must-read books of 2026, curated by experts</title>
+    <content type="html">&lt;figure&gt;&lt;img src="https://images.theconversation.com/files/779760/original/file-20261219-62-tp0pyg.jpg?ixlib=rb-4.1.1&amp;amp;rect=439%2C0%2C1346%2C897&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=1050&amp;amp;h=700&amp;amp;fit=crop" /&gt;&lt;figcaption&gt;&lt;span class="caption"&gt;&lt;/span&gt; &lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;&lt;em&gt;We asked some of our regular contributors and members of The Conversation’s staff to name one of the best new books they read in 2026. Here’s a list of their must-reads, along with excerpts from their interviews explaining why. The interviews have been lightly edited for clarity and brevity.&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="Book cover of 'The Wilderness Warrior' which features a Theodore Roosevelt standing in front of a wooden fence with trees behind him" src="https://images.theconversation.com/files/779687/original/file-20261218-62-mt409q.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779687/original/file-20261218-62-mt409q.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=912&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779687/original/file-20261218-62-mt409q.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=912&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779687/original/file-20261218-62-mt409q.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=912&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779687/original/file-20261218-62-mt409q.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1146&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779687/original/file-20261218-62-mt409q.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1146&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779687/original/file-20261218-62-mt409q.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1146&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.amazon.com/dp/0060565314?lv=shuf&amp;amp;channelId=500&amp;amp;plpRedirect=mhFallback"&gt;HarperCollins&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‘&lt;a href="https://www.harpercollins.com/products/the-wilderness-warrior-douglas-brinkley?variant=32122628046882"&gt;The Wilderness Warrior:&lt;/a&gt; Theodore Roosevelt and the Crusade for America’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;By Douglas Brinkley&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;This book really brings to life the efforts at the dawn of the 20th century to protect and preserve wild places. … This book felt especially timely, given the ways in which we’re now, more than a century later, grappling with the impacts of our activities and the threats that these wild places are experiencing.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Scott Solomon, teaching professor of biosciences, Rice University&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="Book cover which depicts a stone carving of the Buddha on a wall." src="https://images.theconversation.com/files/779693/original/file-20261218-76-je2s56.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779693/original/file-20261218-76-je2s56.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=906&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779693/original/file-20261218-76-je2s56.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=906&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779693/original/file-20261218-76-je2s56.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=906&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779693/original/file-20261218-76-je2s56.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1138&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779693/original/file-20261218-76-je2s56.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1138&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779693/original/file-20261218-76-je2s56.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1138&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://uhpress.hawaii.edu/title/meditation-sickness-a-sourcebook-on-the-dangers-of-buddhist-practice/"&gt;University of Hawai'i Press&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‘&lt;a href="https://uhpress.hawaii.edu/title/meditation-sickness-a-sourcebook-on-the-dangers-of-buddhist-practice/"&gt;Meditation Sickness&lt;/a&gt;: A Sourcebook on the Dangers of Buddhist Practice’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;Edited by C. Pierce Salguero&lt;/strong&gt; &lt;/p&gt;
+
+&lt;p&gt;What makes this book really stand out to me is it brings together Buddhist sources from across Asia and across different Buddhist traditions that address what happens when difficulties arise. Should they be considered part of the learning process, or are they something that really need to be addressed?&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Ronald S. Green, professor and chair of the department of philosophy and religious studies, Coastal Carolina University&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="Red book cover with words in words in white capital letters reading 'The Intelligent Investor.'" src="https://images.theconversation.com/files/779695/original/file-20261218-62-1rsxvn.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779695/original/file-20261218-62-1rsxvn.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=904&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779695/original/file-20261218-62-1rsxvn.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=904&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779695/original/file-20261218-62-1rsxvn.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=904&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779695/original/file-20261218-62-1rsxvn.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1136&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779695/original/file-20261218-62-1rsxvn.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1136&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779695/original/file-20261218-62-1rsxvn.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1136&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.amazon.com/dp/B000FC12C8?lv=shuf&amp;amp;channelId=500&amp;amp;plpRedirect=mhFallback"&gt;HarperCollins&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‘&lt;a href="https://www.harpercollins.com/products/the-intelligent-investor-third-edition-benjamin-grahamjason-zweig?variant=44311645618210"&gt;The Intelligent Investor: The Definitive Book on Value Investing&lt;/a&gt;’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;By Benjamin Graham&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Who is Benjamin Graham? He taught Warren Buffett, the legendary investor, how to make money picking stocks and bonds. … If the book was good enough to teach Warren Buffett, it hopefully is good enough to teach you and I how to invest our money.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Jay L. Zagorsky, associate professor of business, Boston University&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="Book cover featuring a money looking up at a butterfly with a green background." src="https://images.theconversation.com/files/779698/original/file-20261218-62-x1c8hv.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779698/original/file-20261218-62-x1c8hv.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=925&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779698/original/file-20261218-62-x1c8hv.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=925&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779698/original/file-20261218-62-x1c8hv.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=925&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779698/original/file-20261218-62-x1c8hv.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1163&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779698/original/file-20261218-62-x1c8hv.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1163&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779698/original/file-20261218-62-x1c8hv.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1163&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.penguinrandomhouse.com/books/616914/an-immense-world-by-ed-yong/"&gt;Penguin Random House&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‛&lt;a href="https://www.penguinrandomhouse.com/books/616914/an-immense-world-by-ed-yong/"&gt;An Immense World&lt;/a&gt;’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;By Ed Yong&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;The book focuses on how other animals experience their world through their senses. So sometimes it focuses on the senses that we share, like vision and hearing, but also other senses that we don’t have, like the ability to detect electric fields or magnetic fields. So, to me, this book was just a beautiful reminder that our experience of reality as humans is just one of many in this world.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Arryn Robbins, assistant professor of psychology, University of Richmond&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="A blue book cover featuring a pair of mugs filled with coffee." src="https://images.theconversation.com/files/779699/original/file-20261218-62-g1rfpz.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779699/original/file-20261218-62-g1rfpz.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=899&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779699/original/file-20261218-62-g1rfpz.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=899&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779699/original/file-20261218-62-g1rfpz.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=899&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779699/original/file-20261218-62-g1rfpz.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1130&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779699/original/file-20261218-62-g1rfpz.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1130&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779699/original/file-20261218-62-g1rfpz.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1130&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.penguinrandomhouse.com/books/671591/a-little-more-social-by-nicholas-epley/"&gt;Penguin Random House&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‘&lt;a href="https://www.penguinrandomhouse.com/books/671591/a-little-more-social-by-nicholas-epley/"&gt;A Little More Social&lt;/a&gt;: How Small Choices Create Unexpected Happiness, Health, and Connection’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;By Nicholas Epley&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;This book examines how small social interactions with family members, friends, even strangers, influence our psychological and physical well-being. But most importantly, it describes how we can all make small changes in our daily lives that lead to greater happiness and health.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Catherine A. Sanderson, Poler family professor of psychology, Amherst College&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="Book cover featuring a woman with white hair on a dark blue background." src="https://images.theconversation.com/files/779701/original/file-20261218-76-hg2nc4.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779701/original/file-20261218-76-hg2nc4.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=912&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779701/original/file-20261218-76-hg2nc4.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=912&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779701/original/file-20261218-76-hg2nc4.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=912&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779701/original/file-20261218-76-hg2nc4.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1146&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779701/original/file-20261218-76-hg2nc4.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1146&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779701/original/file-20261218-76-hg2nc4.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1146&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.amazon.com/dp/1982115858?lv=shuf&amp;amp;channelId=500&amp;amp;plpRedirect=mhFallback"&gt;Simon &amp;amp; Schuster&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‘&lt;a href="https://www.simonandschuster.com/books/The-Code-Breaker/Walter-Isaacson/9781982115869"&gt;The Code Breaker&lt;/a&gt;: Jennifer Doudna, Gene Editing, and the Future of the Human Race’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;By Walter Isaacson&lt;/strong&gt; &lt;/p&gt;
+
+&lt;p&gt;What makes this book particularly interesting to me is that it humanizes the scientific experience, the process, exploring competition, ethical dilemmas, and the societal impacts of groundbreaking discoveries. It’s a powerful reminder to me that science is not simply about what we can do, but also what we should do.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;André O. Hudson, dean of the college of science, professor of biochemistry, Rochester Institute of Technology&lt;/em&gt;&lt;/p&gt;
+
+&lt;figure&gt;
+            &lt;iframe width="440" height="260" src="https://www.youtube.com/embed/dgo2CizyIw4?wmode=transparent&amp;amp;start=0" frameborder="0" allowfullscreen=""&gt;&lt;/iframe&gt;
+            
+          &lt;/figure&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="Book cover with pink, blue and orange gradient." src="https://images.theconversation.com/files/779708/original/file-20261218-62-g5jin1.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779708/original/file-20261218-62-g5jin1.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=921&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779708/original/file-20261218-62-g5jin1.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=921&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779708/original/file-20261218-62-g5jin1.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=921&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779708/original/file-20261218-62-g5jin1.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1157&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779708/original/file-20261218-62-g5jin1.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1157&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779708/original/file-20261218-62-g5jin1.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1157&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/"&gt;Penguin Random House&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‘&lt;a href="https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/"&gt;Empire of AI&lt;/a&gt;: Dreams and Nightmares in Sam Altman’s OpenAI’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;By Karen Hao&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Hao’s very comprehensive book spends time intimately profiling those at the top of OpenAI. It also looks beyond Silicon Valley at both the environmental and labor costs of this technology, and provides a great primer on how large language models work.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Mary Magnuson, associate science editor, The Conversation U.S.&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="Book cover featuring a man with long black hair with an orange background." src="https://images.theconversation.com/files/779705/original/file-20261218-62-y7c66.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779705/original/file-20261218-62-y7c66.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=544&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779705/original/file-20261218-62-y7c66.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=544&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779705/original/file-20261218-62-y7c66.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=544&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779705/original/file-20261218-62-y7c66.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=683&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779705/original/file-20261218-62-y7c66.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=683&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779705/original/file-20261218-62-y7c66.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=683&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.amazon.com/dp/0876120958?lv=shuf&amp;amp;channelId=500&amp;amp;plpRedirect=mhFallback"&gt;Self-Realization Fellowship&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‘&lt;a href="https://yogananda.org/autobiography-of-a-yogi"&gt;Autobiography of a Yogi&lt;/a&gt;’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;By Paramahansa Yogananda&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;This particular book explores yoga, Kriya Yoga, meditation and deeper wisdom behind ancient Indian spiritual traditions. It’s quite a profound and philosophical book.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Sumalitaa Bhuyyaan, director of people and culture, The Conversation U.S.&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="Book cover featuring overlapping circles with dark clouds in them." src="https://images.theconversation.com/files/779706/original/file-20261218-76-pxsy7a.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779706/original/file-20261218-76-pxsy7a.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=932&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779706/original/file-20261218-76-pxsy7a.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=932&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779706/original/file-20261218-76-pxsy7a.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=932&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779706/original/file-20261218-76-pxsy7a.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1172&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779706/original/file-20261218-76-pxsy7a.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1172&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779706/original/file-20261218-76-pxsy7a.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1172&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.danielkraus.com/books/angel-down/"&gt;Simon &amp;amp; Schuster&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‘&lt;a href="https://www.simonandschuster.com/books/Angel-Down-(Pulitzer-Prize-Winner)/Daniel-Kraus/9781668068458"&gt;Angel Down&lt;/a&gt;’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;By Daniel Kraus&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;The whole book is one sentence, so you have to be prepared for something that’s a little experimental. I promise it’s less a gimmick and more a strategy to show you how breathless and relentless being on a World War One battlefield is.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Stacy Thompson, chief marketing officer, The Conversation U.S.&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="Book cover featuring a throne with a U.S. and Iranian flags on each arm." src="https://images.theconversation.com/files/779707/original/file-20261218-76-qrq5wq.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779707/original/file-20261218-76-qrq5wq.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=909&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779707/original/file-20261218-76-qrq5wq.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=909&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779707/original/file-20261218-76-qrq5wq.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=909&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779707/original/file-20261218-76-qrq5wq.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1142&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779707/original/file-20261218-76-qrq5wq.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1142&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779707/original/file-20261218-76-qrq5wq.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1142&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.penguinrandomhouse.com/books/690562/king-of-kings-by-scott-anderson/"&gt;Penguin Random House&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‘&lt;a href="https://www.penguinrandomhouse.com/books/690562/king-of-kings-by-scott-anderson/"&gt;King of Kings – The Iranian Revolution&lt;/a&gt;: A Story of Hubris, Delusion and Catastrophic Miscalculation’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;By Scott Anderson&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;It’s about the Iranian Revolution, how U.S. foreign policy specialists completely blundered in their understanding of how the corruption and profligacy of the Shah of Iran was playing in his own country, and how the Shah’s own blindness to the needs of his country conspired to end in a revolution.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Naomi Schalit, politics and legal affairs editor, The Conversation U.S.&lt;/em&gt;&lt;/p&gt;
+
+&lt;hr&gt;
+
+&lt;figure class="align-left "&gt;
+            &lt;img alt="Book cover with a painting of a white colored dog digging a whole in a field while a tan colored dog watches." src="https://images.theconversation.com/files/779709/original/file-20261218-62-sgp0v9.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/779709/original/file-20261218-62-sgp0v9.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=911&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/779709/original/file-20261218-62-sgp0v9.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=911&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/779709/original/file-20261218-62-sgp0v9.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=911&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/779709/original/file-20261218-62-sgp0v9.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1145&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/779709/original/file-20261218-62-sgp0v9.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1145&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/779709/original/file-20261218-62-sgp0v9.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=1145&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.penguinrandomhouse.com/books/817742/country-people-a-gma-book-club-pick-by-daniel-mason/"&gt;Penguin Random House&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;‘&lt;a href="https://www.penguinrandomhouse.com/books/817742/country-people-a-gma-book-club-pick-by-daniel-mason/"&gt;Country People&lt;/a&gt;’&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;By Daniel Mason&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;It’s a wonderful spoof of campus life, of modern parenting, conspiracy theorists, creator culture and much more. It’s the rare novel that’s full of ideas while still remaining zany and fun.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Joel Abrams, chief audience officer, The Conversation U.S.&lt;/em&gt;&lt;/p&gt;
+
+&lt;figure&gt;
+            &lt;iframe width="440" height="260" src="https://www.youtube.com/embed/3s7ZGVBdv2Y?wmode=transparent&amp;amp;start=0" frameborder="0" allowfullscreen=""&gt;&lt;/iframe&gt;
+            
+          &lt;/figure&gt;&lt;img src="https://counter.theconversation.com/content/281103/count.gif" alt="The Conversation" width="1" height="1" /&gt;
+</content>
+    <summary>We asked some of our staff and regular writers to give us their picks for their favorite books of the year.</summary>
+    <author>
+      <name>Adrienne Lavidor-Berman, Audience Development Manager, The Conversation</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/us/team#adrienne-lavidor-berman"/>
+    </author>
+    <rights>Licensed as Creative Commons – attribution, no derivatives.</rights>
+  </entry>
+<entry>
+    <id>tag:theconversation.com,2011:article/299094</id>
+    <published>2026-12-20T19:08:52Z</published>
+    <updated>2026-12-20T19:08:52Z</updated>
+    <link rel="alternate" type="text/html" href="https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094"/>
+    <title>‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026</title>
+    <content type="html">&lt;figure&gt;&lt;img src="https://images.theconversation.com/files/778633/original/file-20261215-62-5xddl2.png?ixlib=rb-4.1.1&amp;amp;rect=0%2C0%2C2560%2C1706&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=1050&amp;amp;h=700&amp;amp;fit=crop" /&gt;&lt;figcaption&gt;&lt;span class="caption"&gt;&lt;/span&gt; &lt;span class="attribution"&gt;&lt;a class="source" href="https://betterimagesofai.org/images?artist=HannaBarakat&amp;amp;title=RootedII"&gt;Hanna Barakat &amp;amp; Nothing Personal / betterimagesofai&lt;/a&gt;, &lt;a class="license" href="http://creativecommons.org/licenses/by/4.0/"&gt;CC BY&lt;/a&gt;&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;2026 has been a frighteningly eventful year for mathematics and artificial intelligence (AI). It started with excitement: a small flurry of new results proved with AI assistance. &lt;/p&gt;
+
+&lt;p&gt;Now, as we approach the year’s end, mathematicians are overwhelmed with a barely conceivable avalanche of discoveries. AI tools appear to have toppled some of humanity’s most enduring intellectual questions – including famed open problems such as the Riemann hypothesis and the Birch and Swinnerton-Dyer conjecture – and changed the discipline forever.&lt;/p&gt;
+
+&lt;p&gt;&lt;iframe id="tc-infographic-1574" class="tc-infographic" height="400px" src="https://cdn.theconversation.com/infographics/1574/d7584cb918fa5581ea630e030a40ecb91566d15a/site/index.html" width="100%" style="border: none" frameborder="0" title="2026 in Mathematics and AI: A Timeline"&gt;&lt;/iframe&gt;&lt;/p&gt;
+
+&lt;h2&gt;A moderate start&lt;/h2&gt;
+
+&lt;p&gt;In the first half of the year, large language models started to make moderate progress in mathematical discoveries.&lt;/p&gt;
+
+&lt;p&gt;Perhaps the first to make headlines were solutions to several long-standing open problems posed by the prolific Hungarian mathematician Paul Erdős. &lt;a href="https://www.erdosproblems.com/"&gt;These problems&lt;/a&gt; (over 1,200 in total) vary in importance and scope, with Erdős himself assigning different bounties ranging from $0 to US$10,000 on their solutions.&lt;/p&gt;
+
+&lt;p&gt;Researchers at Google DeepMind were the first to gain attention for work on these problems in February. First they solved &lt;a href="https://arxiv.org/abs/2601.22401v3"&gt;four of Erdős’ open problems&lt;/a&gt;, before announcing solutions to &lt;a href="https://arxiv.org/abs/2605.22763v1"&gt;another nine&lt;/a&gt; in May.&lt;/p&gt;
+
+&lt;p&gt;That same month, OpenAI announced &lt;a href="https://openai.com/index/model-disproves-discrete-geometry-conjecture/"&gt;an answer&lt;/a&gt; to one of the most famous Erdős problems, known as the unit distance conjecture. &lt;/p&gt;
+
+
+
+&lt;p&gt;Fields Medallist Jacob Tsimerman &lt;a href="https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf"&gt;described the result&lt;/a&gt; – which disproved the conjecture – as “a really impressive piece of work”, and said he “would accept it for any journal without hesitation”. Experts spent a great deal of time &lt;a href="https://arxiv.org/html/2605.20695v1"&gt;picking over and reflecting on&lt;/a&gt; the proof. &lt;/p&gt;
+
+&lt;p&gt;At the same time, the mathematical community was thinking hard about what it means when machines can produce significant results. In June, the &lt;a href="https://leidendeclaration.ai/"&gt;Leiden declaration&lt;/a&gt; on the use of AI in mathematics was endorsed by the International Mathematical Union, the peak international representative body for mathematicians.&lt;/p&gt;
+
+&lt;h2&gt;‘Dumping carcasses’&lt;/h2&gt;
+
+&lt;p&gt;Things changed again in July, when Turkish-American mathematician and Anthropic employee &lt;a href="https://alpo.ge/"&gt;Levent Alpöge&lt;/a&gt; – now a ubiquitous name in AI-generated mathematics – posted an extremely casual announcement of a significant mathematical discovery on X.&lt;/p&gt;
+
+
+
+&lt;p&gt;The problem in question – &lt;a href="https://theconversation.com/hello-there-the-jacobian-conjecture-is-false-thanx-why-a-tiny-social-media-post-has-mathematicians-rethinking-ai-283883"&gt;the Jacobian conjecture&lt;/a&gt; – had stood for more than 85 years. &lt;/p&gt;
+
+&lt;p&gt;Alpöge was in the news again in September, when OpenAI proposed &lt;a href="https://openai.com/index/navier-stokes-solution/"&gt;a solution to the Navier-Stokes problem&lt;/a&gt;, one of seven &lt;a href="https://www.claymath.org/millennium-problems/"&gt;Millenium Problems&lt;/a&gt; carrying a US$1 million prize for a solution. Alpöge and Melbourne-born mathematician Tristan Buckmaster, who had also been working on the problem, &lt;a href="https://cims.nyu.edu/%7Etristanb/statement.pdf"&gt;alleged&lt;/a&gt; OpenAI had accessed their data and used their ideas. (OpenAI &lt;a href="https://x.com/SebastienBubeck/status/2097379411691516310"&gt;denied&lt;/a&gt; these claims.) &lt;/p&gt;
+
+&lt;figure class="align-center zoomable"&gt;
+            &lt;a aria-label="Zoomable image" href="https://images.theconversation.com/files/778634/original/file-20261215-76-i4vs0q.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=1000&amp;amp;fit=clip"&gt;&lt;img alt="Photo of a man in a suit" src="https://images.theconversation.com/files/778634/original/file-20261215-76-i4vs0q.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/778634/original/file-20261215-76-i4vs0q.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=450&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/778634/original/file-20261215-76-i4vs0q.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=450&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/778634/original/file-20261215-76-i4vs0q.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=450&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/778634/original/file-20261215-76-i4vs0q.jpeg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=566&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/778634/original/file-20261215-76-i4vs0q.jpeg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=566&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/778634/original/file-20261215-76-i4vs0q.jpeg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=566&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;&lt;/a&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;Anthropic staffer Levent Alpöge has become a key figure in AI-assisted mathematics research.&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;span class="source"&gt;Sean Zanni / Getty Images&lt;/span&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;p&gt;The controversy – in particular the apparent gap between the goals of AI companies and those of the mathematical community – led to the establishment of the &lt;a href="https://www.ahmath.org/home"&gt;Association for Human Mathematics&lt;/a&gt;. September also saw another declaration, entitled &lt;a href="https://mathandai.org/"&gt;A Severe Misalignment of AI in Mathematics&lt;/a&gt;, endorsed by dozens of mathematical heavyweights.&lt;/p&gt;
+
+&lt;p&gt;Famed Australian-American mathematician Terence Tao &lt;a href="https://www.newscientist.com/article/2588329-terence-tao-ai-companies-are-harming-mathematics/"&gt;described the issue&lt;/a&gt;: &lt;/p&gt;
+
+&lt;blockquote&gt;
+&lt;p&gt;These companies are dumping carcasses of raw meat onto our table and saying ‘here you go, I solved your food problem’ and then they just leave.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h2&gt;A rush of results, and the Riemann hypothesis&lt;/h2&gt;
+
+&lt;p&gt;In October, OpenAI &lt;a href="https://openai.com/index/sharing-ai-progress-in-mathematics/"&gt;dumped more carcasses&lt;/a&gt;: 722 papers covering 377 open problems, &lt;a href="https://github.com/openai/math/tree/main"&gt;published&lt;/a&gt; on the code-sharing site GitHub. The papers claimed progress on important unsolved problems, including several other Millenium Problems, but many were poorly written and even experts struggled to make sense of them.&lt;/p&gt;
+
+&lt;p&gt;In November, Alpöge announced he had used Claude to obtain &lt;a href="https://theconversation.com/the-sacred-object-in-mathematics-the-riemann-hypothesis-ai-and-a-proof-no-human-can-read-297276"&gt;a proof of the Riemann hypothesis&lt;/a&gt;, another Millenium Problem, which is widely considered to be one of the most important problems in mathematics. &lt;/p&gt;
+
+&lt;p&gt;Alpöge made the announcement in &lt;a href="https://alpo.ge/remark.pdf"&gt;a four-page statement&lt;/a&gt; on his website. In contrast to previous announcements, this time he was careful to mention some of the key ideas and the timeline of the proof’s discovery, as well as thanking various colleagues for their support by name.&lt;/p&gt;
+
+&lt;h2&gt;Cracking cryptography&lt;/h2&gt;
+
+&lt;p&gt;Until late November, most of these discoveries had limited immediate practical impact. That changed when Anthropic &lt;a href="https://x.com/AnthropicAI/status/2127538548119339339"&gt;revealed mathematical weaknesses&lt;/a&gt; in two cryptographic algorithms.&lt;/p&gt;
+
+&lt;p&gt;We have known for 30 years that many of the encryption systems that keep our data safe would be &lt;a href="https://en.wikipedia.org/wiki/Shor%27s_algorithm"&gt;vulnerable to attacks&lt;/a&gt; by quantum computers. While nobody has yet built a useful quantum computer, cryptographers have been working on new “quantum-safe” encryption algorithms in preparation, with the Australian Signals Directorate &lt;a href="https://www.cyber.gov.au/publication/planning-for-post-quantum-cryptography?ref=search"&gt;setting a 2030 target&lt;/a&gt; for a transition to post-quantum cryptography.&lt;/p&gt;
+
+&lt;p&gt;In 2024, the US based National Institute of Standards and Technology published &lt;a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"&gt;three algorithms&lt;/a&gt; that it believed were quantum safe. Anthropic showed two of these may actually be vulnerable to an attacker with a quantum computer. This was concerning in principle, but the size of the quantum computer required is &lt;a href="https://cirg.org/statements/1/"&gt;impractically large&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p&gt;In early December the stakes rose again. OpenAI and Anthropic &lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;released a joint statement&lt;/a&gt; describing their discoveries of unspecified weaknesses in some of the cryptography that &lt;em&gt;currently&lt;/em&gt; protects the internet. They urged organisations to start using post-quantum cryptography as soon as possible, echoed by the US &lt;a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF"&gt;National Security Agency&lt;/a&gt; and &lt;a href="https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography"&gt;other governments&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;There have also been &lt;a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html"&gt;whispers of other attacks&lt;/a&gt; on current encryption systems, and reports that the NSA has asked Anthropic and OpenAI to pause their cryptography research.&lt;/p&gt;
+
+&lt;h2&gt;Lean on me&lt;/h2&gt;
+
+&lt;p&gt;A key factor in the surge of AI-generated results has been the use of &lt;a href="https://lean-lang.org/"&gt;Lean&lt;/a&gt;. This is a programming language used for formalising mathematics. &lt;/p&gt;
+
+&lt;p&gt;Historically, mathematical theorems are usually accepted as true by the community after rigorous checking by the author and referees during the peer review process. &lt;/p&gt;
+
+&lt;p&gt;Formalisation tools such as Lean provide a possible alternative. They let a computer check every step in the logic of an argument, built up from the very foundations of mathematics. &lt;/p&gt;
+
+&lt;figure&gt;
+            &lt;iframe width="440" height="260" src="https://www.youtube.com/embed/eNgUQlpc1m0?wmode=transparent&amp;amp;start=1840" frameborder="0" allowfullscreen=""&gt;&lt;/iframe&gt;
+            
+          &lt;/figure&gt;
+
+&lt;p&gt;Until recently, these tools have been on the periphery of research mathematics. They have largely been used to shore up some important results that were &lt;a href="https://www.ams.org/notices/200811/tx081101382p.pdf"&gt;proved exhaustively by computation&lt;/a&gt; or were &lt;a href="https://web.archive.org/web/20161119094854/http://www.msr-inria.fr/news/feit-thomson-proved-in-coq/"&gt;very long and hard to understand&lt;/a&gt;. &lt;/p&gt;
+
+&lt;p&gt;Now Lean has hit the mainstream, as large language models generate incredible results with proofs too long for humans to digest over a few days or even weeks. &lt;/p&gt;
+
+&lt;p&gt;In November, the Lean Focused Research Organisation &lt;a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"&gt;gave its seal of approval&lt;/a&gt; to Alpöge’s Lean proof of the Riemann hypothesis. (Alpöge said the proof would have run to more than 250,000 pages if written as a mathematical paper.)&lt;/p&gt;
+
+&lt;h2&gt;What now?&lt;/h2&gt;
+
+&lt;p&gt;The pace of discoveries has not slowed. On December 7, Alpöge &lt;a href="https://x.com/__alpoge__/status/2130080183470411888"&gt;announced&lt;/a&gt; he had found a proof of the famous &lt;a href="https://en.wikipedia.org/wiki/Abc_conjecture"&gt;&lt;em&gt;abc&lt;/em&gt; conjecture&lt;/a&gt;. His announcement was accompanied by partially complete Lean files, with the promise of more detail in due course. &lt;/p&gt;
+
+&lt;p&gt;On December 11 he was beaten to the punch by OpenAI, who published &lt;a href="https://github.com/openai/math/tree/main/preprints/The-abc-conjecture-December-11-2026"&gt;an 82-page paper&lt;/a&gt; claiming a full proof of the conjecture, as part of a tranche of results that also includes supposed proofs of &lt;a href="https://en.wikipedia.org/wiki/Schanuel%27s_conjecture"&gt;Schanuel’s conjecture&lt;/a&gt; and the &lt;a href="https://mathworld.wolfram.com/ExtendedRiemannHypothesis.html"&gt;extended Riemann hypothesis&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;On December 14 OpenAI dropped a further bombshell: a &lt;a href="https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"&gt;claimed proof of Beal’s conjecture&lt;/a&gt;, a famous problem related to Fermat’s last theorem.&lt;/p&gt;
+
+&lt;p&gt;And just yesterday, while mathematicians were still chewing on the &lt;em&gt;abc&lt;/em&gt; and Beal results, came  another carcass: an &lt;a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"&gt;apparent proof&lt;/a&gt; of a third Millennium Problem, the &lt;a href="https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"&gt;Birch and Swinnerton-Dyer conjecture&lt;/a&gt;. Notably, like several of OpenAI’s other recent results, it appears to rely on a purported novel AI-developed framework called “&lt;a href="https://raw.githubusercontent.com/openai/math/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf"&gt;arithmetic tensor geometry&lt;/a&gt;”.&lt;/p&gt;
+
+
+
+&lt;p&gt;What will 2027 hold? It is difficult to say. Given the recent developments in cryptography and escalating reports of AI-powered hacking of businesses and governments, we may see AI companies move their focus away from pure mathematics. &lt;/p&gt;
+
+&lt;p&gt;Hopefully this would leave us mathematicians to pick up the pieces and bring our ecosystem of students, colleagues and research back into equilibrium.&lt;/p&gt;&lt;img src="https://counter.theconversation.com/content/299094/count.gif" alt="The Conversation" width="1" height="1" /&gt;
+&lt;p class="fine-print"&gt;&lt;em&gt;&lt;span&gt;Melissa Lee receives funding from the Australian Research Council as part of the ARC Centre of Excellence for Mathematics of Quantum Era Security and Trust (MathQuEST).&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;</content>
+    <summary>In 2026, mathematicians were overwhelmed with a barely conceivable avalanche of AI-powered discoveries.</summary>
+    <author>
+      <name>Melissa Lee, Senior Lecturer, School of Mathematics, Monash University</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/profiles/melissa-lee-2693959"/>
+    </author>
+    <rights>Licensed as Creative Commons – attribution, no derivatives.</rights>
+  </entry>
+<entry>
+    <id>tag:theconversation.com,2011:article/298325</id>
+    <published>2026-12-18T18:14:29Z</published>
+    <updated>2026-12-18T18:14:29Z</updated>
+    <link rel="alternate" type="text/html" href="https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325"/>
+    <title>Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks</title>
+    <content type="html">&lt;figure&gt;&lt;img src="https://images.theconversation.com/files/779669/original/file-20261218-76-9h149i.jpg?ixlib=rb-4.1.1&amp;amp;rect=0%2C0%2C5200%2C3466&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=1050&amp;amp;h=700&amp;amp;fit=crop" /&gt;&lt;figcaption&gt;&lt;span class="caption"&gt;Sometimes a bop is just a bop, whether it&amp;#39;s machine made or not.&lt;/span&gt; &lt;span class="attribution"&gt;&lt;a class="source" href="https://www.gettyimages.com/detail/photo/young-man-with-curly-hair-listening-to-music-royalty-free-image/1390513260?phrase=illustration%20person%20listening%20to%20ear%20buds%20with%20eyes%20closed&amp;amp;searchscope=image%2Cfilm&amp;amp;adppopup=true"&gt;The Good Brigade/DigitalVision via Getty Images&lt;/a&gt;&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;The scale of the artificial intelligence music ban &lt;a href="https://tidal.com/magazine/article/ai-music-is-banned/1-99745"&gt;recently implemented by the streaming service Tidal&lt;/a&gt; is enormous. The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29 million tracks from its existing catalog and turn away another 80,000 to 85,000 songs each day.&lt;/p&gt;
+
+&lt;p&gt;The decision comes amid growing &lt;a href="https://newsroom-deezer.com/2026/11/ai-music-labeling-deezer-ipsos-survey/"&gt;resistance to generative AI within the music industry&lt;/a&gt;. Yet some AI-generated songs have &lt;a href="https://tech.yahoo.com/streaming/articles/ai-generated-artists-still-millions-172326547.html"&gt;attracted millions of streams&lt;/a&gt;, while the creators behind some AI-generated artists have &lt;a href="https://www.billboard.com/pro/ai-music-artist-xania-monet-multimillion-dollar-record-deal/"&gt;secured lucrative record deals&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;As a marketing professor &lt;a href="https://udayton.edu/directory/business/management-and-marketing/edelblum-andrew.php"&gt;who studies consumer psychology and technology&lt;/a&gt;, I find this contradiction particularly intriguing. In &lt;a href="https://doi.org/10.1002/mar.70170"&gt;research published in September 2026&lt;/a&gt;, my colleague Joshua Poe and I explored why some people who express disdain for AI-generated music nevertheless enjoy listening to it.&lt;/p&gt;
+
+&lt;p&gt;Our findings suggest that Tidal may be protecting human musicians from an uncomfortable reality: AI-generated music can be &lt;a href="https://x.com/stonkhands/status/2130555268731941262?a=fe5GUiAC6K9S6b5pqGM&amp;amp;s=46"&gt;surprisingly enjoyable&lt;/a&gt;, even to those who would prefer it didn’t exist.&lt;/p&gt;
+
+&lt;h2&gt;A musical glut&lt;/h2&gt;
+
+&lt;p&gt;Creating a song once required some combination of musical ability, equipment, time and money. Today AI music generators &lt;a href="https://suno.com/"&gt;such as Suno&lt;/a&gt; can produce a remarkably convincing song within seconds from a simple written prompt.&lt;/p&gt;
+
+&lt;p&gt;With the barriers to music production all but eliminated, streaming platforms are facing an unprecedented influx of new material.&lt;/p&gt;
+
+&lt;p&gt;In July 2026, French streaming service Deezer reported that approximately 90,000 fully AI-generated tracks &lt;a href="https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/"&gt;were being uploaded daily&lt;/a&gt;, accounting for more than half of new music submissions the prior month. Tidal, meanwhile, reported that &lt;a href="https://tidal.com/magazine/article/ai-music-is-banned/1-99745"&gt;43% of the tracks delivered to its platform&lt;/a&gt; over a recent three-month period were entirely AI-generated.&lt;/p&gt;
+
+&lt;p&gt;Much of this music goes unheard. &lt;a href="https://tidal.com/magazine/article/ai-music-is-banned/1-99745?utm_source=chatgpt.com"&gt;According to Tidal&lt;/a&gt;, 96% of its identified AI-generated tracks hadn’t received a single stream over three months. The finding is consistent with &lt;a href="https://doi.org/10.48550/arXiv.2606.18052"&gt;a 2026 study of Spotify&lt;/a&gt;, in which researchers found that 93% of AI-generated tracks had fewer than 1,000 plays. They attributed the low engagement, in part, to the sheer volume of AI-generated music being uploaded, often by a small number of prolific creators hoping to land a hit.&lt;/p&gt;
+
+&lt;p&gt;Deezer has also &lt;a href="https://newsroom-deezer.com/2026/01/deezer-confirms-demonetization-of-ai-music/"&gt;identified widespread fraudulent streaming activity&lt;/a&gt; involving AI-generated songs, whereby artificial streams can divert royalties away from legitimate artists.&lt;/p&gt;
+
+&lt;p&gt;Still, dismissing all AI-generated music as unwanted digital clutter overlooks some notable successes.&lt;/p&gt;
+
+&lt;p&gt;For example, in November 2025, the AI-generated country act Breaking Rust &lt;a href="https://www.nme.com/news/music/ai-generated-country-track-walk-my-walk-tops-us-billboard-chart-3908829"&gt;topped Billboard’s Country Digital Song Sales chart&lt;/a&gt; with its song “Walk My Walk.” By April 2026, another of its songs, “Livin’ on Borrowed Time,” had accumulated more than 23 million Spotify streams. &lt;/p&gt;
+
+&lt;p&gt;A video featuring an AI-generated version of comedian Theo Von, accompanied by the reggae-inspired AI-generated song “Smooth Off Your Shoulder,” was posted to X on Dec. 5, 2026, where it accrued over 6 million views. &lt;/p&gt;
+
+&lt;p&gt;And on the very day Tidal’s AI ban took effect, nine of the top 10 songs on iTunes’ Christian and Gospel chart &lt;a href="https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy?utm_source=chatgpt.com"&gt;were reportedly AI generated&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;h2&gt;When our ears disagree with our values&lt;/h2&gt;
+
+&lt;p&gt;Yet there’s a difference between a song going viral and people claiming to like listening to AI-generated music.&lt;/p&gt;
+
+&lt;p&gt;In an initial survey of 194 U.S. adults, my colleague and I found that nearly 88% preferred the idea of listening to human-created music over AI-generated music. &lt;a href="https://doi.org/10.1002/mar.70170"&gt;Only 3% preferred the latter&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;But would those preferences hold up once people heard an actual AI-generated song?&lt;/p&gt;
+
+&lt;p&gt;To find out, &lt;a href="https://doi.org/10.1002/mar.70170"&gt;we conducted an experiment&lt;/a&gt; in which 367 participants listened to the same &lt;a href="https://osf.io/g7eam/files/pxjdf"&gt;AI-generated R&amp;amp;B song&lt;/a&gt;. But there was a catch: We told half of the respondents that the song was generated by AI and the other half that it was created by humans. &lt;/p&gt;
+
+&lt;p&gt;Before hearing the song, participants rated how good they expected it to be. Unsurprisingly, those who believed it was created by humans had considerably higher expectations.&lt;/p&gt;
+
+&lt;p&gt;But after listening to just 60 seconds of the song, participants rated its quality again – and this time, those who knew it was AI-generated rated it quite highly and about as favorably as those who believed it was human-made.&lt;/p&gt;
+
+&lt;p&gt;A similar pattern emerged across later experiments involving different musical genres, from hip-hop and &lt;a href="https://osf.io/g7eam/files/v3ck5"&gt;folk&lt;/a&gt; to pop and &lt;a href="https://osf.io/g7eam/files/ety4q"&gt;indie-rock&lt;/a&gt;. &lt;/p&gt;
+
+&lt;p&gt;However, when participants read the lyrics of a song presented as a poem, instead of listening to them set to music, their initial aversion toward AI authorship persisted.&lt;/p&gt;
+
+&lt;p&gt;Why might music be different than poetry?&lt;/p&gt;
+
+&lt;p&gt;Part of the distinction could be due to the fact that music has a remarkable capacity to elicit immediate emotional responses. &lt;a href="https://youtu.be/gJLIiF15wjQ?si=idk5VLteolfomrv5"&gt;A catchy melody&lt;/a&gt; can get stuck in your head, a &lt;a href="https://www.youtube.com/watch?v=VcjzHMhBtf0"&gt;powerful chorus&lt;/a&gt; can give you goosebumps and a &lt;a href="https://www.youtube.com/watch?v=tkOr12AQpnU"&gt;compelling rhythm&lt;/a&gt; can make you want to dance. None of these experiences necessarily requires an appreciation of the humans who created the music. In the moment, a bop may simply be a bop, regardless of who – or what – created it.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=x-P2fILsLH8"&gt;Reading a poem&lt;/a&gt;, on the other hand, often involves interpreting its meaning and contemplating the experiences or intentions of its author. Knowing that a machine generated an intimate reflection on heartbreak might &lt;a href="https://doi.org/10.1037/xge0001889"&gt;fundamentally alter how a reader experiences it&lt;/a&gt;. &lt;/p&gt;
+
+&lt;p&gt;This isn’t to say that listeners don’t care about the stories behind their favorite songs. Instead, the &lt;a href="https://youtube.com/shorts/ayzVJefS4g8?si=758VmoMEom6nNTxB"&gt;immediate pleasure of listening&lt;/a&gt; can temporarily overshadow concerns about where a song came from.&lt;/p&gt;
+
+&lt;h2&gt;Standing out in the streaming crowd&lt;/h2&gt;
+
+&lt;p&gt;Music streaming platforms are taking markedly different approaches to this tension.&lt;/p&gt;
+
+&lt;p&gt;Earlier this year, &lt;a href="https://blog.bandcamp.com/2026/01/13/keeping-bandcamp-human/"&gt;Bandcamp prohibited music&lt;/a&gt; generated entirely or substantially by AI. Deezer labels fully AI-generated music and excludes it from algorithmic recommendations. Meanwhile, &lt;a href="https://newsroom.spotify.com/2026-10-20/prioritizing-human-artistry/"&gt;Spotify&lt;/a&gt; and &lt;a href="https://www.musicbusinessworldwide.com/apple-music-to-slap-on-suno/"&gt;Apple Music&lt;/a&gt; have pursued greater transparency regarding AI’s involvement in music production without imposing comparable blanket bans.&lt;/p&gt;
+
+&lt;p&gt;Tidal initially adopted a less restrictive approach, cutting off royalties over the summer in an effort to discourage uploads. &lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"&gt;This measure didn’t sufficiently slow the influx&lt;/a&gt;, but the platform’s subsequent decision to ban AI music altogether may represent something beyond an attempt to manage an unwieldy catalog.&lt;/p&gt;
+
+&lt;p&gt;For years, Tidal has sought to differentiate itself from its considerably larger competitors through superior sound quality and an artist-first identity. It now has an opportunity to differentiate itself along another dimension: the authenticity of its music.&lt;/p&gt;
+
+&lt;p&gt;In an industry where competing services offer largely overlapping catalogs, the absence of AI content could itself become a selling point. Tidal’s decision may also help strengthen its relationships with musicians, reassure consumers who are concerned about AI and communicate a broader commitment to the value of human artistry.&lt;/p&gt;
+
+&lt;h2&gt;Where does human creativity end?&lt;/h2&gt;
+
+&lt;p&gt;Of course, enforcing such a policy presents considerable challenges.&lt;/p&gt;
+
+&lt;p&gt;Musicians have long incorporated &lt;a href="https://pitchfork.com/features/article/how-auto-tune-revolutionized-the-sound-of-popular-music/"&gt;new technologies&lt;/a&gt; into their creative processes. Plus, there is an important distinction between an artist using AI to assist with production and someone generating an entire song from a written prompt.&lt;/p&gt;
+
+&lt;p&gt;To that end, Tidal’s new policy still permits AI-assisted music under certain conditions. To identify entirely AI-generated recordings, the company uses audio detection technology, alongside information supplied by music distributors.&lt;/p&gt;
+
+&lt;p&gt;But even these distinctions can get messy. &lt;a href="https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy?utm_source=chatgpt.com"&gt;Tidal acknowledges&lt;/a&gt; that a musician who supplies their own recorded vocals to an AI music generator could still have the resulting recording flagged.&lt;/p&gt;
+
+&lt;p&gt;Overall, as AI becomes increasingly embedded in music production, appreciating musicianship may involve more than appreciating music. The two have historically gone hand in hand, but AI is forcing more and more listeners – and the companies that serve them – to reckon with the distinction.&lt;/p&gt;&lt;img src="https://counter.theconversation.com/content/298325/count.gif" alt="The Conversation" width="1" height="1" /&gt;
+&lt;p class="fine-print"&gt;&lt;em&gt;&lt;span&gt;Andrew Edelblum does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;</content>
+    <summary>People overwhelmingly say they favor human-made music. But experiments suggest that actually listening to AI-generated songs can soften that preference.</summary>
+    <author>
+      <name>Andrew Edelblum, Assistant Professor of Marketing, University of Dayton</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/profiles/andrew-edelblum-1446269"/>
+    </author>
+    <rights>Licensed as Creative Commons – attribution, no derivatives.</rights>
+  </entry>
+<entry>
+    <id>tag:theconversation.com,2011:article/299420</id>
+    <published>2026-12-18T16:19:50Z</published>
+    <updated>2026-12-18T16:19:50Z</updated>
+    <link rel="alternate" type="text/html" href="https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420"/>
+    <title>AI is changing the cybersecurity threats facing Canada. Is the country ready?</title>
+    <content type="html">&lt;p&gt;What would happen if a cyberattack knocked out the services Canadians rely on every day? Banking, communications, utilities and other essential services could all be affected by a major digital disruption. &lt;/p&gt;
+
+&lt;p&gt;That possibility is behind a &lt;a href="https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735"&gt;new cybersecurity checklist&lt;/a&gt; from the federal government, which urges households to prepare by keeping emergency cash on hand, backing up important files offline and writing down phone numbers in case the internet goes down. &lt;/p&gt;
+
+&lt;p&gt;That advice has understandably made some people anxious. It’s a reminder of just how much of everyday life depends on digital services. How prepared is Canada for a growing cyber threat, and are individual precautions enough? &lt;/p&gt;
+
+&lt;p&gt;There is no reason to panic. The government is not saying that digital services are about to be disrupted. They are saying that they &lt;em&gt;can&lt;/em&gt; be disrupted, and that recognizing that possibility and taking reasonable precautions is prudent. &lt;/p&gt;
+
+&lt;p&gt;When the threat landscape changes, we expect a transparent and accountable government to inform the public and tell them what to do to better prepare themselves and that is exactly what our government is doing.&lt;/p&gt;
+
+&lt;h2&gt;A plan for cyber resilience&lt;/h2&gt;
+
+&lt;p&gt;The household checklist is only one part of a broader government response. On the same day the checklist was published, the federal government published its &lt;a href="https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/ctn-pln-strngthn-cybr-rslnc-en.aspx"&gt;Action Plan to Strengthen Canadian Cyber Resilience&lt;/a&gt;. &lt;/p&gt;
+
+&lt;p&gt;The plan has four focus areas: federal government systems, Canada’s critical infrastructure sectors, other sectors and jurisdictions that don’t follow under the previous two and individual Canadians.&lt;/p&gt;
+
+
+
+&lt;p&gt;The first area focuses on upgrading government’s cyber defences. The second addresses Canada’s four federally regulated sectors: finance, energy, transportation and telecommunication. &lt;/p&gt;
+
+&lt;p&gt;The third covers institutions that don’t fall under the previous two, including provincial and territorial governments, Indigenous partners and industries that are not regulated under federal mandate. The fourth focuses on individuals and households. &lt;/p&gt;
+
+&lt;h2&gt;What has changed?&lt;/h2&gt;
+
+&lt;p&gt;Why is this action plan and the warnings within it necessary now? Has the threat landscape of cybersecurity suddenly changed? Are we all of a sudden more vulnerable than before?  &lt;/p&gt;
+
+&lt;p&gt;It’s not as though &lt;a href="https://www.cyber.gc.ca/en/guidance/state-sponsored-espionage-and-threats-critical-infrastructure"&gt;state-sponsored attackers&lt;/a&gt;, &lt;a href="https://www.cyber.gc.ca/en/guidance/national-cyber-threat-assessment-2027-2028"&gt;organized cybercriminals or individual hackers&lt;/a&gt; have just found out about Canada’s critical infrastructure overnight. These assets have always been attractive targets for attackers, whether for espionage, monetary gain or disruption. &lt;/p&gt;
+
+&lt;p&gt;Our systems have always had hidden vulnerabilities. The threat of such underlying vulnerabilities being exploited has always been there. What has changed is the risk profile. &lt;/p&gt;
+
+&lt;p&gt;In institutional cybersecurity, we identify potential risks and assess them according to two factors: likelihood and consequence. Likelihood refers to the probability of a successful attack by exploiting an underlying vulnerability. Consequence refers to the potential impact if that attack succeeds. Organizations then use these assessments to determine which risks require what level of mitigation and what measures are needed to lower the risk.&lt;/p&gt;
+
+&lt;p&gt;And this is an iterative approach. As the technologies evolve and new vulnerabilities are discovered, the risk assessment is updated and the mitigating solutions are reconsidered. Canada has been able to manage its institutional cybersecurity well over the years with this pragmatic &lt;a href="https://www.canada.ca/en/treasury-board-secretariat/corporate/risk-management/guide-integrated-risk-management.html"&gt;risk management approach&lt;/a&gt;. &lt;/p&gt;
+
+&lt;p&gt;But the threat environment is evolving. We have many of the same systems and underlying vulnerabilities, but attackers now have a powerful tool in their toolbox: artificial intelligence. &lt;a href="https://www.cbc.ca/news/politics/ai-cyberattacks-report-9.7462628"&gt;AI is making the cyberattacks&lt;/a&gt; much easier, faster and cheaper to carry out.&lt;/p&gt;
+
+&lt;p&gt;The federal government’s &lt;a href="https://www.cyber.gc.ca/en/guidance/national-cyber-threat-assessment-2027-2028"&gt;National Cyber Threat Assessment&lt;/a&gt; warns that increasingly autonomous AI agents could allow attackers to conduct operations at a scale and speed that outpaces traditional defensive responses. This threat assessment is what has prompted the action plan and the associated preparedness checklist.&lt;/p&gt;
+
+&lt;h2&gt;An action plan needs investment&lt;/h2&gt;
+
+&lt;p&gt;Having a plan to strengthen Canada’s cyber defences is a good step in the right direction, but having adequate resources and institutional capacity to actually put it into practice is the key to achieve the desired cyber resilience.&lt;/p&gt;
+
+&lt;p&gt;Doing cybersecurity properly is &lt;a href="https://www.cira.ca/en/resources/documents/cybersecurity/2026-cira-cybersecurity-survey/"&gt;difficult and expensive for most organizations&lt;/a&gt;. Many have considerable catching up to do after years of treating cybersecurity like an afterthought. &lt;/p&gt;
+
+&lt;p&gt;A culture of “if not broken why fix it” has contributed to the problem. Cybersecurity has often been treated as a cost rather than an investment, with many organizations &lt;a href="https://www.ey.com/en_us/ciso/cybersecurity-study-c-suite-disconnect"&gt;prioritizing functionality or revenue-generating activities over security&lt;/a&gt;. &lt;/p&gt;
+
+&lt;p&gt;But as AI is making cyberattacks more severe, organizations can no longer afford to put off those investments.&lt;/p&gt;
+
+&lt;p&gt;Now that we are here, how will these organizations be supported? What resources will be made available to help them strengthen their defences? How will the required structural changes within these organizations be mandated and enforced?&lt;/p&gt;
+
+&lt;p&gt;The government needs to address not only its own cybersecurity capabilities, but also the capacity of organizations across the country to protect the services Canadians depend on.&lt;/p&gt;
+
+
+
+&lt;h2&gt;Cybersecurity is a shared responsibility&lt;/h2&gt;
+
+&lt;p&gt;Much of what is in the &lt;a href="https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist"&gt;Digital Disruption Checklist&lt;/a&gt; consists of responsible, prudent things we should have been taking all along. Enabling multi-factor authentication, have offline backups and updating the software of our devices is what we call “&lt;a href="https://www.cyber.gc.ca/en/guidance/cyber-hygiene"&gt;cyber hygiene&lt;/a&gt;.”&lt;/p&gt;
+
+&lt;p&gt;Even the recommendation to keep cash at home is not new. The federal government’s 2012 &lt;a href="https://publications.gc.ca/collections/collection_2012/sp-ps/PS4-26-1-1-2012-eng.pdf"&gt;Emergency Preparedness Guide&lt;/a&gt; already recommended it as part of an emergency kit.&lt;/p&gt;
+
+&lt;p&gt;These are sensible precautions, and households should take them seriously. But individual preparedness cannot compensate for inadequate institutional cybersecurity and years of neglect in many organizations. Canadians cannot personally secure their sensitive health information or other sensitive data they have entrusted to small and medium organizations, most of them not federally regulated. &lt;/p&gt;
+
+&lt;p&gt;Securing the digital systems Canadians rely on rests with the organizations that operate those systems and the governments responsible for regulating them. So, Canadians have a lot of questions. We need more information about how soon systems are mandated to upgrade their defences. What will compliance look like for other sectors not under the purview of the federal government? How much funding is attached to the plan to support all organizations?&lt;/p&gt;&lt;img src="https://counter.theconversation.com/content/299420/count.gif" alt="The Conversation" width="1" height="1" /&gt;
+&lt;p class="fine-print"&gt;&lt;em&gt;&lt;span&gt;Atefeh (Atty) Mashatan is a Canada research Chair and Associate Professor at the Ted Rogers School of Information Technology Management at the Toronto Metropolitan University. She receives funding from Natural Sciences and Engineering Research Council of Canada, Social Sciences and Humanities Research Council of Canada, and Canada Foundation for Innovation.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;</content>
+    <summary>AI is making cyberattacks faster and easier to launch. Ottawa’s new action plan is welcome, but protecting essential services requires more than household preparedness.</summary>
+    <author>
+      <name>Atefeh (Atty) Mashatan, Canada Research Chair and Associate Professor, Toronto Metropolitan University</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/profiles/atefeh-atty-mashatan-2632121"/>
+    </author>
+    <rights>Licensed as Creative Commons – attribution, no derivatives.</rights>
+  </entry>
+<entry>
+    <id>tag:theconversation.com,2011:article/295536</id>
+    <published>2026-12-18T13:31:36Z</published>
+    <updated>2026-12-18T13:31:36Z</updated>
+    <link rel="alternate" type="text/html" href="https://theconversation.com/ai-can-help-humanity-but-not-without-the-humanities-295536"/>
+    <title>AI can help humanity – but not without the humanities</title>
+    <content type="html">&lt;figure&gt;&lt;img src="https://images.theconversation.com/files/778814/original/file-20261215-63-mi6gle.jpg?ixlib=rb-4.1.1&amp;amp;rect=0%2C82%2C985%2C656&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=1050&amp;amp;h=700&amp;amp;fit=crop" /&gt;&lt;figcaption&gt;&lt;span class="caption"&gt;&amp;#39;The Young Cicero Reading,&amp;#39; by 15th-century painter Vincenzo Foppa.&lt;/span&gt; &lt;span class="attribution"&gt;&lt;a class="source" href="https://commons.wikimedia.org/wiki/File:The_Young_Cicero_Reading.jpg"&gt;Wallace Collection/Web Gallery of Art via Wikimedia Commons&lt;/a&gt;&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;The major problems that face humankind require a renewed focus on the humanities and liberal arts.&lt;/p&gt;
+
+&lt;p&gt;This statement might come as a surprise amid an artificial intelligence “revolution.” Tech executives often boast that AI breakthroughs will usher in a new era of progress. OpenAI CEO Sam Altman has &lt;a href="https://ia.samaltman.com/"&gt;asserted that AI will solve&lt;/a&gt; &lt;a href="https://www.technologyreview.com/2026/11/09/1148166/the-climate-case-for-ai-has-not-been-made/"&gt;climate change&lt;/a&gt;. &lt;a href="https://darioamodei.com/post/we-must-pace-the-frontier"&gt;Dario Amodei&lt;/a&gt; of Anthropic and &lt;a href="https://www.cbsnews.com/news/artificial-intelligence-google-deepmind-ceo-demis-hassabis-60-minutes-transcript/"&gt;Demis Hassabis&lt;/a&gt; of Isomorphic Labs suggest that AI could help cure most, if not all, diseases sometime over the next decade.&lt;/p&gt;
+
+&lt;p&gt;As a &lt;a href="https://www.rit.edu/directory/lgtghs-lawrence-torcello"&gt;philosophy professor&lt;/a&gt; at a technological institution, I recognize the importance of science and engineering for humanity. The liberal arts, however, prepare students to meet global challenges in a way that the sciences and technology alone cannot. &lt;/p&gt;
+
+&lt;p&gt;Developments in AI compel us to think more deeply about what it means to be human – an essential question of the humanities. Philosopher and legal advocate Marcus Tullius Cicero first conceived of humanistic education over 2,000 years ago, and its purpose seems even more urgent today.&lt;/p&gt;
+
+&lt;h2&gt;Visions of good government&lt;/h2&gt;
+
+&lt;p&gt;Cicero lived from 106-43 B.C.E. and witnessed one of the most turbulent episodes of history: the &lt;a href="https://www.mpm.edu/research-collections/anthropology/anthropology-collections-research/mediterranean-oil-lamps/roman-empire-brief-history"&gt;collapse of the Roman Republic&lt;/a&gt; and the beginning of Rome’s transformation into an autocratic empire. &lt;/p&gt;
+
+&lt;p&gt;A Roman senator and statesman, he advocated republican government, with political authority distributed among elected public officials, an aristocratic Senate and popular assemblies. After Julius Caesar’s assassination, Cicero &lt;a href="https://iep.utm.edu/cicero-roman-philosopher/#H1"&gt;attempted to restore the Republic&lt;/a&gt; and &lt;a href="https://www.attalus.org/cicero/philippics.html"&gt;ridiculed Mark Antony&lt;/a&gt;, Caesar’s former lieutenant, for his personal excesses, criminality and tyrannical attempts to grab power. Cicero was eventually murdered as part of a political pact between Antony and his allies.&lt;/p&gt;
+
+&lt;p&gt;But many of Cicero’s writings and speeches survived. His &lt;a href="https://www.attalus.org/info/republic.html"&gt;ideas on government&lt;/a&gt; &lt;a href="https://global.oup.com/academic/product/cicero-9780199684922?cc=us&amp;amp;lang=en&amp;amp;"&gt;influenced the development of modern liberal democracy&lt;/a&gt;, including &lt;a href="http://dx.doi.org/10.2139/ssrn.4892494"&gt;the framers of the U.S. Constitution&lt;/a&gt;.&lt;/p&gt;
+
+&lt;figure class="align-center zoomable"&gt;
+            &lt;a aria-label="Zoomable image" href="https://images.theconversation.com/files/778818/original/file-20261215-63-ywev3t.png?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=1000&amp;amp;fit=clip"&gt;&lt;img alt="A few dozen men in white togas sit in a circular room as one of them stands to deliver an address, and one sits by himself in a corner." src="https://images.theconversation.com/files/778818/original/file-20261215-63-ywev3t.png?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/778818/original/file-20261215-63-ywev3t.png?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=390&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/778818/original/file-20261215-63-ywev3t.png?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=390&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/778818/original/file-20261215-63-ywev3t.png?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=390&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/778818/original/file-20261215-63-ywev3t.png?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=491&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/778818/original/file-20261215-63-ywev3t.png?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=491&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/778818/original/file-20261215-63-ywev3t.png?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=491&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;&lt;/a&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;A fresco by 19th-century painter Cesare Maccari depicts Cicero giving a speech in the Roman Senate to denounce Catiline, a Roman politician, for conspiring to overthrow the Republic.&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png"&gt;Palazzo Madama/Wikimedia Commons&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;h2&gt;Educating citizens&lt;/h2&gt;
+
+&lt;p&gt;Good government requires effective reasoning, communication and responsible citizenship, which were intimately tied to Cicero’s thinking about the humanities. To him, the Latin word “humanitas” represented an ideal of humanness: the cultivation of compassion, eloquence, intellect and a sense of social responsibility, refined through education. &lt;/p&gt;
+
+&lt;p&gt;He advocated “studia humanitatis,” humanistic studies, to develop those capacities. These included oratory, poetry and philosophy, each of which was broadly defined. For example, poetry also encompassed what would now be called &lt;a href="https://classics.mit.edu/Aristotle/poetics.1.1.html"&gt;history, theater and epic literature&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Like Greek thinkers, Cicero viewed philosophical inquiry as essential. But he insisted that the “artes liberales,” the subjects that nurtured humanitas, &lt;a href="https://www.attalus.org/cicero/deoratore3A.html"&gt;should be studied together&lt;/a&gt;: Eloquence without philosophical substance, he believed, tended more toward harm than good. And philosophy that could not be communicated effectively was of little benefit to society.&lt;/p&gt;
+
+&lt;p&gt;The primary role of education, in Cicero’s view, was not developing specialized skills, but the intellectual, moral and social development of human beings. Like other philosophers, he saw those capacities as even more important than material goods for living well.&lt;/p&gt;
+
+&lt;p&gt;For Cicero, the most crucial benefit of the liberal arts was &lt;a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/1F*.html"&gt;a sense of social and civic duty&lt;/a&gt;. He recognized that to live the kind of lives that are worthy of our humanity, human beings need good social and political organization. The study of the liberal arts, he argued, cultivated the intellectual capacity and moral character required to sustain such a society. Knowledge unchecked by concern for the common good was contrary to human interests.&lt;/p&gt;
+
+&lt;p&gt;Beyond the social and civic advantages, he prized how the humanities can enrich people’s lives directly. In 62 B.C.E., a poet named Aulus Licinius Archias wound up in court, accused of fraudulently claiming Roman citizenship. Cicero &lt;a href="https://www.attalus.org/cicero/archias.html"&gt;delivered a speech defending Archias&lt;/a&gt; – but also the benefits of reading.&lt;/p&gt;
+
+&lt;blockquote&gt; “… no mental employment is so broadening to the sympathies or so enlightening to the understanding. […] this gives stimulus to our youth and diversion to our old age; this adds a charm to success, and offers a haven of consolation to failure. In the home it delights, in the world it hampers not. Through the night-watches, on all our journeying, and in our hours of country ease, it is our unfailing companion.” &lt;/blockquote&gt; 
+
+&lt;h2&gt;A lasting model&lt;/h2&gt;
+
+&lt;p&gt;During the Renaissance, educators looked to ancient thinkers for guidance on how to develop the kind of character necessary to sustain the common good. The Italian poet Petrarch admired Cicero, and scholars inspired by him &lt;a href="https://smarthistory.org/humanism-renaissance-italy"&gt;turned Cicero’s teachings into a formula for humanistic education&lt;/a&gt;.&lt;/p&gt;
+
+&lt;figure class="align-right zoomable"&gt;
+            &lt;a aria-label="Zoomable image" href="https://images.theconversation.com/files/778819/original/file-20261215-63-aci4dr.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=1000&amp;amp;fit=clip"&gt;&lt;img alt="A pale marble bust of a man with thinning hair, wearing heavy tunics." src="https://images.theconversation.com/files/778819/original/file-20261215-63-aci4dr.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=237&amp;amp;fit=clip" srcset="https://images.theconversation.com/files/778819/original/file-20261215-63-aci4dr.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=765&amp;amp;fit=crop&amp;amp;dpr=1 600w, https://images.theconversation.com/files/778819/original/file-20261215-63-aci4dr.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=765&amp;amp;fit=crop&amp;amp;dpr=2 1200w, https://images.theconversation.com/files/778819/original/file-20261215-63-aci4dr.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=600&amp;amp;h=765&amp;amp;fit=crop&amp;amp;dpr=3 1800w, https://images.theconversation.com/files/778819/original/file-20261215-63-aci4dr.jpg?ixlib=rb-4.1.1&amp;amp;q=45&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=961&amp;amp;fit=crop&amp;amp;dpr=1 754w, https://images.theconversation.com/files/778819/original/file-20261215-63-aci4dr.jpg?ixlib=rb-4.1.1&amp;amp;q=30&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=961&amp;amp;fit=crop&amp;amp;dpr=2 1508w, https://images.theconversation.com/files/778819/original/file-20261215-63-aci4dr.jpg?ixlib=rb-4.1.1&amp;amp;q=15&amp;amp;auto=format&amp;amp;w=754&amp;amp;h=961&amp;amp;fit=crop&amp;amp;dpr=3 2262w" sizes="(min-width: 1466px) 754px, (max-width: 599px) 100vw, (min-width: 600px) 600px, 237px"&gt;&lt;/a&gt;
+            &lt;figcaption&gt;
+              &lt;span class="caption"&gt;A bust of Cicero in Rome’s Capitoline Museums.&lt;/span&gt;
+              &lt;span class="attribution"&gt;&lt;a class="source" href="https://commons.wikimedia.org/wiki/File:Marek_Tuliiusz_Cyceron.jpg"&gt;Augurmm/Wikimedia Commons&lt;/a&gt;, &lt;a class="license" href="http://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA&lt;/a&gt;&lt;/span&gt;
+            &lt;/figcaption&gt;
+          &lt;/figure&gt;
+
+&lt;p&gt;As time went on, much of the liberal arts came to center on critical thinking and ethics, trained through philosophy; writing and empathy, developed through studying language and literature; and the capacity to identify social and political patterns, taught through history and social science. &lt;/p&gt;
+
+&lt;p&gt;Thus Cicero’s thinking about how the liberal arts can prepare people for social and civic life, while also enriching their private lives, stays with us today. And, I believe, it has become all the more important.&lt;/p&gt;
+
+&lt;p&gt;AI cannot enjoy music for us, appreciate the arts for us, or experience our thoughts for us, any more than one person can do for another. In short, AI cannot experience our lives for us, nor interpret their meaning. Education’s worth is not based exclusively on intellectual and creative “outputs,” but on the cultivation of the human beings who experience and ponder them.&lt;/p&gt;
+
+&lt;p&gt;Nor can AI decide the values that guide people’s lives and society’s decisions. Solving problems sometimes requires technological advances, but those mean nothing without ethical and political insights guiding their use. As Cicero &lt;a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/1F*.html"&gt;wrote in his treatise “De Officiis&lt;/a&gt;,” “the duties prescribed by justice,” such as obligations toward other people, “must be given precedence over the pursuit of knowledge.”&lt;/p&gt;
+
+&lt;p&gt;Take climate change. Many technologies to address it &lt;a href="https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/"&gt;are already available&lt;/a&gt;, including renewable energy, advancements in energy efficiency, and energy storage. The more stubborn challenge has been summoning &lt;a href="https://theconversation.com/limiting-global-warming-to-2-c-the-philosophy-and-the-science-32074"&gt;the political will and moral fortitude to actually act&lt;/a&gt; on the problem. &lt;/p&gt;
+
+&lt;p&gt;On the medical front, vaccine hesitancy &lt;a href="https://www.theatlantic.com/health/2026/11/measles-elimination-status-endemic-kennedy/689450/"&gt;encouraged by some politicians&lt;/a&gt; has led to the deaths of several children from measles, which had previously been &lt;a href="https://theconversation.com/us-loses-measles-elimination-status-an-epidemiologist-explains-what-it-will-take-to-regain-it-296664"&gt;eliminated in the United States&lt;/a&gt; in 2000. AI may well prove useful in developing effective vaccines, but their usefulness depends on informed political guidance and public health leadership – both of which require precisely the capacities Cicero understood humanistic studies to cultivate.&lt;/p&gt;
+
+&lt;p&gt;There is a certain irony when universities make cuts to liberal arts programs while stating their commitments to addressing global challenges. From &lt;a href="https://theconversation.com/bad-beliefs-misinformation-is-factually-wrong-but-is-it-ethically-wrong-too-196551"&gt;disinformation&lt;/a&gt; to &lt;a href="https://theconversation.com/why-tyranny-could-be-the-inevitable-outcome-of-democracy-126158"&gt;authoritarianism&lt;/a&gt;, or the dangers of AI itself, those challenges require human responses. &lt;/p&gt;
+
+&lt;p&gt;Even if AI were to someday meet or exceed human general intelligence, the humanities foster capacities that will always be necessary: to make meaning, &lt;a href="https://aeon.co/essays/a-good-sceptic-has-more-than-doubt-and-less-than-certainty"&gt;to exercise judgment&lt;/a&gt;, to govern ourselves and to pursue happiness. “Humanitas,” I would argue, remains the ultimate purpose of education meant to promote the flourishing of human life.&lt;/p&gt;&lt;img src="https://counter.theconversation.com/content/295536/count.gif" alt="The Conversation" width="1" height="1" /&gt;
+&lt;p class="fine-print"&gt;&lt;em&gt;&lt;span&gt;Lawrence Torcello does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;</content>
+    <summary>Cicero, the Roman statesman who defined ‘the humanities,’ couldn’t have foreseen AI. But it’s made the liberal arts even more important.</summary>
+    <author>
+      <name>Lawrence Torcello, Professor and Chair of Philosophy, Rochester Institute of Technology</name>
+      <foaf:homepage rdf:resource="https://theconversation.com/profiles/lawrence-torcello-100404"/>
+    </author>
+    <rights>Licensed as Creative Commons – attribution, no derivatives.</rights>
+  </entry>
+</feed>

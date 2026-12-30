@@ -1,0 +1,40 @@
+<figure class="figure" data-stepper aria-labelledby="fig-ap-title" aria-describedby="fig-ap-desc">
+  <h3 id="fig-ap-title">{{ data.titolo|local }}</h3>
+  <p id="fig-ap-desc">{% tr 'Punteggio complessivo' %} <strong class="num">{{ data.punteggio.ottenuto }} {% tr 'su' %} {{ data.punteggio.massimo }}</strong> ({{ data.punteggio.punti_per_problema }} {% tr 'punti per problema), livello' %} {{ data.punteggio.livello|local }}{% tr '; la soglia per l\'oro era' %} {{ data.punteggio.soglia_oro }}{% tr '. Tre problemi risolti da AlphaProof (due di algebra, uno di teoria dei numeri), uno da AlphaGeometry 2 (geometria, problema 4), due di combinatoria non risolti.' %}</p>
+  <ul class="cells" aria-label="{% tr 'I sei problemi' %}">
+    {% for c in data.celle %}
+    <li class="cell {{ c.esito }}">
+      <span class="mark" aria-hidden="true">{% if c.esito == "alphaproof" %}✓{% elif c.esito == "alphageometry2" %}◆{% else %}✕{% endif %}</span>
+      <span class="area">{{ c.area|local }}</span>
+      <span class="state">{{ c.etichetta|local }}</span>
+      {% if c.nota %}<span>{{ c.nota|local }}</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  <div class="table-wrap">
+    <table>
+      <caption class="visually-hidden">{% tr 'Tempi e intervento umano' %}</caption>
+      <thead><tr><th scope="col">{% tr 'Chi' %}</th><th scope="col">{% tr 'Tempo' %}</th><th scope="col">{% tr 'Nota' %}</th></tr></thead>
+      <tbody>{% for t in data.tempi %}<tr><th scope="row">{{ t.chi|local }}</th><td>{{ t.valore|local }}</td><td>{{ t.nota|local }}</td></tr>{% endfor %}</tbody>
+    </table>
+  </div>
+  <p><strong>{% tr 'Intervento umano:' %}</strong> {{ data.intervento_umano|local }}</p>
+
+  <h3>{% tr 'Dal testo alla verifica' %}</h3>
+  <div class="actions" data-step-controls hidden>
+    <button type="button" class="btn small primary" data-play>{% tr 'Mostra il percorso' %}</button>
+    <button type="button" class="btn small" data-prev>{% tr 'Passo precedente' %}</button>
+    <button type="button" class="btn small" data-next>{% tr 'Passo successivo' %}</button>
+    <button type="button" class="btn small" data-reset>{% tr 'Ricomincia' %}</button>
+  </div>
+  <ol class="pipeline static">
+    {% for p in data.percorso %}<li data-step="{{ p.passo|local }}"><span class="step-n">{% tr 'Passo' %} {{ forloop.counter }}</span><br><strong>{{ p.passo|local }}</strong><br><span>{{ p.spiegazione|local }}</span></li>{% endfor %}
+  </ol>
+  <p class="visually-hidden" aria-live="polite" data-step-live></p>
+
+  <figcaption>
+    <strong>{% tr 'Limiti.' %}</strong> {{ data.limiti|local }}
+    <br><strong>{% tr 'Fonti dei dati' %}</strong> {% tr '(versione' %} {{ data.versione }}{% tr ', aggiornata il' %} {{ data.aggiornato_il }}):
+    {% for f in data.fonti %}<a href="{{ f.url }}" rel="noopener">{{ f.editore }}, {{ f.data }}</a> ({{ f.usata_per|local }}){% if not forloop.last %}; {% endif %}{% endfor %}.
+  </figcaption>
+</figure>

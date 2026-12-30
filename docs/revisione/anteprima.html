@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI News — Proposta per la prima pagina</title>
+<style>
+@font-face{font-family:Inter;src:url(../../static/fonts/inter-vf.woff2)}
+@font-face{font-family:Fraunces;src:url(../../static/fonts/fraunces-vf-italic.woff2);font-style:italic}
+*{box-sizing:border-box}
+:root{--accent:#ff7849;--paper:#f8f8f5;--ink:#13151d;--line:#d5d6d7;--mono:ui-monospace,'Liberation Mono',monospace}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+button{color:inherit;font:inherit;cursor:pointer;background:none;border:0;padding:0}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+:focus-visible{outline:3px solid #5997ff;outline-offset:4px}
+.wrap{width:min(88%,1280px);margin:auto}
+.dark{color:#fafaff;background:radial-gradient(ellipse at 79% 57%,#1d2246 0%,#101324 27%,transparent 50%),#0c0e16;overflow:hidden}
+header,.links,.brand,.date,.top,.actions,.meta,.reading,.key,.info,.stage,.rotate,.index{display:flex;align-items:center}
+header{height:82px;justify-content:space-between;border-bottom:1px solid #ffffff26;gap:40px}
+.brand{font-size:29px;font-weight:720;letter-spacing:-1.9px;white-space:nowrap;gap:11px}
+.brand svg{height:37px;width:43px;color:var(--accent)}
+.links{gap:34px;font-size:14px;color:#c5c6cf;font-weight:520}
+.links a{position:relative}
+.links .on{color:white}
+.on:after{content:'';position:absolute;bottom:-13px;height:2px;left:0;right:0;background:var(--accent)}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.top{gap:22px;font-size:14px}
+.top a{display:flex;align-items:center;gap:8px}
+.top a:last-child{padding-left:22px;border-left:1px solid #ffffff36}
+.date{justify-content:space-between;gap:12px;padding-top:21px;color:#c4c6d5;font-size:13px}
+
+.date a,.key,.index,.rotate,.label,.num,.stamp{font:500 12px/1.4 var(--mono);letter-spacing:.085em;text-transform:uppercase}
+.date a{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.045em}
+.date i{width:7px;height:7px;border-radius:50%;background:#79e6b2;box-shadow:0 0 0 4px #79e6b212}
+.hero{display:grid;grid-template-columns:52% 48%;align-items:center;gap:0;position:relative;padding:54px 0 59px}
+.lead{position:relative;z-index:1}
+.key{color:#c7c9d6;gap:14px}
+.key strong,.num{color:#ff8964}
+.key:before{content:'';width:24px;height:2px;background:var(--accent)}
+.key span{height:12px;width:1px;background:#ffffff4f}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(50px,5.08vw,77px);line-height:1.02;letter-spacing:-.062em;font-weight:550;margin:23px 0}
+h1 em{font-family:Fraunces,Georgia,serif;letter-spacing:-.053em;font-weight:410}
+.summary{max-width:535px;font-size:clamp(17px,1.34vw,20px);color:#dadbe5;line-height:1.53;letter-spacing:-.01em}
+.meta{gap:11px;flex-wrap:wrap;color:#b9bdcf;font-size:13px;margin:21px 0 29px}
+.meta a{font-weight:550;color:white}
+.meta span:before{content:'·';margin-right:11px}
+.actions{gap:24px}
+.cta{display:inline-flex;align-items:center;gap:22px;background:var(--accent);border-radius:8px;padding:14px 21px;color:#11121a;font-size:15px;font-weight:650}
+.cta:hover{background:#ff986e;text-decoration:none}
+.actions button{display:inline-flex;align-items:center;gap:9px;font-weight:500;font-size:14px;padding:12px 0}
+button:hover{opacity:.8}
+[aria-pressed=true] svg{fill:var(--accent);stroke:var(--accent)}
+figure{position:absolute;right:-2.7%;width:55%;top:2%;bottom:5%;display:grid;grid-template-rows:minmax(0,1fr) auto}
+canvas{display:block;width:100%;height:100%;min-height:0}
+.index{justify-content:space-between;color:#acb2cc;font-size:11px;letter-spacing:.07em;margin:0 5% 0 13%}
+.num{font-size:11px;margin-right:12px}
+.rotate{gap:8px;color:#e5e6f4;font-size:11px;min-height:40px}
+.rotate .icon{width:17px}
+.reading{justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:31px 0 23px}
+h2{font-size:clamp(29px,2.52vw,38px);font-weight:580;letter-spacing:-.05em}
+.stage{gap:19px}
+.label{font-size:11px;color:#545665}
+.levels{display:flex;align-items:stretch;background:#e8e9e9;border-radius:30px;padding:4px}
+.levels button{min-height:37px;padding:0 22px;font-size:14px;font-weight:540;border-radius:26px}
+.levels button[aria-pressed=true]{background:#161925;color:#fff}
+.details{display:grid;grid-template-columns:1.03fr 1fr .95fr;padding:30px 0 42px;gap:0}
+.details section{padding:0 10%;border-left:1px solid var(--line)}
+.details section:first-child{padding-left:0;border-left:none}
+.details section:last-child{padding-right:0}
+.info{gap:12px;margin:0 0 12px;line-height:1.2}
+.info b{font:500 13px var(--mono);color:#676980}
+.info h3{font-size:20px;letter-spacing:-.035em;font-weight:630}
+.info svg{width:22px;height:22px;color:#4e54bf}
+section:last-child .info svg{color:#c54a1d}
+.details p{color:#474957;font-size:16px;line-height:1.62}
+.details a{display:inline-block;font-size:14px;margin-top:12px;text-decoration:underline;text-underline-offset:5px}
+footer{border-top:1px solid var(--line);padding:18px 0 35px;color:#595c6a;display:flex;justify-content:space-between;gap:15px;font-size:13px}
+#savedList{margin-top:24px;border:1px solid var(--line);border-radius:10px;padding:16px 21px}
+#savedList a{text-decoration:underline}
+[hidden]{display:none!important}
+@media(max-width:1000px){
+.wrap{width:91%}.links{gap:20px}.hero{grid-template-columns:55% 45%}figure{width:49%;right:-2%}.index{margin:0;font-size:10px}.top .opt,.label{display:none}.details section{padding:0 6%}.info h3{font-size:18px}.details p{font-size:15px}.meta{font-size:12px}
+}
+@media(max-width:760px){
+.wrap{width:90%}header{height:auto;display:grid;grid-template-columns:1fr auto;gap:8px;padding:12px 0 0}.brand{font-size:24px;gap:7px}.brand svg{height:29px;width:33px}.top{gap:18px}.top a:last-child{padding-left:16px}.links{grid-column:1/3;grid-row:2;justify-content:space-between;gap:9px;font-size:14px}.links a{padding:8px 0 12px}.on:after{bottom:-1px}
+.date{font-size:11px;padding-top:16px}.date a{font-size:10px;gap:7px}.date .long{display:none}.hero{display:flex;flex-direction:column;align-items:stretch;padding:30px 0 13px}.key{font-size:11px;gap:11px}
+h1{font-size:clamp(37px,9.8vw,56px);line-height:1.04;margin:16px 0}.summary{font-size:16px;line-height:1.47;max-width:100%}.meta{margin:15px 0 20px;font-size:12px;gap:5px 9px}.meta span:last-child{width:100%}.meta span:last-child:before{display:none}.meta span:before{margin-right:9px}.actions{gap:20px}.cta{font-size:14px;padding:13px 15px;gap:14px}
+figure{position:static;width:100%;margin:12px 0 0;height:clamp(258px,72vw,375px)}.index{margin:0;letter-spacing:.04em}.rotate{font-size:10px}.num{font-size:10px;margin-right:7px}
+.reading{align-items:flex-start;flex-direction:column;padding:23px 0 19px;gap:14px}.levels,.stage{width:100%}.levels button{flex:1;padding:0 3px;min-height:40px}
+.details{display:block;padding:0 0 10px}.details section,.details section:first-child{border:0;padding:23px 0}.details section+section{border-top:1px solid var(--line)}.info{margin-bottom:9px}.details p{font-size:16px}footer{flex-direction:column;gap:5px}
+}
+@media(max-width:370px){.date time{font-size:10px}.date a{letter-spacing:0}.cta{gap:8px;padding:12px}.links{font-size:13px}.actions{gap:13px}}
+</style>
+<body>
+<div class="dark"><div class="wrap">
+<header>
+<a href="#" class="brand" aria-label="AI News, torna in alto"><svg viewBox="0 0 44 38" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" aria-hidden="true"><path d="M2 23l4-9M8 28l8-19M14 34L27 4M23 33L34 7M33 28l8-19"/></svg>AI News</a>
+<nav class="links" aria-label="Sezioni"><a href="#" class="on" aria-current="page">Oggi</a><a href="http://127.0.0.1:8000/esplora/">Esplora</a><a href="http://127.0.0.1:8000/dossier/">Dossier</a><a href="http://127.0.0.1:8000/impara/">Impara</a></nav>
+<div class="top">
+<a href="http://127.0.0.1:8000/esplora/" aria-label="Cerca nel sito locale"><svg class="icon" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg></a>
+<a href="http://127.0.0.1:8000/preferenze/" aria-label="Preferenze sul sito locale"><svg class="icon" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg><span class="opt">Interessi</span></a>
+</div></header>
+<div class="date"><time datetime="2026-12-26">Sabato 26 dicembre 2026</time><a href="http://127.0.0.1:8000/fonti/"><i></i>10 fonti <span class="long">· Ultimo controllo</span> · 13:17</a></div>
+<main>
+<article class="hero">
+<div class="lead">
+<div class="key"><strong>In primo piano</strong><span></span>Matematica</div>
+<h1>Gemini e le otto<br>nuove prove<br><em>matematiche</em></h1>
+<p class="summary">Google attribuisce a un gruppo di agenti basati su Gemini otto nuove dimostrazioni. Non precisa per quali prove un programma abbia verificato ogni passaggio.</p>
+<div class="meta"><a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Google Research ↗</a><span>18 dic 2026</span><span>Annuncio del produttore</span></div>
+<div class="actions">
+<a href="#lettura" class="cta" id="read">Leggi la sintesi <svg viewBox="0 0 24 24" class="icon"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+<button id="save" aria-pressed="false" aria-label="Salva nell’anteprima"><svg viewBox="0 0 24 24" class="icon"><path d="M5 4q0-1 1-1h12q1 0 1 1v17l-7-5-7 5z"/></svg><span>Salva</span></button>
+</div></div>
+<figure><canvas id="art" role="img" aria-label="Illustrazione matematica di un nodo a trifoglio. È un motivo grafico, non un risultato dello studio."></canvas>
+<figcaption class="index"><span><span class="num">Fig. 01</span>Nodo a trifoglio</span><button class="rotate" id="spin" aria-label="Ruota il nodo di 45 gradi"><svg class="icon" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-3 7M20 4v7h-7"/></svg>Ruota</button></figcaption></figure>
+</article></main></div></div>
+<div class="wrap">
+<div class="reading" id="lettura" tabindex="-1"><h2>Dentro la notizia</h2>
+<div class="stage"><div class="label">Profondità</div>
+<div class="levels" role="group" aria-label="Livello di lettura"><button aria-pressed="true">In breve</button><button aria-pressed="false">Capire</button><button aria-pressed="false">Tecnico</button></div>
+</div></div>
+<div class="details" aria-live="polite">
+<section><div class="info"><svg class="icon" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg><h3>Cosa cambia</h3></div><p>Google presenta Cogentic, un gruppo di agenti che lavorano insieme su problemi di ricerca. L’annuncio riguarda otto problemi in quattro aree della matematica.</p></section>
+<section><div class="info"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><h3>Perché conta</h3></div><p>Se confermate, alcune prove migliorerebbero risultati fermi da anni. Il passo successivo è capire come sono state controllate.</p></section>
+<section><div class="info"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3zm0 7v4m0 3v.2"/></svg><h3>Cosa resta incerto</h3></div><p>Google cita sia esperti sia Lean 4, un programma di verifica. Non specifica quale controllo sia stato usato per ogni prova.</p></section>
+</div>
+<div style="padding-bottom:32px"><a class="cta" href="http://127.0.0.1:8000/storia/mathematical-proof-discovery-with-gemini-e25e4a/" id="full">Storia e fonti sul sito locale ↗</a></div>
+<footer><span>Anteprima grafica · Edizione del 26 dicembre 2026 · Dati statici</span><a href="http://127.0.0.1:8000/">Confronta con il sito locale ↗</a></footer>
+</div>
+<script>
+const texts=[Array.from(document.querySelectorAll('.details p'),e=>e.textContent),
+['Immagina che un programma proponga una dimostrazione e che un altro cerchi un passaggio che non regge. È un modo per capire come più agenti possono collaborare su una prova.','Trovare una strada promettente e controllare ogni passaggio sono due attività diverse. Una dimostrazione leggibile da un matematico si può anche riscrivere nelle regole precise di Lean 4.','Lean verifica la prova così come è stata scritta. Occorre anche accertare che la domanda tradotta in linguaggio formale coincida con quella originale. Il resoconto di Google non distingue i controlli caso per caso.'],
+['Cogentic usa agenti basati su Gemini. Gli otto problemi riguardano teoria dei numeri, teoria dei giochi, combinatoria e teoria dell’apprendimento. La fonte presenta risultati del proprio gruppo.','Per valutare ogni prova servono l’enunciato esatto, le ipotesi e il miglior risultato precedente. Nei casi con lavori contemporanei la priorità va verificata confrontando le rispettive versioni.','Per ciascuna prova occorre distinguere la revisione di esperti dal controllo formale in Lean 4. La fonte non associa i due metodi ai singoli risultati e non indica una revisione paritaria su rivista.']];
+const levels=[...document.querySelectorAll('.levels button')];
+levels.forEach((button,k)=>button.onclick=()=>{
+ document.getElementById('full').search='?livello='+['breve','capire','tecnico'][k];
+ levels.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ document.querySelectorAll('.details p').forEach((p,i)=>p.textContent=texts[k][i])
+});
+const save=document.getElementById('save');
+save.onclick=()=>{
+ let active=save.getAttribute('aria-pressed')==='false';
+ save.setAttribute('aria-pressed',String(active));save.querySelector('span').textContent=active?'Salvata':'Salva';
+ save.setAttribute('aria-label',active?'Rimuovi dai salvati dell’anteprima':'Salva nell’anteprima');
+ try{sessionStorage.setItem('saved-in-preview',active?'y':'n')}catch{}
+};
+try{if(sessionStorage.getItem('saved-in-preview')==='y')save.click()}catch{}
+</script>
+<script>
+const cv=document.getElementById('art'),ctx=cv.getContext('2d');
+const {sin,cos,PI,hypot}=Math, tau=2*PI;
+const unit=v=>v.map(x=>x/hypot(...v));
+const cross=([x,y,z],[a,b,c])=>[y*c-z*b,z*a-x*c,x*b-y*a];
+let turn=0;
+function draw(){
+ const w=cv.clientWidth,h=cv.clientHeight,r=Math.min(2.5,Math.max(2,window.devicePixelRatio));
+ if(!h||!w)return;
+ cv.width=w*r;cv.height=h*r;ctx.scale(r,r);
+ let seed=93210;function random(){seed=(seed*16807)%2147483647;return seed/2147483647}
+ const tilt=-.36+turn, roll=-.41, yaw=.25;
+ function rotate([x,y,z]){
+ let X=x*cos(roll)-y*sin(roll),Y=x*sin(roll)+y*cos(roll),
+ Z=z*cos(tilt)+Y*sin(tilt);
+ return [X*cos(yaw)+Z*sin(yaw),Y*cos(tilt)-z*sin(tilt),Z*cos(yaw)-X*sin(yaw)]
+ }
+ const n=420,m=80,mesh=[];
+ let xmin=10,xmax=-10,ymin=10,ymax=-10;
+ for(let i=0;i<n;i++){
+ let t=tau*i/n,a=[sin(t)+2*sin(2*t),cos(t)-2*cos(2*t),-1.08*sin(3*t)],
+ T=unit([cos(t)+4*cos(2*t),-sin(t)+4*sin(2*t),-3.24*cos(3*t)]),
+ N=unit([-T[1],T[0],0]),B=cross(T,N);
+ const row=[];
+ for(let j=0;j<m;j++){
+ let q=tau*j/m,V=N.map((v,k)=>cos(q)*v+sin(q)*B[k]), [nx,ny,nz]=rotate(V),
+ [x,y,z]=rotate(a.map((p,k)=>p+.805*V[k]));
+ xmin=Math.min(xmin,x);xmax=Math.max(xmax,x);ymin=Math.min(ymin,y);ymax=Math.max(ymax,y);
+ row.push({x,y,z,nx,ny,nz});
+ }
+ mesh.push(row)
+ }
+ const scale=Math.min(w*.92/(xmax-xmin),h*.94/(ymax-ymin)),cx=w*.515,cy=h*.517;
+ for(const row of mesh)for(const p of row){p.x=cx+(p.x-(xmin+xmax)/2)*scale;p.y=cy+(p.y-(ymin+ymax)/2)*scale}
+ const orbit=(a,b,t,offset)=>[cx+a*cos(t)*cos(offset)-b*sin(t)*sin(offset),cy+a*cos(t)*sin(offset)+b*sin(t)*cos(offset)];
+ function stroke(points,color,weight=1){
+ ctx.beginPath();for(let i=0;i<points.length;i++){const p=points[i];ctx.lineTo(p[0],p[1])}ctx.strokeStyle=color;ctx.lineWidth=weight;ctx.stroke()
+ }
+ function dot(x,y,r,c){ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.fillStyle=c;ctx.fill()}
+ for(let i=0;i<1300;i++){
+ const x=random()*w,y=random()*h;
+ dot(x,y,random()*.72,'rgba(184,198,255,'+random()*.6+')')
+ }
+ for(let x=w*.095;x<w;x+=w*.21)for(let y=h*.125;y<h;y+=h*.255){
+ stroke([[x-3,y],[x+3,y]],'#c0d0ff75',.7);stroke([[x,y-3],[x,y+3]],'#c0d0ff75',.7);
+ }
+ const arc=t=>orbit(w*.488,h*.27,t,-.44);
+ function arcPart(t1,t2,color){let pts=[];for(let i=0;i<=200;i++)pts.push(arc(t1+(t2-t1)*i/200));stroke(pts,color,.85)}
+ arcPart(-PI,0,'#ffb08e99');
+ const cells=[];
+ for(let i=0;i<n;i++)for(let j=0;j<m;j++){
+ const u=mesh[i],v=mesh[(i+1)%n],l=(j+1)%m;
+ const a=u[j],b=u[l],c=v[l],d=v[j];
+ const front=(a.nz+b.nz+c.nz+d.nz)/4;
+ if(front<-.045)continue;
+ cells.push({a,b,c,d,front,z:(a.z+b.z+c.z+d.z)/4,i,j})
+ }
+ cells.sort((p,q)=>p.z-q.z);
+ ctx.lineJoin='round';
+ for(const {a,b,c,d,front,z,i,j} of cells){
+ const shade=Math.max(0,(-.53*a.nx-.74*a.ny+.41*front));
+ const rim=Math.pow(1-Math.max(0,front),3);
+ const depth=Math.max(.15,Math.min(1,(z+2.25)/3.3));
+ let L=(.09+.78*shade**1.7+.26*rim)*(.26+.85*depth),l=Math.min(1,L);
+ let color='rgb('+(28+183*l)+','+(27+195*l)+','+(77+174*Math.sqrt(l))+')';
+ ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.lineTo(c.x,c.y);ctx.lineTo(d.x,d.y);ctx.closePath();
+ ctx.fillStyle=ctx.strokeStyle=color;ctx.lineWidth=.85;ctx.fill();ctx.stroke();
+ const f=Math.min(1,.17+depth*.46+rim*.45+shade*.21);
+ stroke([[a.x,a.y],[b.x,b.y]],'rgba(225,237,255,'+f+')',.83);
+ stroke([[a.x,a.y],[d.x,d.y]],'rgba(12,9,65,'+(.35+.4*front)+')',.68);
+ if(i%3===0 && j%2===0)dot(a.x,a.y,.63,'rgba(255,255,255,'+f+')')
+ }
+ arcPart(0,PI,'#ff966bd9');
+ for(const t of [.43,2.38,-.16]){
+ let [x,y]=arc(t);
+ ctx.shadowColor='#ff8453';ctx.shadowBlur=15;
+ dot(x,y,3.8,'#ff844e');ctx.shadowBlur=0;dot(x,y,1.4,'#ffebc5')
+ }
+}
+new ResizeObserver(draw).observe(cv);
+document.getElementById('spin').onclick=()=>{turn+=PI/4;draw()};
+</script>
+</body></html>

@@ -1,0 +1,19 @@
+{% extends "console/base.html" %}{% load ainews %}
+{% block title %}Anteprima · Redazione{% endblock %}
+{% block content %}
+<p><a href="{% url 'console:story' story.pk %}">← Scheda della storia</a></p>
+<p class="notice synthetic"><strong>Anteprima privata</strong> della revisione {{ rev.number }} ({{ rev.get_state_display|lower }}). Non è visibile ai lettori né indicizzata.</p>
+<div class="preview-frame">
+  <h1>{{ rev.title }}</h1>
+  {% if rev.dek %}<p class="dek">{{ rev.dek }}</p>{% endif %}
+  <ul class="triad"><li><strong>Cosa è cambiato</strong>{{ rev.what_changed|default:"—" }}</li><li><strong>Perché conta</strong>{{ rev.why_it_matters|default:"—" }}</li><li class="uncertain"><strong>Cosa resta incerto</strong>{{ rev.uncertain|default:"—" }}</li></ul>
+  {% include "public/includes/depth.html" with panels=True %}
+  <section class="level-panel" data-level-panel="breve" {% if level != "breve" %}hidden{% endif %}><h2>In breve</h2><p>{{ rev.in_breve|default:"—" }}</p><p class="depth-hint">{{ rev.word_count_breve }} parole</p></section>
+  <section class="level-panel" data-level-panel="capire" {% if level != "capire" %}hidden{% endif %}><h2>Capire</h2>{% for p in rev.capire_paragraphs %}<p>{{ p }}</p>{% empty %}<p>—</p>{% endfor %}</section>
+  <section class="level-panel" data-level-panel="tecnico" {% if level != "tecnico" %}hidden{% endif %}><h2>Tecnico</h2>{% for p in rev.tecnico_paragraphs %}<p>{{ p }}</p>{% empty %}<p>—</p>{% endfor %}</section>
+  {% if chart %}{% include chart.template with data=chart.data %}{% endif %}
+  {% if rev.explainer %}{% with ex=rev.explainer|explainer %}{% if ex %}{% include "public/includes/explainer.html" with ex=ex only %}{% else %}<p class="notice correction"><strong>La spiegazione visiva non è valida</strong> e non verrà mostrata: correggila nella bozza (gli errori compaiono nei controlli).</p>{% endif %}{% endwith %}{% endif %}
+  <h2>Affermazioni</h2>
+  <ul class="claims">{% for c in claims %}<li><span class="claim-kind {{ c.kind }}">{{ c.get_kind_display }}</span><p>{{ c.text }}</p>{% for e in c.evidence.all %}<p class="claim-src">{{ e.get_role_display }}: {{ e.document_version.document.title|truncatechars:80 }} · {{ e.locator }}</p>{% endfor %}</li>{% endfor %}</ul>
+</div>
+{% endblock %}

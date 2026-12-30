@@ -1,0 +1,30 @@
+{
+  "versione": 1,
+  "titolo": "IMO 2024: quali problemi hanno risolto AlphaProof e AlphaGeometry 2",
+  "aggiornato_il": "2026-12-26",
+  "punteggio": {"ottenuto": 28, "massimo": 42, "punti_per_problema": 7, "soglia_oro": 29, "livello": "argento (fascia alta)"},
+  "celle": [
+    {"id": "alg-a", "area": "Algebra", "esito": "alphaproof", "etichetta": "Risolto da AlphaProof", "nota": ""},
+    {"id": "alg-b", "area": "Algebra", "esito": "alphaproof", "etichetta": "Risolto da AlphaProof", "nota": "Fra i problemi di AlphaProof c'è il più difficile della gara, risolto da cinque concorrenti"},
+    {"id": "num", "area": "Teoria dei numeri", "esito": "alphaproof", "etichetta": "Risolto da AlphaProof", "nota": ""},
+    {"id": "p4", "area": "Geometria (problema 4)", "esito": "alphageometry2", "etichetta": "Risolto da AlphaGeometry 2", "nota": "19 secondi dopo aver ricevuto la formalizzazione"},
+    {"id": "comb-a", "area": "Combinatoria", "esito": "irrisolto", "etichetta": "Non risolto", "nota": ""},
+    {"id": "comb-b", "area": "Combinatoria", "esito": "irrisolto", "etichetta": "Non risolto", "nota": ""}
+  ],
+  "tempi": [
+    {"chi": "Concorrenti umani", "valore": "2 sessioni da 4,5 ore", "nota": "9 ore in tutto"},
+    {"chi": "Sistemi di DeepMind", "valore": "da pochi minuti fino a 3 giorni", "nota": "Un problema in pochi minuti, gli altri fino a tre giorni"}
+  ],
+  "intervento_umano": "I problemi sono stati tradotti manualmente in linguaggio matematico formale prima di essere dati ai sistemi.",
+  "percorso": [
+    {"passo": "Testo", "spiegazione": "L'enunciato in linguaggio naturale, come lo leggono gli studenti."},
+    {"passo": "Formalizzazione umana", "spiegazione": "Persone traducono il problema in Lean: regole senza ambiguità. Va controllato che la traduzione dica davvero ciò che chiede il testo."},
+    {"passo": "Ricerca", "spiegazione": "AlphaProof esplora possibili dimostrazioni e, durante la gara, si allena su varianti del problema (apprendimento per rinforzo)."},
+    {"passo": "Verifica", "spiegazione": "Lean controlla ogni passaggio formale: una dimostrazione accettata non contiene salti non giustificati."}
+  ],
+  "fonti": [
+    {"titolo": "AI achieves silver-medal standard solving International Mathematical Olympiad problems", "editore": "Google DeepMind", "data": "2024-07-25", "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/", "usata_per": "punteggio, ripartizione per area, tempi, formalizzazione manuale, valutatori"},
+    {"titolo": "Pubblicazione del metodo di AlphaProof su Nature", "editore": "Nature", "data": "2025-11-12", "url": "https://www.nature.com/articles/s41586-025-09833-y", "usata_per": "metodo (data riportata dal post di DeepMind)"}
+  ],
+  "limiti": "Il resoconto non indica quale numero di gara abbiano i problemi risolti da AlphaProof: la grafica mostra l'area, non la posizione. Punteggio attribuito da Timothy Gowers e Joseph Myers secondo le regole IMO, su richiesta di DeepMind: non è un risultato ufficiale della gara."
+}

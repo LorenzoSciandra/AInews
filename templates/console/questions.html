@@ -1,0 +1,14 @@
+{% extends "console/base.html" %}
+{% block title %}Domande · Redazione{% endblock %}
+{% block content %}
+<h1>Dossier per domande</h1>
+<p class="help">Ogni domanda ha una risposta versionata. Una nuova fonte o una rettifica su una storia collegata apre una revisione da fare: la risposta cambia solo quando una persona approva una nuova versione. Domande e versioni si scrivono nell'<a href="{% url 'admin:newsroom_question_changelist' %}">amministrazione</a>.</p>
+<table class="queue-table"><thead><tr><th scope="col">Domanda</th><th scope="col">Risposta pubblica</th><th scope="col">Bozza</th><th scope="col">Da rivedere</th></tr></thead><tbody>
+{% for q in questions %}<tr>
+  <td class="title"><a href="{% url 'console:question' q.pk %}">{{ q.question }}</a></td>
+  <td>{% if q.published_version %}versione {{ q.published_version.number }} · verificata il {{ q.published_version.verified_on|date:"j E Y" }}{% else %}<strong>nessuna: non visibile ai lettori</strong>{% endif %}</td>
+  <td>{% for v in q.versions.all %}{% if v.state == "bozza" %}v{{ v.number }}{% endif %}{% endfor %}</td>
+  <td>{% if q.needs_review %}<strong>sì</strong>{% else %}no{% endif %}</td>
+</tr>{% empty %}<tr><td colspan="4">Nessuna domanda.</td></tr>{% endfor %}
+</tbody></table>
+{% endblock %}

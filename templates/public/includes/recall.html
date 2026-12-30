@@ -1,0 +1,11 @@
+{% if rev.what_changed and rev.uncertain %}
+<section class="recall" aria-labelledby="recall-title">
+  <div><h2 id="recall-title">{% tr 'Cosa ti è rimasto?' %}</h2>
+  <p>{% tr 'Prova a rispondere a memoria, poi confronta la tua risposta.' %}</p></div>
+  <div class="recall-items">
+    <details><summary>{% tr 'Qual è la novità, in una frase?' %}</summary><p>{{ rev.what_changed|local }}</p></details>
+    {% if rev.why_it_matters %}<details><summary>{% tr 'Perché è importante?' %}</summary><p>{{ rev.why_it_matters|local }}</p></details>{% endif %}
+    <details><summary>{% tr 'Quale dubbio rimane aperto?' %}</summary><p>{{ rev.uncertain|local }}</p></details>
+  </div>
+</section>
+{% endif %}

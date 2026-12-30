@@ -1,0 +1,36 @@
+{% extends "console/base.html" %}
+{% block title %}Valutazione alla cieca · Redazione{% endblock %}
+{% block content %}
+<h1>Valutazione alla cieca</h1>
+<p class="notice info">Ogni giorno gli otto proposti, con e senza risonanza, e un campione di storie sospese, documenti rinviati, esclusi e lavori arXiv rimasti fuori, in ordine casuale. La fonte e il gruppo appaiono dopo il giudizio. Il testo può contenere nomi. <strong>Questa notizia merita spazio oggi?</strong> Il campione parziale non misura il richiamo sull’intero flusso.</p>
+
+<section class="section" aria-labelledby="blind-title">
+  <div class="section-head"><h2 id="blind-title">Da giudicare oggi</h2><span class="aside">{{ pending }} su {{ batch|length }}</span></div>
+  {% if batch %}<ul class="cards">{% for x in batch %}
+    <li class="card">
+      <p class="kicker">{% if x.giudizio %}<span>{{ x.fonte }}</span>{% endif %}{% if x.pubblicato %}<span class="sep" aria-hidden="true">·</span><span>{{ x.pubblicato|date:"j E"|lower }}</span>{% endif %}</p>
+      <h3>{% if x.giudizio and x.url %}<a href="{{ x.url }}" rel="noopener noreferrer">{{ x.titolo|truncatechars:140 }}</a>{% else %}{{ x.titolo|truncatechars:140 }}{% endif %}</h3>
+      {% if x.estratto %}<p>{{ x.estratto|truncatewords:60 }}</p>{% endif %}
+      {% if x.giudizio %}
+        <p class="meta"><strong>Il tuo giudizio: {{ x.giudizio.get_verdict_display }}</strong> · proveniva da: {{ x.gruppi_letti|join:", " }}</p>
+      {% else %}
+      <form method="post" class="verdict-form">{% csrf_token %}<input type="hidden" name="giorno" value="{{ day_key }}"><input type="hidden" name="item" value="{{ x.item }}">
+        <fieldset><legend>Merita spazio oggi?</legend>
+          {% for value, label in verdicts %}<label><input type="radio" name="verdict" value="{{ value }}" required> {{ label }}</label>{% endfor %}
+        </fieldset>
+        <button class="btn small" type="submit">Registra</button>
+      </form>{% endif %}
+    </li>{% endfor %}</ul>
+  {% else %}<p class="empty">Niente da giudicare oggi.</p>{% endif %}
+</section>
+
+<section class="section" aria-labelledby="eval-title">
+  <div class="section-head"><h2 id="eval-title">Che cosa dicono i giudizi</h2><span class="aside">ultimi {{ summary.giorni }} giorni · {{ summary.giudizi }} giudizi in {{ summary.giorni_con_giudizi }} giorni</span></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Gruppo</th><th scope="col">Merita</th><th scope="col">Non merita</th><th scope="col">Non so</th><th scope="col">Quota meritevoli</th></tr></thead>
+    <tbody>{% for key, c in summary.per_gruppo.items %}<tr><th scope="row">{% for k, label in groups.items %}{% if k == key %}{{ label }}{% endif %}{% endfor %}</th><td>{{ c.merita|default:0 }}</td><td>{{ c.non_merita|default:0 }}</td><td>{{ c.incerto|default:0 }}</td><td>{% if c.quota_meritevoli is not None %}{{ c.quota_meritevoli }}{% else %}—{% endif %}</td></tr>
+    {% empty %}<tr><td colspan="5">Ancora nessun giudizio.</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="help">La quota considera i giudizi decisi. Precision@8 richiede otto giudizi decisi per giornata, configurazione e revisore. Il comando <code>manage.py valuta_selezione</code> salva anche fonti, storie presenti in una sola configurazione e tempi di scoperta.</p>
+</section>
+{% endblock %}

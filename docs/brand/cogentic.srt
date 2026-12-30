@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:05,000
+Due giocatori scelgono una strategia. Se uno cambia da solo, quanto può guadagnarci?
+
+2
+00:00:05,000 --> 00:00:11,000
+Per l’equilibrio approssimato, il riferimento classico garantisce un guadagno al massimo pari a un terzo.
+
+3
+00:00:11,000 --> 00:00:17,000
+Google attribuisce a Cogentic una nuova garanzia per questi giochi. Il limite scende a un quinto.
+
+4
+00:00:17,000 --> 00:00:23,000
+Più è corta la parte colorata, minore è il vantaggio massimo di chi cambia strategia da solo.
+
+5
+00:00:23,000 --> 00:00:30,000
+È un risultato annunciato da Google. La fonte non precisa se questa prova sia stata controllata in Lean 4.

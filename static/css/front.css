@@ -1,0 +1,79 @@
+/* AI News · prima pagina: ciò che conta oggi e ciò che conta ancora. */
+
+/* Una storia precedente si riconosce dal testo e dalla data, non solo dal colore. */
+.still { display:inline-flex; gap:.3em; align-items:baseline; font:560 .8rem/1.3 var(--sans); letter-spacing:0; text-transform:none; color:var(--ink-soft) }
+.cover .still { color:var(--on-night-soft) }
+.still time { white-space:nowrap }
+
+/* La giornata sta in una riga: chi vuole i dettagli li trova in Fonti e metodo. */
+.page-today .edition-states { margin-block:.2rem 0 }
+.page-today .hero { min-height:0; align-items:start; padding-block:2.2rem 2.8rem }
+.page-today .hero-text > .key { margin-bottom:0 }
+
+/* Da non perdere */
+.front-more { padding-block:3.2rem 2.4rem; background:var(--bg) }
+.front-more .section-head { border-top:0; padding-top:0; margin-bottom:1.7rem; align-items:end }
+.front-more .section-head h2 { font-size:clamp(1.6rem,2.4vw,2.1rem) }
+.page-today .quick-item h2 { font:600 clamp(1.3rem,1.9vw,1.6rem)/1.22 var(--sans); letter-spacing:-.035em; text-wrap:pretty }
+.finish .window-switch { display:flex; flex-wrap:wrap; gap:.5rem; margin:1.1rem 0 0 }
+.finish .btn { color:var(--ink); min-height:44px }
+.finish .btn[aria-current] { border-color:var(--blue); box-shadow:inset 0 0 0 1px var(--blue) }
+.page-today .inside-foot { border-bottom:0; padding-bottom:0 }
+.page-today .section-head + .empty { margin-top:1.1rem }
+.front-more .aside { margin:0; max-width:30rem }
+.front-grid { list-style:none; margin:0; padding:0; display:grid; gap:2.4rem; grid-template-columns:minmax(0,1fr) }
+.front-card { position:relative; display:flex; flex-direction:column; gap:.6rem; min-width:0; border-top:2px solid var(--ink); padding-top:1rem }
+.front-card p { margin:0 }
+.front-key { display:flex; flex-wrap:wrap; gap:.15rem .8rem; font-size:.82rem; line-height:1.4; color:var(--blue); font-weight:600 }
+.front-card h3 { margin:0; font:590 1.32rem/1.24 var(--sans); letter-spacing:-.03em; text-wrap:pretty; overflow-wrap:anywhere }
+.front-card h3 a { color:var(--ink); text-decoration:none }
+.front-card h3 a::after { content:""; position:absolute; inset:0 }
+.front-card h3 a:hover { color:var(--blue); text-decoration:underline; text-decoration-thickness:.06em; text-underline-offset:.14em }
+.front-card h3 a:focus-visible { outline:0 }
+.front-card:focus-within { outline:3px solid var(--focus); outline-offset:6px; border-radius:2px }
+.front-answer { color:var(--ink-soft); line-height:1.58; text-wrap:pretty }
+.front-source { margin-top:auto !important; padding-top:.35rem; font-size:.84rem; color:var(--ink-mute) }
+
+/* Anteprima della figura: stessi dati della spiegazione visiva nella storia. */
+/* Lavagna scura in entrambi i temi, come le figure grandi: colori propri, non quelli della pagina. */
+.mini { --board:#0b1628; --chalk:#ffce75; --mint:#74edc8; display:block; width:100%; height:auto; background:var(--board); border-radius:8px; padding:1.1rem; margin-bottom:.35rem }
+.quick-item .mini { margin-top:.9rem }
+.mini-track { fill:#ffffff14 }
+.mini-bar { fill:#6f88b5 }
+.mini-bar.last { fill:var(--chalk) }
+.mini-value { fill:var(--chalk); font:600 30px/1 var(--sans); letter-spacing:-.03em }
+.mini-note { fill:var(--mint); font:560 13px/1 var(--sans) }
+.mini-scale { fill:#a9b8d3; font:450 11px/1 var(--sans) }
+.mini-mark { stroke:var(--mint); stroke-width:2; fill:none }
+.mini-line { stroke:#5d7095; stroke-width:2; fill:none }
+.mini-dot { fill:#8fa6cf }
+.mini-dot.last { fill:var(--chalk) }
+.mini-node { fill:var(--board); stroke:#8fa6cf; stroke-width:2.5 }
+.mini-node.st-fatto { fill:var(--mint); stroke:var(--mint) }
+.mini-node.st-dichiarato, .mini-node.st-parziale, .mini-node.st-non_indicato { stroke-dasharray:4 4 }
+.mini-node.st-neutro.last { fill:var(--chalk); stroke:var(--chalk) }
+
+/* Per chi sviluppa: elenco compatto, sotto alle storie per tutti. */
+.tech-list { list-style:none; margin:0; padding:0; display:grid }
+.tech-list li { display:grid; gap:.2rem 1.5rem; padding:.85rem 0; border-bottom:1px solid var(--rule) }
+.tech-list h3 { margin:0; font:560 1.04rem/1.4 var(--sans); letter-spacing:-.015em }
+.tech-list h3 a { color:var(--ink); text-decoration:none; display:block; padding-block:.35rem }
+.tech-list h3 a:hover { color:var(--blue); text-decoration:underline }
+.tech-list .meta { margin:0; display:flex; flex-wrap:wrap; gap:.1rem .9rem; font-size:.84rem; color:var(--ink-mute) }
+
+@media (min-width:40rem) {
+  .front-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:2.6rem 2rem }
+  .front-grid > :only-child { grid-column:1/-1; max-width:46rem }
+}
+@media (min-width:62rem) {
+  /* Una sola seconda storia: titolo a sinistra e risposta a destra, sulle colonne della prima. */
+  .page-today .quick-item:only-child { display:grid; grid-column:1/-1; grid-template-columns:minmax(0,1fr) minmax(0,1.04fr); gap:3.4% }
+  .page-today .quick-item:only-child .quick-body { padding-top:.2rem }
+  .page-today .quick-item:only-child .mini { max-width:26rem; margin-top:1.3rem }
+  .front-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:3rem 2.2rem }
+  .tech-list li { grid-template-columns:minmax(0,1fr) auto; align-items:center }
+}
+@media (max-width:39.99rem) {
+  .front-more { padding-block:2.2rem 1.4rem }
+  .page-today .hero { padding-block:1.4rem 2rem }
+}

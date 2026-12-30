@@ -1,0 +1,69 @@
+{% comment %}Spiegazione visiva della notizia. Parte già completa (si legge anche senza JavaScript); i comandi la ripercorrono un passo alla volta.{% endcomment %}{% load l10n %}{% localize off %}
+<figure class="explainer ex-{{ ex.type }}{% if compact %} compact{% endif %} static" data-stepper data-start="end" aria-labelledby="ex-title">
+  <figcaption class="ex-head">
+    <span class="ex-kicker">{% tr 'Spiegazione visiva ·' %} {% if ex.type == "benchmark" %}{% tr 'il risultato' %}{% elif ex.type == "prova" %}{% tr 'la prova' %}{% elif ex.type == "dati" %}{% tr 'i numeri' %}{% elif ex.type == "tempo" %}{% tr 'la cronologia' %}{% else %}{% tr 'il meccanismo' %}{% endif %}</span>
+    <h2 id="ex-title" class="ex-title">{{ ex.title|local }}</h2>
+    {% if ex.measure %}<p class="ex-measure">{{ ex.measure|local }}</p>{% endif %}
+  </figcaption>
+  {% if ex.type == "benchmark" %}
+  <ul class="ex-rows">
+    {% for r in ex.rows %}
+    <li class="ex-row" data-step-part="{{ r.part }}">
+      <span class="ex-label">{{ r.label|local }}{% if r.protocol %}<small>{{ r.protocol|local }}</small>{% endif %}</span>
+      <svg class="ex-track" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <rect class="ex-bg" x="0" y="5" width="100" height="2"/>
+        {% for m in ex.marks %}<line class="ex-thr" x1="{{ m.pct }}" x2="{{ m.pct }}" y1="0" y2="12" vector-effect="non-scaling-stroke" data-step-part="{{ ex.thr_part }}"/>{% endfor %}
+        <rect class="ex-bar{% if forloop.first and ex.rows|length > 1 %} first{% endif %}" x="0" y="3" width="{{ r.pct }}" height="6"/>
+        {% if r.err %}<g class="ex-err" data-step-part="{{ ex.err_part }}"><line x1="{{ r.err.0 }}" x2="{{ r.err.1 }}" y1="6" y2="6" vector-effect="non-scaling-stroke"/><line x1="{{ r.err.0 }}" x2="{{ r.err.0 }}" y1="1" y2="11" vector-effect="non-scaling-stroke"/><line x1="{{ r.err.1 }}" x2="{{ r.err.1 }}" y1="1" y2="11" vector-effect="non-scaling-stroke"/></g>{% endif %}
+        {% if r.gap %}<g class="ex-gapmark" data-step-part="{{ ex.verdict_part }}"><line class="ex-ghost" x1="{{ r.gap.from }}" x2="{{ r.gap.from }}" y1="0" y2="12" vector-effect="non-scaling-stroke"/><line class="ex-gap" x1="{{ r.gap.from }}" x2="{{ r.gap.to }}" y1="6" y2="6" vector-effect="non-scaling-stroke"/></g>{% endif %}
+      </svg>
+      <span class="ex-val">{{ r.value }}</span>
+    </li>
+    {% endfor %}
+    <li class="ex-row ex-scale" aria-hidden="true"><span></span><span class="ex-ends"><span>{{ ex.lo }}</span><span>{{ ex.hi }}</span></span><span></span></li>
+  </ul>
+  <ul class="ex-legend" aria-hidden="true">
+    {% if ex.err_part is not None %}<li class="lg-err" data-step-part="{{ ex.err_part }}">{% tr 'margine del caso' %}</li>{% endif %}
+    {% for m in ex.marks %}<li class="lg-thr" data-step-part="{{ ex.thr_part }}">{% tr 'soglia «' %}{{ m.label|local }}»: {{ m.value }}</li>{% endfor %}
+    {% if ex.gap %}<li class="lg-gap" data-step-part="{{ ex.verdict_part }}">{{ ex.gap.label|local }}</li>{% endif %}
+  </ul>
+  <ol class="ex-steps">
+    {% for s in ex.steps %}<li data-step="{{ s.label|local }}"><b>{{ s.label|local }}.</b> {{ s.text|local }}</li>{% endfor %}
+  </ol>
+  {% if ex.computed %}<p class="ex-method">{% tr 'Calcolo indicativo della redazione: errore standard √(p(1−p)/n) per ogni risultato, margine dello scarto = 2·√(SE₁² + SE₂²). Non sostituisce le analisi degli autori.' %}</p>{% endif %}
+  {% elif ex.type == "dati" %}
+  <ul class="ex-rows">
+    {% for r in ex.rows %}
+    <li class="ex-row" data-step="{{ r.label|local }}" data-step-part="{{ r.part }}">
+      <span class="ex-label">{{ r.label|local }}{% if r.protocol %}<small>{{ r.protocol|local }}</small>{% endif %}</span>
+      <svg class="ex-track" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="ex-bg" x="0" y="5" width="100" height="2"/><rect class="ex-bar" x="0" y="2" width="{{ r.pct }}" height="8"/></svg>
+      <span class="ex-val">{{ r.value }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+  {% if ex.note %}<p class="ex-method">{{ ex.note|local }}</p>{% endif %}
+  {% else %}
+  <ol class="ex-chain">
+    {% for n in ex.nodes %}
+    <li class="ex-node st-{{ n.status|default:'neutro' }}" data-step="{{ n.label|local }}" data-step-part="{{ forloop.counter0 }}">
+      <span class="ex-dot" aria-hidden="true">{% if n.status == "non_indicato" %}?{% elif n.status == "assente" %}×{% elif not n.status and ex.type != "tempo" %}{{ n.n }}{% endif %}</span>
+      <div class="ex-node-body">
+        <p class="ex-node-label"><b>{{ n.label|local }}</b>{% if n.status_label %} <span class="ex-status">{{ n.status_label|local }}</span>{% endif %}</p>
+        <p class="ex-node-text">{{ n.text|local }}{% for l in n.loops %} <span class="ex-loop">{% tr '↺ Si torna a «' %}{{ l.to_label|local }}»{% if l.text %}: {{ l.text|local }}{% endif %}</span>{% endfor %}{% if n.note %} <span class="ex-note">{{ n.note|local }}</span>{% endif %}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+  {% if ex.type == "prova" %}<p class="ex-method">{% tr 'Pieno: verificato da chi scrive. Tratteggiato: dichiarato dalla fonte. Mezzo: solo in parte. «?»: la fonte non lo dice.' %}</p>{% endif %}
+  {% endif %}
+  <div class="ex-controls" data-step-controls hidden>
+    <button type="button" class="ex-play" data-play>{% tr 'Rivedi passo per passo' %}</button>
+    <span class="ex-nav">
+      <button type="button" data-prev aria-label="{% tr 'Passo precedente' %}">‹</button>
+      <span class="ex-count" data-step-count aria-hidden="true"></span>
+      <button type="button" data-next aria-label="{% tr 'Passo successivo' %}">›</button>
+    </span>
+    <button type="button" class="ex-reset" data-reset>{% tr 'Dall\'inizio' %}</button>
+  </div>
+  <p class="visually-hidden" aria-live="polite" data-step-live></p>
+</figure>{% endlocalize %}

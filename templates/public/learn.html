@@ -1,0 +1,67 @@
+{% extends "base.html" %}{% load ainews %}
+{% block title %}{% tr 'Impara · AI News' %}{% endblock %}
+{% block og_title %}{% tr 'Impara · AI News' %}{% endblock %}
+{% block description %}{% tr 'Percorsi guidati e risorse per capire modelli linguistici, benchmark e dimostrazioni in Lean. Per ogni risorsa trovi livello, costo e prerequisiti.' %}{% endblock %}
+{% block og_description %}{% tr 'Percorsi guidati e risorse per capire modelli linguistici, benchmark e dimostrazioni in Lean. Per ogni risorsa trovi livello, costo e prerequisiti.' %}{% endblock %}
+{% block content %}
+<h1>{% tr 'Impara' %}</h1>
+<p class="dek reading">{% tr 'Scegli un percorso guidato o cerca una singola risorsa nella' %} <a href="#lib-title">{% tr 'biblioteca' %}</a>.</p>
+
+<section class="section" aria-labelledby="paths-title">
+  <div class="section-head"><h2 id="paths-title">{% tr 'Percorsi' %}</h2><span class="aside">{% tr 'un obiettivo, pochi passi' %}</span></div>
+  <ul class="res-grid learning-paths">
+    {% for p in paths %}
+      <li class="res">
+        <a class="path-link" href="{% url 'public:path' p.slug %}">
+          {% include "public/includes/path_diagram.html" with path=p only %}
+          <h3>{{ p.title|local }}</h3>
+        </a>
+        <p>{{ p.goal|local }}</p>
+        <small>{{ p.audience|local }}</small>
+        <span class="step-count">{{ p.steps.count }} {% tr 'passi' %}</span>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="lib-title">
+  <div class="section-head"><h2 id="lib-title">{% tr 'Biblioteca' %}</h2><span class="aside">{{ resources|length }} {% tr 'risorse' %}</span></div>
+  <form class="filters" method="get" data-filters aria-label="{% tr 'Filtri della biblioteca' %}">
+    <div class="two-col">
+      <div>
+        <fieldset><legend>{% tr 'Tema' %}</legend>{% for t in topics %}<label><input type="checkbox" name="tema" value="{{ t.slug }}" {% if t.slug in sel.tema %}checked{% endif %}> {{ t.name|local }}</label>{% endfor %}</fieldset>
+      </div>
+      <div>
+        <fieldset><legend>{% tr 'Lingua' %}</legend>{% for k, l in languages %}<label><input type="checkbox" name="lingua" value="{{ k }}" {% if k in sel.lingua %}checked{% endif %}> {{ l|local }}</label>{% endfor %}</fieldset>
+        <fieldset><legend>{% tr 'Costo' %}</legend>{% for k, l in costs %}<label><input type="checkbox" name="costo" value="{{ k }}" {% if k in sel.costo %}checked{% endif %}> {{ l|local }}</label>{% endfor %}</fieldset>
+        <fieldset><legend>{% tr 'Difficoltà' %}</legend>{% for k, l in levels_r %}<label><input type="checkbox" name="livello" value="{{ k }}" {% if k in sel.livello %}checked{% endif %}> {{ l|local }}</label>{% endfor %}</fieldset>
+        <fieldset><legend>{% tr 'Prerequisiti' %}</legend><label><input type="checkbox" name="senza_prerequisiti" value="1" {% if no_prereq %}checked{% endif %}> {% tr 'Senza prerequisiti' %}</label></fieldset>
+        <details {% if sel.tipo %}open{% endif %}><summary>{% tr 'Tipologia' %}</summary><fieldset><legend>{% tr 'Tipologia' %}</legend>{% for k, l in kinds %}<label><input type="checkbox" name="tipo" value="{{ k }}" {% if k in sel.tipo %}checked{% endif %}> {{ l|local }}</label>{% endfor %}</fieldset></details>
+        <p class="actions"><button class="btn" type="submit">{% tr 'Applica' %}</button>{% if filtered %}<a href="{% url 'public:learn' %}">{% tr 'Azzera' %}</a>{% endif %}</p>
+      </div>
+    </div>
+  </form>
+  {% if resources %}
+  <ul class="res-grid">{% for r in resources %}
+    <li class="res" id="{{ r.slug }}">
+      <h3><a href="{{ r.url }}" rel="noopener">{{ r.title|local }}</a></h3>
+      <p><small>{{ r.author }}</small></p>
+      <p><strong>{% tr 'Alla fine saprai:' %}</strong> {{ r.outcome|local }}</p>
+      <dl>
+        <dt>{% tr 'Tipologia' %}</dt><dd>{{ r.get_kind_display|local }}</dd>
+        <dt>{% tr 'Lingua' %}</dt><dd>{{ r.language|lang_label|local }}</dd>
+        <dt>{% tr 'Difficoltà' %}</dt><dd>{{ r.get_level_display|local }}</dd>
+        <dt>{% tr 'Costo' %}</dt><dd>{{ r.get_cost_display|local }}</dd>
+        <dt>{% tr 'Accesso' %}</dt><dd>{{ r.get_access_display|local }}</dd>
+        <dt>{% tr 'Tempo' %}</dt><dd>{{ r.duration_note|default:"non indicato"|local }}</dd>
+        <dt>{% tr 'Prerequisiti' %}</dt><dd>{{ r.prerequisites|default:"nessuno"|local }}</dd>
+        <dt>{% tr 'Link controllato' %}</dt><dd>{% if r.last_checked_at %}{{ r.last_checked_at|date:"j E Y"|local_date }} · {% if r.is_link_ok %}{% tr 'raggiungibile' %}{% else %}{{ r.last_check_status|local }}{% endif %}{% else %}{% tr 'non ancora' %}{% endif %}</dd>
+      </dl>
+      {% if r.review %}<p>{{ r.review|local }}</p>{% endif %}
+    </li>
+  {% endfor %}</ul>
+  {% else %}
+  <div class="empty"><p><strong>{% tr 'Nessuna risorsa con questi filtri.' %}</strong> {% tr 'Togli un filtro o' %} <a href="{% url 'public:learn' %}">{% tr 'azzera' %}</a>.</p></div>
+  {% endif %}
+</section>
+{% endblock %}

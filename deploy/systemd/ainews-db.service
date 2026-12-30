@@ -1,0 +1,14 @@
+# Unità systemd «utente» (facoltativa, NON attivata automaticamente): PostgreSQL locale in .runtime/.
+[Unit]
+Description=AI News · PostgreSQL locale
+
+[Service]
+Type=forking
+WorkingDirectory=%h/Scrivania/AI news
+ExecStart=/bin/sh -c 'exec "%h/Scrivania/AI news/.runtime/pg/bin/pg_ctl" -D "%h/Scrivania/AI news/.runtime/pgdata" -l "%h/Scrivania/AI news/.runtime/logs/postgres.log" -w start'
+ExecStop=/bin/sh -c 'exec "%h/Scrivania/AI news/.runtime/pg/bin/pg_ctl" -D "%h/Scrivania/AI news/.runtime/pgdata" -m fast -w stop'
+PIDFile=%h/Scrivania/AI news/.runtime/pgdata/postmaster.pid
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{% tr 'Cronologia:' %} {{ story.published_revision.title|local }} · AI News{% endblock %}
+{% block content %}
+<p><a href="{{ story.get_absolute_url }}">{% tr '← Torna alla storia' %}</a></p>
+<h1>{% tr 'Cronologia delle revisioni' %}</h1>
+<p class="dek">{{ story.published_revision.title|local }}</p>
+<ol class="history" reversed>
+{% for r in revisions %}
+  <li>
+    <strong class="kind-{{ r.kind }}">{{ r.get_kind_display|local }}</strong> {% tr '· revisione' %} {{ r.number }} · <time datetime="{{ r.published_at|date:'c' }}">{{ r.published_at|date:"j F Y, H:i"|local_date }}</time>{% if r.state == "pubblicata" %} · <span class="badge">{% tr 'versione corrente' %}</span>{% endif %}
+    {% if r.change_summary %}<p>{{ r.change_summary|local }}</p>{% endif %}
+    {% if r.correction_note %}<p class="notice correction">{% tr 'Che cosa era errato:' %} {{ r.correction_note|local }}</p>{% endif %}
+    {% if r.previous %}<a href="{% url 'public:story_compare' story.slug %}?da={{ r.previous.number }}&amp;a={{ r.number }}">{% tr 'Confronta con la revisione' %} {{ r.previous.number }}</a>{% endif %}
+  </li>
+{% endfor %}
+</ol>
+{% endblock %}

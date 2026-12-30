@@ -1,0 +1,16 @@
+{% load ainews %}{% with s=q.story r=q.rev %}
+<p class="quick-meta hero-meta meta">
+  {% if r.automatic %}<span><a href="{% url 'public:sources' %}#automazione">{% tr 'Scheda automatica' %}</a></span>{% endif %}
+  {% if q.source %}<span>{% if q.source_url %}<a href="{{ q.source_url }}" rel="noopener">{{ q.source.source.publisher }}<span aria-hidden="true"> ↗</span><span class="visually-hidden"> ({% tr 'fonte originale' %})</span></a>{% else %}{{ q.source.source.publisher }}{% endif %}</span>{% endif %}
+  {% if q.fact_date %}<span>{% tr 'Fatto del' %} <time datetime="{{ q.fact_date|date:'Y-m-d' }}">{{ q.fact_date|date:"j E Y"|local_date }}</time></span>{% endif %}
+  {% if q.published_at %}<span class="selected">{% tr 'Pubblicato da noi il' %} <time datetime="{{ q.published_at|date:'c' }}">{{ q.published_at|date:"j E"|local_date }}</time></span>{% endif %}
+</p>
+{% if r.kind == "sostanziale" and r.change_summary %}<p class="hero-change"><span class="badge update">{% tr 'Aggiornata' %}</span> {{ r.change_summary|local }}</p>
+{% elif r.kind == "rettifica" %}<p class="hero-change"><span class="badge correction">{% tr 'Rettifica' %}</span> {{ r.correction_note|local }}</p>{% endif %}
+<p class="quick-answer">{% if q.answer_first %}{{ q.answer|local|first_sentence }}{% else %}{{ q.answer|local }}{% endif %}</p>
+<dl class="quick-status">
+  <div class="ev ev-{{ q.evidence }}"><dt><span class="ev-mark" aria-hidden="true">{% if q.evidence == "verificato" %}✓{% elif q.evidence == "contestato" %}✕{% else %}◆{% endif %}</span>{% if q.evidence == "verificato" %}{% tr 'Verificato' %}{% elif q.evidence == "contestato" %}{% tr 'Contestato' %}{% else %}{% tr 'Dichiarato' %}{% endif %}</dt><dd>{{ q.evidence_label|local }}</dd></div>
+  {% if q.limit %}<div class="ev ev-dubbio"><dt><span class="ev-mark" aria-hidden="true">?</span>{% tr 'Dubbio aperto' %}</dt><dd>{% if q.limit_first %}{{ q.limit|local|first_sentence }}{% else %}{{ q.limit|local }}{% endif %}</dd></div>{% endif %}
+</dl>
+<nav class="quick-levels" aria-labelledby="quick-levels-label {{ heading_id }}">{% for key, label in levels %}<a href="{{ s.get_absolute_url }}?livello={{ key }}" data-story-link>{{ label|local }}</a>{% endfor %}{% for qq in q.questions %}{% if qq.learning_path %}<a class="learn-q" href="{% url 'public:path' qq.learning_path.slug %}">{{ qq.learn_label|default:qq.learning_path.title|local }}</a>{% endif %}<a class="follow-q" href="{{ qq.get_absolute_url }}">{% tr 'Segui la domanda' %}</a>{% endfor %}</nav>
+{% endwith %}

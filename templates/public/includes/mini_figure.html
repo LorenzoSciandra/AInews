@@ -1,0 +1,19 @@
+{% comment %}Anteprima della spiegazione visiva della storia: stessi dati, niente testo. È un'illustrazione, non un'informazione a sé.{% endcomment %}{% load ainews l10n %}{% localize off %}
+<svg class="mini mini-{{ ex.type }}" viewBox="0 0 240 96" aria-hidden="true" focusable="false">
+{% if ex.type == "dati" or ex.type == "benchmark" %}
+  {% if ex.rows|length == 1 %}{% with r=ex.rows.0 m=ex.marks.0 %}
+  <text class="mini-value" x="0" y="38">{{ r.value }}</text>
+  <rect class="mini-track" y="54" width="240" height="14" rx="2"/><rect class="mini-bar last" y="54" width="{{ r.pct|mini_width }}" height="14" rx="2"/>
+  {% if m %}<path class="mini-mark" d="M{{ m.pct|mini_width }} 46v30"/><text class="mini-note" x="{{ m.pct|mini_width }}" y="38" text-anchor="{% if m.pct > 70 %}end{% else %}start{% endif %}">{{ m.label|local }}: {{ m.value }}</text>{% endif %}
+  <text class="mini-scale" x="0" y="90">{{ ex.lo }}</text><text class="mini-scale" x="240" y="90" text-anchor="end">{{ ex.hi }}</text>{% endwith %}
+  {% else %}
+  {% for r in ex.rows|slice:":4" %}<g transform="translate(0 {{ forloop.counter0|mini_row:ex.rows }})"><rect class="mini-track" width="240" height="12" rx="2"/><rect class="mini-bar{% if forloop.last %} last{% endif %}" width="{{ r.pct|mini_width }}" height="12" rx="2"/></g>{% endfor %}
+  {% endif %}
+{% elif ex.type == "tempo" %}
+  <path class="mini-line" d="M8 48H232"/>
+  {% for n in ex.nodes %}<circle class="mini-dot{% if forloop.last %} last{% endif %}" cx="{{ forloop.counter0|mini_col:ex.nodes }}" cy="48" r="{% if forloop.last %}9{% else %}6{% endif %}"/>{% endfor %}
+{% else %}
+  {% for n in ex.nodes %}{% if not forloop.first %}<path class="mini-line" d="M{{ forloop.counter0|mini_col:ex.nodes }} 48h-{{ ex.nodes|mini_gap }}"/>{% endif %}{% endfor %}
+  {% for n in ex.nodes %}<circle class="mini-node st-{{ n.status|default:'neutro' }}{% if forloop.last %} last{% endif %}" cx="{{ forloop.counter0|mini_col:ex.nodes }}" cy="48" r="14"/>{% endfor %}
+{% endif %}
+</svg>{% endlocalize %}
